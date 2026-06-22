@@ -7,7 +7,7 @@ using System.IO;
 public class LocationController : MonoBehaviour
 {
     public LocParams Params = new LocParams();
-    public List<string> locNames = new List<string>(); // не используется
+    public List<string> locNames = new List<string>(); // пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
     public string LocParemetrs;
 
     public Sprite DefeatIcon;
@@ -53,20 +53,19 @@ public class LocationController : MonoBehaviour
     {
         if (Params.locationComplite)
         {
-            Debug.Log("Локация уже пройдена");
+            Debug.Log("пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ");
             return;
         }
-        //Debug.Log("Go in loc сработал");
+        //Debug.Log("Go in loc пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ");
         ProgressController.instance.CurLoc = this;
         CampainTimerController.instance.MapIsRun = true;
         GameObject.Find("Canvas").GetComponent<LoadingScreenHandler>().LoadScreen.SetActive(true);
-        //Debug.Log("текущая локация передала парамс в контроллер как " + ProgressController.instance.CurLoc.Params.locationComplite);
+        //Debug.Log("пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ " + ProgressController.instance.CurLoc.Params.locationComplite);
         //SceneManager.LoadScene(locNames[Random.Range(0, locNames.Count)]);
         SceneManager.LoadScene(Random.Range(MinBuildIndex, MaxBuildIndex));
     }
 
 }
-[SerializeField]
 public class LocParams
 {
     public bool locationComplite;

@@ -61,7 +61,6 @@ public class ScoreSaver : MonoBehaviour
     }
 }
 
-[SerializeField]
 public class ScoreSave
 {
     public int Score;

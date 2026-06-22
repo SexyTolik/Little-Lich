@@ -130,17 +130,16 @@ public class GlobalMapSaver : MonoBehaviour
     {
         if (File.Exists(path))
         {
-            Debug.Log("Чекер нашел сейв и прогрес = " + save.CompanyInProgress);
+            Debug.Log("пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ = " + save.CompanyInProgress);
             return save.CompanyInProgress;
         }
         else
         {
-            Debug.Log("ненаход");
+            Debug.Log("пїЅпїЅпїЅпїЅпїЅпїЅпїЅ");
             return false;
         }
     }
 }
-[SerializeField]
 public class GameSave
 {
     public string SelectedMobs = JsonUtility.ToJson(("",""));
