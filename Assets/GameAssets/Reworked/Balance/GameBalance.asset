@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6b24d78dd2f8e2458b77dfc864bb698, type: 3}
+  m_Name: GameBalance
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.GameBalance
+  StarterWeapon: {fileID: 11400000, guid: 3c3a33e8a7dd9724384c16e4cf8d3cac, type: 2}
+  StarterMinion: {fileID: 11400000, guid: ee965b91d48ee764582daf3dfc78ff00, type: 2}
+  Weapons:
+  - {fileID: 11400000, guid: 3c3a33e8a7dd9724384c16e4cf8d3cac, type: 2}
+  - {fileID: 11400000, guid: 364f14373fafe0c4e9173bd120fe4f3e, type: 2}
+  - {fileID: 11400000, guid: 53ca8eccb48be8148a5798cb083f80bf, type: 2}
+  - {fileID: 11400000, guid: 1f6c6090a7231c14e88d7039e1862c51, type: 2}
+  - {fileID: 11400000, guid: fb934ad515e63f6478bc33cc42678cf3, type: 2}
+  - {fileID: 11400000, guid: bd9344015629e144d8b2efaa5295a188, type: 2}
+  - {fileID: 11400000, guid: 97135b19daa7b5a45a45b3eb7de3f416, type: 2}
+  - {fileID: 11400000, guid: 138427a6d34cef646a261da4e9747bf4, type: 2}
+  - {fileID: 11400000, guid: 7cd233df202f94b41b2aafd3f72d5d2b, type: 2}
+  - {fileID: 11400000, guid: 711fd82573b788645a7a4e1f30ead249, type: 2}
+  - {fileID: 11400000, guid: 79032de0f0eb00749acbd1427ed25126, type: 2}
+  - {fileID: 11400000, guid: 785598b7057c8bf4c85013edf1bca457, type: 2}
+  - {fileID: 11400000, guid: 99b6f11d5ba021e4b82fe4c90ff67005, type: 2}
+  Minions:
+  - Unit: {fileID: 11400000, guid: ee965b91d48ee764582daf3dfc78ff00, type: 2}
+    Price: 0
+  - Unit: {fileID: 11400000, guid: cb3d3ff9f2b49904fb41cd72d3103262, type: 2}
+    Price: 30
+  - Unit: {fileID: 11400000, guid: e7ed538d6b61cdf4d99813e25d3b5342, type: 2}
+    Price: 50
+  - Unit: {fileID: 11400000, guid: 15ef16eeb509bba48be818ff70293abb, type: 2}
+    Price: 45
+  - Unit: {fileID: 11400000, guid: 68aa9dba7575581438f8454d5d050b7f, type: 2}
+    Price: 65
+  - Unit: {fileID: 11400000, guid: 673a0d68dd072c1468ed99937f9b1bd8, type: 2}
+    Price: 110
+  Enemies:
+  - Unit: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+    FirstWave: 1
+    Souls: 1
+  - Unit: {fileID: 11400000, guid: debccc43dd10fc54e85dc8f3d9ad76ac, type: 2}
+    FirstWave: 2
+    Souls: 1
+  - Unit: {fileID: 11400000, guid: b2ffbab6e2862f6469d115dba0ece9f8, type: 2}
+    FirstWave: 3
+    Souls: 2
+  - Unit: {fileID: 11400000, guid: ebced2b284a480142b2b0139acb22b5a, type: 2}
+    FirstWave: 4
+    Souls: 2
+  - Unit: {fileID: 11400000, guid: 5f4017f28c9937f459f62544986326b4, type: 2}
+    FirstWave: 5
+    Souls: 3
+  - Unit: {fileID: 11400000, guid: 2c4cc9807444fae4582e3ab9309ab327, type: 2}
+    FirstWave: 6
+    Souls: 4
+  - Unit: {fileID: 11400000, guid: 945d8662d67d24240a68be1e88b23e76, type: 2}
+    FirstWave: 7
+    Souls: 4
+  - Unit: {fileID: 11400000, guid: f85bf0a5f0c65ae40ac2a5e56b060d94, type: 2}
+    FirstWave: 8
+    Souls: 5
+  Rooms:
+  - {fileID: 720042188904447518, guid: d9b4ca31760d4d54c855cc3ef6f306bd, type: 3}
+  - {fileID: 3717780655159414740, guid: c477527bf3309a04da955e0220f43fb5, type: 3}
+  MetaUpgrades: {fileID: 11400000, guid: 5df541177cc5c0b4a9ff64dbd077a4ec, type: 2}
+  WeaponSaleFraction: 0.5
+  MinimumWeaponSale: 1
+  Health: 100
+  Mana: 45
+  ManaRegen: 1
+  MoveSpeed: 3
+  ArmyCapacity: 5
+  CorpseRange: 3
+  FirstWaveSize: 5
+  MaxEnemiesAlive: 24
+  MaxWaveSize: 90
+  EnemiesPerWave: 1.25
+  SpawnInterval: 1.15
+  HealthGrowth: 0.1
+  DamageGrowth: 0.07
+  SpinPrice: 4
+  SpinPricePerWave: 1
+  InteractDistance: 2.8
+  SpinSeconds: 1.8
+  Feedback:
+    HeavyHitStopFrames: 2
+    FinisherHitStopFrames: 3
+    HeavyMeleeDamage: 12
+    HeavyPlayerDamage: 12
+    CameraShake: 0.1
+    SoundVolume: 0.7
+    ParticleAmount: 1
+    DamageNumbers: 1

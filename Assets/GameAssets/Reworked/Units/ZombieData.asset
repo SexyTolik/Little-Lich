@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f98ff977d4634c4bbf9811d32a29275, type: 3}
+  m_Name: ZombieData
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.UnitDefinition
+  Id: ZombieData
+  DisplayName: "\u0417\u043E\u043C\u0431\u0438"
+  Prefab: {fileID: 1057205244890032048, guid: 2bc79d0d30b6e4d4c8c5a8e8a34a4d10, type: 3}
+  Icon: {fileID: 1321065871, guid: 770874c9a4e220549af1a3995732ea54, type: 3}
+  MirrorLeftFacing: 0
+  DeathGhostAnimation: {fileID: 0}
+  Health: 20
+  Speed: 6.6
+  Vision: 4
+  Range: 1
+  Damage: 3
+  AttackDelay: 1
+  Tier: 0
+  CorpseCost: 1
+  ManaCost: 5
+  SummonCooldown: 2.5
+  Ranged: 0
+  AttackWindup: 0.2
+  AttackStrike: 0.1
+  AttackRecovery: 0.18
+  AttackSwingAngle: 120
+  AttackBodyMotion: 0.1
+  MeleeEffect: 0
+  Ability: 0
+  RetreatDistance: 0
+  ChargeSeconds: 0
+  AbilityRadius: 0
+  AbilitySpeed: 0
+  ExplosionDamage: 0
+  ChainTargets: 3
+  ChainDamageMultiplier: 0.7
+  VolleyAngle: 45

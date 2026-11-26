@@ -1,0 +1,84 @@
+SUCCESS
+PASS enemy-arrow imported and referenced
+PASS enemy-fireball imported and referenced
+PASS enemy-claw imported and referenced
+PASS enemy-charge imported and referenced
+PASS VillagerData starts an attack animation
+PASS VillagerData does not hit immediately
+PASS VillagerData has a visible anticipation pose
+PASS VillagerData animation leaves collider/root in place
+PASS VillagerData applies damage at the strike
+PASS VillagerData hits only once during strike/recovery
+PASS VillagerData restores its neutral pose
+PASS MinerData starts an attack animation
+PASS MinerData does not hit immediately
+PASS MinerData has a visible anticipation pose
+PASS MinerData animation leaves collider/root in place
+PASS MinerData applies damage at the strike
+PASS MinerData hits only once during strike/recovery
+PASS MinerData restores its neutral pose
+PASS KnightData starts an attack animation
+PASS KnightData does not hit immediately
+PASS KnightData has a visible anticipation pose
+PASS KnightData animation leaves collider/root in place
+PASS KnightData applies damage at the strike
+PASS KnightData hits only once during strike/recovery
+PASS KnightData restores its neutral pose
+PASS Brigadier starts an attack animation
+PASS Brigadier does not hit immediately
+PASS Brigadier has a visible anticipation pose
+PASS Brigadier animation leaves collider/root in place
+PASS Brigadier applies damage at the strike
+PASS Brigadier hits only once during strike/recovery
+PASS Brigadier restores its neutral pose
+PASS ArcherData starts an attack animation
+PASS ArcherData does not hit immediately
+PASS ArcherData has a visible anticipation pose
+PASS ArcherData animation leaves collider/root in place
+PASS ArcherData releases expected projectile count
+PASS ArcherData uses new projectile art
+PASS ArcherData projectile deals real damage
+PASS CoolArcher starts an attack animation
+PASS CoolArcher does not hit immediately
+PASS CoolArcher has a visible anticipation pose
+PASS CoolArcher animation leaves collider/root in place
+PASS CoolArcher releases expected projectile count
+PASS CoolArcher uses new projectile art
+PASS Elite archer keeps a central arrow and two at +/-45 degrees
+PASS CoolArcher projectile deals real damage
+PASS MageBlu starts an attack animation
+PASS MageBlu does not hit immediately
+PASS MageBlu has a visible anticipation pose
+PASS MageBlu animation leaves collider/root in place
+PASS MageBlu releases expected projectile count
+PASS MageBlu uses new projectile art
+PASS MageBlu projectile deals real damage
+PASS MageRed starts an attack animation
+PASS MageRed does not hit immediately
+PASS MageRed has a visible anticipation pose
+PASS MageRed animation leaves collider/root in place
+PASS Red mage charge glyph remains compact
+PASS Red mage releases actual lightning after charge
+PASS VillagerData starts an attack animation
+PASS Melee attack can be dodged: range
+PASS VillagerData starts an attack animation
+PASS Melee attack can be dodged: behind
+PASS VillagerData starts an attack animation
+PASS Melee attack can be dodged: cover
+PASS MinerData starts an attack animation
+PASS Pause freezes both windup and damage
+PASS Windup resumes after pause
+PASS VillagerData starts an attack animation
+PASS Pending strike is cancelled on death
+PASS VillagerData starts an attack animation
+PASS Pending strike is cancelled on disable
+PASS VillagerData starts an attack animation
+PASS Pending strike is cancelled on room reset
+PASS MageBlu starts an attack animation
+PASS Blue mage interrupts casting and retreats from a close threat
+PASS Interrupted fireball cast creates no projectile
+PASS MageRed starts an attack animation
+PASS Chain lightning reaches two minions and player
+PASS Red mage prioritizes minions and damage decreases along the chain
+PASS T700 starts an attack animation
+PASS T700 charge remains compact after enemy VFX changes

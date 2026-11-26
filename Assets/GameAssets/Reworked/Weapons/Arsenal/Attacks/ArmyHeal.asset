@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: baa79879db76f914ca7a50f1575a61cc, type: 3}
+  m_Name: ArmyHeal
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.WeaponAttackDefinition
+  DisplayName: "\u0418\u0441\u0446\u0435\u043B\u0435\u043D\u0438\u0435 \u0430\u0440\u043C\u0438\u0438"
+  Kind: 8
+  Damage: 0
+  Cooldown: 7
+  ManaCost: 15
+  MaxManaCostFraction: 0
+  Range: 20
+  Radius: 2
+  ProjectileSpeed: 10
+  Duration: 3
+  LifeSteal: 0
+  Count: 1
+  Tint: {r: 1, g: 0.8, b: 0.3, a: 1}
+  ProjectileSprite: {fileID: 0}

@@ -1,0 +1,58 @@
+SUCCESS
+PASS Six-level profile migrates without shifting old upgrades
+PASS Profile migration preserves souls and starting weapon
+PASS Speed upgrade has 10 configurable levels at 3% each
+PASS Speed purchase saves level and correct price
+PASS Speed upgrade level 2 can be purchased
+PASS Speed upgrade level 3 can be purchased
+PASS Speed upgrade level 4 can be purchased
+PASS Speed upgrade level 5 can be purchased
+PASS Speed upgrade level 6 can be purchased
+PASS Speed upgrade level 7 can be purchased
+PASS Speed upgrade level 8 can be purchased
+PASS Speed upgrade level 9 can be purchased
+PASS Speed upgrade level 10 can be purchased
+PASS Speed upgrade cannot exceed level 10
+PASS Speed upgrade affects actual player movement speed
+PASS Actual movement scales by 30% (baseline 2,586, boosted 3,362)
+PASS Upgrade prefab contains 7 rows and 70 level cells
+PASS Speed row localized in en
+PASS Speed row localized in ru
+PASS Speed row purchase button and percentage display work
+PASS Blue mage does not retreat immediately when approached
+PASS Mage starts retreat after reaction delay and cancels charging once
+PASS Mage continues retreat outside enter radius but inside safe radius
+PASS Pursuit across retreat threshold does not alternate running and casting
+PASS Mage stops at safe distance before turning to cast
+PASS Mage resumes attacking after settle delay
+PASS Wheel has only weapon/minion rewards 0
+PASS Wheel has only weapon/minion rewards 1
+PASS Wheel has only weapon/minion rewards 2
+PASS Wheel has only weapon/minion rewards 3
+PASS Wheel has only weapon/minion rewards 4
+PASS Wheel has only weapon/minion rewards 5
+PASS Wheel has only weapon/minion rewards 6
+PASS Wheel has only weapon/minion rewards 7
+PASS Wheel has only weapon/minion rewards 8
+PASS Wheel has only weapon/minion rewards 9
+PASS Wheel has only weapon/minion rewards 10
+PASS Wheel has only weapon/minion rewards 11
+PASS Wheel has only weapon/minion rewards 12
+PASS Wheel has only weapon/minion rewards 13
+PASS Wheel has only weapon/minion rewards 14
+PASS Wheel has only weapon/minion rewards 15
+PASS Wheel has only weapon/minion rewards 16
+PASS Wheel has only weapon/minion rewards 17
+PASS Wheel has only weapon/minion rewards 18
+PASS Wheel has only weapon/minion rewards 19
+PASS Wheel spin stores awarded weapon directly in a free inventory slot
+PASS Weapon wheel reward creates no floor pickup
+PASS Wheel spin never heals player
+PASS Full inventory opens a direct reward replacement without ground object
+PASS Reward replacement equips selected slot and clears modal
+PASS Reward replacement sells old weapon for correct run souls and creates no floor pickup
+PASS Selling replaced reward weapon immediately refreshes HUD currency
+PASS Declining reward preserves all existing weapons
+PASS Entering actual room portal fully restores current max mana
+PASS Portal restores mana without healing health
+PASS Room transition preserves inventory

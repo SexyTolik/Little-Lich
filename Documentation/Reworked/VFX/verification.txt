@@ -1,0 +1,59 @@
+SUCCESS
+PASS 13 configured sprites load at runtime
+PASS spectral sprite imported for pixel rendering
+PASS poison sprite imported for pixel rendering
+PASS cursed sprite imported for pixel rendering
+PASS slash sprite imported for pixel rendering
+PASS bird sprite imported for pixel rendering
+PASS scarab sprite imported for pixel rendering
+PASS obsidian sprite imported for pixel rendering
+PASS spike sprite imported for pixel rendering
+PASS pipe sprite imported for pixel rendering
+PASS rune sprite imported for pixel rendering
+PASS impact sprite imported for pixel rendering
+PASS shockwave sprite imported for pixel rendering
+PASS healing sprite imported for pixel rendering
+PASS 15 weapons included in VFX smoke check
+PASS Apprentice primary executes
+PASS Apprentice secondary executes
+PASS Apprentice legacy animation cannot overwrite new sprite
+PASS AncientScepter primary projectile uses new art
+PASS AncientScepter secondary executes
+PASS ArthurSword primary executes
+PASS ArthurSword secondary executes
+PASS BloodDagger primary executes
+PASS BloodDagger secondary executes
+PASS CrystalShard primary executes
+PASS CrystalShard secondary executes
+PASS CursedWand primary projectile uses new art
+PASS CursedWand secondary executes
+PASS CursedWand secondary projectile uses new art
+PASS DeadGrimoire primary projectile uses new art
+PASS DeadGrimoire secondary executes
+PASS DeadGrimoire secondary projectile uses new art
+PASS MageStaff primary executes
+PASS MageStaff secondary executes
+PASS MetalStaff primary executes
+PASS MetalStaff secondary executes
+PASS MetalStaff secondary projectile uses new art
+PASS ObsidianStaff primary projectile uses new art
+PASS ObsidianStaff secondary executes
+PASS RuneSword primary executes
+PASS RuneSword secondary executes
+PASS Mine uses new rune art
+PASS Rune art preserves physical trigger radius
+PASS ScaryStaff primary executes
+PASS ScaryStaff secondary executes
+PASS ScaryStaff secondary projectile uses new art
+PASS StoneSword primary executes
+PASS StoneSword secondary executes
+PASS Ossuary primary executes
+PASS Ossuary secondary executes
+PASS Ossuary legacy animation cannot overwrite new sprite
+PASS Whisper primary executes
+PASS Whisper secondary executes
+PASS Whisper legacy animation cannot overwrite new sprite
+PASS Repeated impact bursts reuse pooled objects: 1
+PASS Sprite effects freeze on pause
+PASS Room cleanup clears active and pooled sprite effects
+PASS Pool remains usable after room cleanup

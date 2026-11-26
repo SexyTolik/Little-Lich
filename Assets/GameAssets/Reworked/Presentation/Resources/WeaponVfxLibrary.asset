@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37927511d92e2f64f90269096fa8ddba, type: 3}
+  m_Name: WeaponVfxLibrary
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.WeaponVfxLibrary
+  Effects:
+  - Id: spectral
+    Sprite: {fileID: 21300000, guid: 63277f4b1e0ca764db1ee073c50c2943, type: 3}
+    WorldSize: 0.8
+    Lifetime: 0.2
+  - Id: poison
+    Sprite: {fileID: 21300000, guid: 9554b6c7dac3f9446b809c51df76704e, type: 3}
+    WorldSize: 0.7
+    Lifetime: 0.2
+  - Id: cursed
+    Sprite: {fileID: 21300000, guid: 9afe133b12ffe764cb6a9730b6cedd96, type: 3}
+    WorldSize: 1
+    Lifetime: 0.2
+  - Id: slash
+    Sprite: {fileID: 21300000, guid: 1e6f94b91eac6604bac30b3f8705061c, type: 3}
+    WorldSize: 0.9
+    Lifetime: 0.16
+  - Id: bird
+    Sprite: {fileID: 21300000, guid: 3b1d016207d481842927b239c72d30c2, type: 3}
+    WorldSize: 0.7
+    Lifetime: 0.2
+  - Id: scarab
+    Sprite: {fileID: 21300000, guid: 8843e90b29ed19a46b3951c3fbbca5a8, type: 3}
+    WorldSize: 0.65
+    Lifetime: 0.2
+  - Id: obsidian
+    Sprite: {fileID: 21300000, guid: 9ca21338ddf22b646935ff8274b88df2, type: 3}
+    WorldSize: 0.8
+    Lifetime: 0.2
+  - Id: spike
+    Sprite: {fileID: 21300000, guid: e3f96fcb7c8745e4ba6917a10c45c34e, type: 3}
+    WorldSize: 1.1
+    Lifetime: 0.5
+  - Id: pipe
+    Sprite: {fileID: 21300000, guid: c6c2c51d011d1ec4490c6292a6c54259, type: 3}
+    WorldSize: 0.9
+    Lifetime: 0.2
+  - Id: rune
+    Sprite: {fileID: 21300000, guid: 0553cdf5813c81d44afb95fc62806f57, type: 3}
+    WorldSize: 2
+    Lifetime: 6
+  - Id: impact
+    Sprite: {fileID: 21300000, guid: 11b3b3bf7ee1dd045a4e8885ccdc46a5, type: 3}
+    WorldSize: 0.65
+    Lifetime: 0.18
+  - Id: shockwave
+    Sprite: {fileID: 21300000, guid: e3ae8e6ffb619ad46a6ea0a02814d7af, type: 3}
+    WorldSize: 4
+    Lifetime: 0.48
+  - Id: healing
+    Sprite: {fileID: 21300000, guid: 2e519686d3db4cb4483728500af9ddb2, type: 3}
+    WorldSize: 0.85
+    Lifetime: 0.5
+  - Id: enemy-fireball
+    Sprite: {fileID: 21300000, guid: 67f95946cf3a82942835ec223f52474b, type: 3}
+    WorldSize: 0.85
+    Lifetime: 0.3
+  - Id: enemy-arrow
+    Sprite: {fileID: 21300000, guid: f84545d5b87051945a6b9cc4ae3bd712, type: 3}
+    WorldSize: 0.85
+    Lifetime: 0.2
+  - Id: enemy-claw
+    Sprite: {fileID: 21300000, guid: 1e92a0edaf964a84181dd3bec37a4d21, type: 3}
+    WorldSize: 1.1
+    Lifetime: 0.16
+  - Id: enemy-charge
+    Sprite: {fileID: 21300000, guid: 635d6d332516f5441a1541b698d5fec4, type: 3}
+    WorldSize: 0.65
+    Lifetime: 0.3

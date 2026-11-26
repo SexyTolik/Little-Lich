@@ -1,0 +1,1924 @@
+fileFormatVersion: 2
+guid: 9afe133b12ffe764cb6a9730b6cedd96
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4417745874175186453
+    second: CursedOrb_0
+  - first:
+      213: -8177025940169504952
+    second: CursedOrb_1
+  - first:
+      213: -1768485855414652310
+    second: CursedOrb_2
+  - first:
+      213: -7588349900504744322
+    second: CursedOrb_3
+  - first:
+      213: -7456486764550855838
+    second: CursedOrb_4
+  - first:
+      213: -775326336013948994
+    second: CursedOrb_5
+  - first:
+      213: -8106806767873356936
+    second: CursedOrb_6
+  - first:
+      213: 6026195892510029733
+    second: CursedOrb_7
+  - first:
+      213: -5741703481190998021
+    second: CursedOrb_8
+  - first:
+      213: -904619895569682117
+    second: CursedOrb_9
+  - first:
+      213: -5768216245911923774
+    second: CursedOrb_10
+  - first:
+      213: 4807377899901739852
+    second: CursedOrb_11
+  - first:
+      213: 5245117656712882648
+    second: CursedOrb_12
+  - first:
+      213: 9009913937213820018
+    second: CursedOrb_13
+  - first:
+      213: 2883662472834131894
+    second: CursedOrb_14
+  - first:
+      213: -8269938174983874088
+    second: CursedOrb_15
+  - first:
+      213: -4874576136228842259
+    second: CursedOrb_16
+  - first:
+      213: -4818289198790698712
+    second: CursedOrb_17
+  - first:
+      213: 8258203668934279778
+    second: CursedOrb_18
+  - first:
+      213: -7311429676275975881
+    second: CursedOrb_19
+  - first:
+      213: 5501877216249863037
+    second: CursedOrb_20
+  - first:
+      213: 8018254395274685485
+    second: CursedOrb_21
+  - first:
+      213: 4916288971967980601
+    second: CursedOrb_22
+  - first:
+      213: -806660277517899419
+    second: CursedOrb_23
+  - first:
+      213: 1371505424190480567
+    second: CursedOrb_24
+  - first:
+      213: 5795910943739064058
+    second: CursedOrb_25
+  - first:
+      213: 8520451764397663382
+    second: CursedOrb_26
+  - first:
+      213: -2788474550953189006
+    second: CursedOrb_27
+  - first:
+      213: -3417192520291633390
+    second: CursedOrb_28
+  - first:
+      213: -7919806902590743405
+    second: CursedOrb_29
+  - first:
+      213: 5349325743765397622
+    second: CursedOrb_30
+  - first:
+      213: -2478951988672951449
+    second: CursedOrb_31
+  - first:
+      213: 6708659702483561265
+    second: CursedOrb_32
+  - first:
+      213: 6978694454860552852
+    second: CursedOrb_33
+  - first:
+      213: -8409397669519593974
+    second: CursedOrb_34
+  - first:
+      213: -7909999857749933845
+    second: CursedOrb_35
+  - first:
+      213: 1437080601535917673
+    second: CursedOrb_36
+  - first:
+      213: -4716588858226134396
+    second: CursedOrb_37
+  - first:
+      213: 4910469624023261036
+    second: CursedOrb_38
+  - first:
+      213: -418475528478696080
+    second: CursedOrb_39
+  - first:
+      213: -6543363318174062886
+    second: CursedOrb_40
+  - first:
+      213: -6778979098803505458
+    second: CursedOrb_41
+  - first:
+      213: -1529124003590246703
+    second: CursedOrb_42
+  - first:
+      213: 6850619270822619718
+    second: CursedOrb_43
+  - first:
+      213: -2598292265903086734
+    second: CursedOrb_44
+  - first:
+      213: 528613094123028372
+    second: CursedOrb_45
+  - first:
+      213: -8876109370571272994
+    second: CursedOrb_46
+  - first:
+      213: -2245897687291983474
+    second: CursedOrb_47
+  - first:
+      213: 8515549191695140159
+    second: CursedOrb_48
+  - first:
+      213: 7053039046313719814
+    second: CursedOrb_49
+  - first:
+      213: -4549780340801294047
+    second: CursedOrb_50
+  - first:
+      213: 7327715593913961791
+    second: CursedOrb_51
+  - first:
+      213: -4819243319070560356
+    second: CursedOrb_52
+  - first:
+      213: -696653120995491040
+    second: CursedOrb_53
+  - first:
+      213: -7015183391663957053
+    second: CursedOrb_54
+  - first:
+      213: -7913119833391525160
+    second: CursedOrb_55
+  - first:
+      213: -4877984809024091959
+    second: CursedOrb_56
+  - first:
+      213: -211691573655595519
+    second: CursedOrb_57
+  - first:
+      213: 5457814773335761388
+    second: CursedOrb_58
+  - first:
+      213: -5236930711613884230
+    second: CursedOrb_59
+  - first:
+      213: 2064853954047687568
+    second: CursedOrb_60
+  - first:
+      213: 8989897335998516480
+    second: CursedOrb_61
+  - first:
+      213: 880427838687727912
+    second: CursedOrb_62
+  - first:
+      213: 165469721333162668
+    second: CursedOrb_63
+  - first:
+      213: 4341926634854332007
+    second: CursedOrb_64
+  - first:
+      213: -734195197390355868
+    second: CursedOrb_65
+  - first:
+      213: -4309261510235862232
+    second: CursedOrb_66
+  - first:
+      213: 557158395827762777
+    second: CursedOrb_67
+  - first:
+      213: -5843191066670056006
+    second: CursedOrb_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CursedOrb_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 1175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516d822677cfe4d30800000000000000
+      internalID: 4417745874175186453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_1
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1075
+        width: 106
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847ca0d2b3e558e80800000000000000
+      internalID: -8177025940169504952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_2
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1089
+        width: 55
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62f4bdfb731577e0800000000000000
+      internalID: -1768485855414652310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_3
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1156
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e3b0568f3c0b690800000000000000
+      internalID: -7588349900504744322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_4
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1164
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2636b863bcc358890800000000000000
+      internalID: -7456486764550855838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_5
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1162
+        width: 66
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb722e42ecc7d35f0800000000000000
+      internalID: -775326336013948994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_6
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1173
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b0d224236de7f80800000000000000
+      internalID: -8106806767873356936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_7
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1172
+        width: 212
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a77aff6c3951a350800000000000000
+      internalID: 6026195892510029733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_8
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1141
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff9cfdca1f5150b0800000000000000
+      internalID: -5741703481190998021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_9
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1148
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3171d37ff42273f0800000000000000
+      internalID: -904619895569682117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_10
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1114
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c358cab2ed23ffa0800000000000000
+      internalID: -5768216245911923774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_11
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1128
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43e4b8babc37b240800000000000000
+      internalID: 4807377899901739852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_12
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1115
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9208d08b66ac840800000000000000
+      internalID: 5245117656712882648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_13
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1115
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c88744df4a90d70800000000000000
+      internalID: 9009913937213820018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_14
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1080
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b72761adb3d40820800000000000000
+      internalID: 2883662472834131894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_15
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1082
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9d4adbb074b3d80800000000000000
+      internalID: -8269938174983874088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_16
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1084
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4db79a4d60a5cb0800000000000000
+      internalID: -4874576136228842259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_17
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1092
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8299af8808ff12db0800000000000000
+      internalID: -4818289198790698712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_18
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1076
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262c7a9ab780b9270800000000000000
+      internalID: 8258203668934279778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_19
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1078
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73932517275988a90800000000000000
+      internalID: -7311429676275975881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_20
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1064
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b53609d289a5c40800000000000000
+      internalID: 5501877216249863037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_21
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1055
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cef05d3ef864f60800000000000000
+      internalID: 8018254395274685485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_22
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1060
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934625bb5ca2a3440800000000000000
+      internalID: 4916288971967980601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_23
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1028
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569a02060ca2ec4f0800000000000000
+      internalID: -806660277517899419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_24
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1026
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b02560bae0980310800000000000000
+      internalID: 1371505424190480567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_25
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1014
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afead579b463f6050800000000000000
+      internalID: 5795910943739064058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_26
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 875
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694e5c68cb9be3670800000000000000
+      internalID: 8520451764397663382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_27
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 805
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271e73d7b295d49d0800000000000000
+      internalID: -2788474550953189006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_28
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 803
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21735e20281b390d0800000000000000
+      internalID: -3417192520291633390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_29
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 779
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c54614591371290800000000000000
+      internalID: -7919806902590743405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_30
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 781
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6702df80c6f9c3a40800000000000000
+      internalID: 5349325743765397622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_31
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 769
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b86e3ec4ef89dd0800000000000000
+      internalID: -2478951988672951449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_32
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 757
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ba2859472f91d50800000000000000
+      internalID: 6708659702483561265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_33
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 749
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a93f9c1ad49d060800000000000000
+      internalID: 6978694454860552852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_34
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 749
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e694ddf51db4b80800000000000000
+      internalID: -8409397669519593974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_35
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 697
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0cc61d9090a3290800000000000000
+      internalID: -7909999857749933845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_36
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 706
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e2720713981f310800000000000000
+      internalID: 1437080601535917673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_37
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 684
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482bdd94c6f4b8eb0800000000000000
+      internalID: -4716588858226134396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_38
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 660
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f90443b1e752440800000000000000
+      internalID: 4910469624023261036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_39
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 633
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d55d959b6413af0800000000000000
+      internalID: -418475528478696080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_40
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 558
+        width: 80
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6e9e7fabd4135a0800000000000000
+      internalID: -6543363318174062886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_41
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 485
+        width: 54
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6f40c1d6a3ce1a0800000000000000
+      internalID: -6778979098803505458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_42
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 420
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1deea7402d577cae0800000000000000
+      internalID: -1529124003590246703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_43
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 378
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ae3d04ee9421f50800000000000000
+      internalID: 6850619270822619718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_44
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 376
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273a33453f201fbd0800000000000000
+      internalID: -2598292265903086734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_45
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 355
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fb2d2fec2065700800000000000000
+      internalID: 528613094123028372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_46
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 318
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc459b1e89b1d480800000000000000
+      internalID: -8876109370571272994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_47
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 274
+        width: 51
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e890713e3f7f4d0e0800000000000000
+      internalID: -2245897687291983474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_48
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 278
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f358a5e5fde4d2670800000000000000
+      internalID: 8515549191695140159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 246
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6083d7ed4ad61e160800000000000000
+      internalID: 7053039046313719814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_50
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 256
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121bb74c2eeebd0c0800000000000000
+      internalID: -4549780340801294047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_51
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 243
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d055e328641b560800000000000000
+      internalID: 7327715593913961791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_52
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 178
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fef981cbb9e1db0800000000000000
+      internalID: -4819243319070560356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_53
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 159
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023856f6dadf456f0800000000000000
+      internalID: -696653120995491040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_54
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 160
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb56a19fdf05ae90800000000000000
+      internalID: -7015183391663957053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_55
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 130
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d29991ef63fe2290800000000000000
+      internalID: -7913119833391525160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_56
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 102
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c80e5e29aaed4cb0800000000000000
+      internalID: -4877984809024091959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_57
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 119
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1069056a2abef0df0800000000000000
+      internalID: -211691573655595519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_58
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 119
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1ae8e9e9d0ebb40800000000000000
+      internalID: 5457814773335761388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_59
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 117
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8bbe4a34fa257b0800000000000000
+      internalID: -5236930711613884230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_60
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 79
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bb21c2bb5d7ac10800000000000000
+      internalID: 2064853954047687568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_61
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 95
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d0c6f1ff782cc70800000000000000
+      internalID: 8989897335998516480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_62
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821d85f5478e73c00800000000000000
+      internalID: 880427838687727912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_63
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 51
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca26529b5dddb4200800000000000000
+      internalID: 165469721333162668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_64
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 53
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766bc47154f914c30800000000000000
+      internalID: 4341926634854332007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_65
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 29
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46200cf9b5d9fc5f0800000000000000
+      internalID: -734195197390355868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_66
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 2
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bc026ec7d6234c0800000000000000
+      internalID: -4309261510235862232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_67
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 17
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956b0faeb9c6bb700800000000000000
+      internalID: 557158395827762777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CursedOrb_68
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 17
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd3564fea0d8eea0800000000000000
+      internalID: -5843191066670056006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CursedOrb_0: 4417745874175186453
+      CursedOrb_1: -8177025940169504952
+      CursedOrb_10: -5768216245911923774
+      CursedOrb_11: 4807377899901739852
+      CursedOrb_12: 5245117656712882648
+      CursedOrb_13: 9009913937213820018
+      CursedOrb_14: 2883662472834131894
+      CursedOrb_15: -8269938174983874088
+      CursedOrb_16: -4874576136228842259
+      CursedOrb_17: -4818289198790698712
+      CursedOrb_18: 8258203668934279778
+      CursedOrb_19: -7311429676275975881
+      CursedOrb_2: -1768485855414652310
+      CursedOrb_20: 5501877216249863037
+      CursedOrb_21: 8018254395274685485
+      CursedOrb_22: 4916288971967980601
+      CursedOrb_23: -806660277517899419
+      CursedOrb_24: 1371505424190480567
+      CursedOrb_25: 5795910943739064058
+      CursedOrb_26: 8520451764397663382
+      CursedOrb_27: -2788474550953189006
+      CursedOrb_28: -3417192520291633390
+      CursedOrb_29: -7919806902590743405
+      CursedOrb_3: -7588349900504744322
+      CursedOrb_30: 5349325743765397622
+      CursedOrb_31: -2478951988672951449
+      CursedOrb_32: 6708659702483561265
+      CursedOrb_33: 6978694454860552852
+      CursedOrb_34: -8409397669519593974
+      CursedOrb_35: -7909999857749933845
+      CursedOrb_36: 1437080601535917673
+      CursedOrb_37: -4716588858226134396
+      CursedOrb_38: 4910469624023261036
+      CursedOrb_39: -418475528478696080
+      CursedOrb_4: -7456486764550855838
+      CursedOrb_40: -6543363318174062886
+      CursedOrb_41: -6778979098803505458
+      CursedOrb_42: -1529124003590246703
+      CursedOrb_43: 6850619270822619718
+      CursedOrb_44: -2598292265903086734
+      CursedOrb_45: 528613094123028372
+      CursedOrb_46: -8876109370571272994
+      CursedOrb_47: -2245897687291983474
+      CursedOrb_48: 8515549191695140159
+      CursedOrb_49: 7053039046313719814
+      CursedOrb_5: -775326336013948994
+      CursedOrb_50: -4549780340801294047
+      CursedOrb_51: 7327715593913961791
+      CursedOrb_52: -4819243319070560356
+      CursedOrb_53: -696653120995491040
+      CursedOrb_54: -7015183391663957053
+      CursedOrb_55: -7913119833391525160
+      CursedOrb_56: -4877984809024091959
+      CursedOrb_57: -211691573655595519
+      CursedOrb_58: 5457814773335761388
+      CursedOrb_59: -5236930711613884230
+      CursedOrb_6: -8106806767873356936
+      CursedOrb_60: 2064853954047687568
+      CursedOrb_61: 8989897335998516480
+      CursedOrb_62: 880427838687727912
+      CursedOrb_63: 165469721333162668
+      CursedOrb_64: 4341926634854332007
+      CursedOrb_65: -734195197390355868
+      CursedOrb_66: -4309261510235862232
+      CursedOrb_67: 557158395827762777
+      CursedOrb_68: -5843191066670056006
+      CursedOrb_7: 6026195892510029733
+      CursedOrb_8: -5741703481190998021
+      CursedOrb_9: -904619895569682117
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

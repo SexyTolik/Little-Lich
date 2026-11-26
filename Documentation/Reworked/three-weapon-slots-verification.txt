@@ -1,0 +1,1 @@
+PASS: three fixed slots; click-to-equip; real 1/2/3 and numpad input; empty slot and pause guards; preserved cooldowns; selling active/nonactive with cyclic fallback; last weapon protected; pickup, full replacement and cancel; UI EN/RU at 120%. Profile and input settings restored.

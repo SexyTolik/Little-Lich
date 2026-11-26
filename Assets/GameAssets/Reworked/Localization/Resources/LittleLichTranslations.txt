@@ -1,0 +1,234 @@
+menu.title|LITTLE LICH|LITTLE LICH
+menu.tagline|Survive the endless rooms|Выживи в бесконечных комнатах
+menu.bank|Stored souls  {0}|Душ в хранилище  {0}
+menu.loadout|Starting weapon  {0}\nSummon slots  {1}  /  {2}|Стартовое оружие  {0}\nСлоты призыва  {1}  /  {2}
+menu.play|Enter the arena|На арену
+menu.bestiary|Bestiary|Бестиарий
+menu.shop|Starting loadout|Стартовый набор
+menu.settings|Settings|Настройки
+menu.back|Back|Назад
+settings.language|Game language|Язык игры
+settings.audio|Audio|Звук
+settings.music|Music|Музыка
+settings.effects|Sound effects|Звуковые эффекты
+settings.english|English|English
+settings.russian|Русский|Русский
+pause.short|Pause|Пауза
+pause.title|Paused|Пауза
+pause.resume|Resume|Продолжить
+run.restart|New run|Новый забег
+run.menu|Main menu|Главное меню
+hud.vitals|HP {0:0}/{1:0}   Mana {2:0}/{3:0}\nSouls  {4}|Здоровье {0:0}/{1:0}   Мана {2:0}/{3:0}\nДуши  {4}
+hud.wave|Wave {0}   Enemies {1}\nIncoming  {2}|Волна {0}   Врагов {1}\nЕщё появится  {2}
+hud.army|Army {0}/{1}   Corpses nearby {2}|Армия {0}/{1}   Трупов рядом {2}
+hud.summon|{0} · {1}\n{2:0.0} s|{0} · {1}\n{2:0.0} с
+hud.keys|WASD Move   •   LMB/RMB Attack   •   Q/E Summon   •   F Interact|WASD Движение   •   ЛКМ/ПКМ Атака   •   Q/E Призыв   •   F Взаимодействие
+hud.rotate|Rotate your phone to landscape|Поверни телефон горизонтально
+touch.attack|Attack|Удар
+touch.cast|Spell|Заклинание
+touch.interact|Interact|Действие
+wave.invalid|No enemies or spawn points configured for this room.|Для этой комнаты не настроены враги или точки появления.
+wave.started|Room {0}|Комната {0}
+shadow.arrived|Room cleared. Enter the portal when ready.|Комната зачищена. Войди в портал, когда будешь готов.
+shadow.touch|Tap Interact to speak to the Shadow|Нажми «Действие», чтобы поговорить с Тенью
+shadow.key|Press F to speak to the Shadow|Нажми F, чтобы поговорить с Тенью
+shadow.title|Wheel of Fortune|Колесо фортуны
+shadow.spin|Spin · {0} souls|Прокрутить · {0} душ
+shadow.next|Next wave|Следующая волна
+shadow.heal|Full heal|Лечение
+reward.title|A new summon|Новый миньон
+reward.summary|Reward  {0}\nSlot 1  {1}   •   Slot 2  {2}|Награда  {0}\nСлот 1  {1}   •   Слот 2  {2}
+reward.slot1|Equip slot 1|В слот 1
+reward.slot2|Equip slot 2|В слот 2
+reward.decline|Decline|Отказаться
+notice.army|Your army is full.|Достигнут предел армии.
+notice.corpses|Corpses needed nearby  {0}|Нужно трупов поблизости  {0}
+notice.mana|Not enough mana.|Недостаточно маны.
+notice.interact|Move closer to a weapon or the Shadow.|Подойди ближе к оружию или Тени.
+notice.target|No enemy in attack range.|В радиусе атаки нет врагов.
+notice.protected|This enemy is protected from annihilation.|Этот враг защищён от аннигиляции.
+notice.conversion|The enemy is protected or your army is full.|Враг защищён или армия уже полна.
+death.title|The Lich has fallen|Лич пал
+death.summary|Wave {0} · Defeated {1}\nSouls sent to storage  {2}|Волна {0} · Побеждено {1}\nДуш отправлено в хранилище  {2}
+bestiary.enemy|Enemy  •  HP {0:0}  •  Damage {1:0.#}  •  Speed {2:0.#}\nAttack {3:0.#} s  •  Range {4:0.#}  •  From wave {5}  •  Souls {6}|Враг  •  Здоровье {0:0}  •  Урон {1:0.#}  •  Скорость {2:0.#}\nАтака {3:0.#} с  •  Дальность {4:0.#}  •  С волны {5}  •  Души {6}
+bestiary.minion|Minion  •  HP {0:0}  •  Damage {1:0.#}  •  Speed {2:0.#}\nAttack {3:0.#} s  •  Range {4:0.#}  •  Summon {5:0.#} mana, {6} corpses, {7:0.#} s|Миньон  •  Здоровье {0:0}  •  Урон {1:0.#}  •  Скорость {2:0.#}\nАтака {3:0.#} с  •  Дальность {4:0.#}  •  Призыв {5:0.#} маны, {6} труп., {7:0.#} с
+shop.summon|Summon cost  {0:0.#} mana · {1} corpses · {2:0.#} s cooldown|Призыв  {0:0.#} маны · {1} труп. · {2:0.#} с перезарядки
+shop.buy|Buy · {0} souls|Купить · {0} душ
+shop.equip|Equip|Экипировать
+shop.equipped|Equipped|Экипировано
+shop.slot|Equip slot {0}|В слот {0}
+shop.slotEquipped|In slot {0}|В слоте {0}
+unit.VillagerData|Villager|Крестьянин
+unit.VillagerData.desc|A villager who rushes into melee.|Крестьянин бросается в ближний бой.
+unit.MinerData|Miner|Шахтёр
+unit.MinerData.desc|A miner who fights at close range.|Шахтёр атакует в ближнем бою.
+unit.ArcherData|Archer|Лучник
+unit.ArcherData.desc|Shoots arrows when there is a clear line of sight.|Выпускает стрелы, когда цель на прямой линии обзора.
+unit.KnightData|Knight|Рыцарь
+unit.KnightData.desc|A durable fighter who closes in for melee attacks.|Крепкий боец, который сближается для атаки.
+unit.Brigadier|Brigadier|Бригадир
+unit.Brigadier.desc|An experienced fighter who joins the later waves.|Опытный боец, который появляется в поздних волнах.
+unit.ZombieData|Zombie|Зомби
+unit.ZombieData.desc|A raised corpse that follows the Lich and attacks up close.|Поднятый мертвец следует за личом и атакует вблизи.
+unit.SceletonData|Skeleton|Скелет
+unit.SceletonData.desc|A skeletal servant that engages enemies in melee.|Костяной слуга вступает с врагами в ближний бой.
+unit.GhoulData|Ghoul|Гуль
+unit.GhoulData.desc|A graveborn ally that can also be raised by a conversion rune.|Кладбищенский союзник, которого также создаёт руна обращения.
+weapon.Apprentice|Apprentice Staff|Посох лича
+weapon.Apprentice.desc|A melee strike and a Death Ball that damages enemies and heals allies.|Удар вблизи и шар смерти, который ранит врагов и лечит союзников.
+weapon.Whisper|Whisper Staff|Посох шёпота
+weapon.Whisper.desc|A light strike and a quick, low-cost Death Ball.|Лёгкий удар и быстрый шар смерти с низкой стоимостью.
+weapon.Ossuary|Ossuary Staff|Костяной посох
+weapon.Ossuary.desc|A heavy strike and a larger, stronger Death Ball.|Тяжёлый удар и усиленный шар смерти с большим радиусом.
+weapon.ArthurSword|Arthur's Sword|Меч Артура
+weapon.ArthurSword.desc|A heavy slash and a blade that orbits the Lich.|Тяжёлый удар и клинок, вращающийся вокруг лича.
+weapon.AncientScepter|Ancient Scepter|Древний скипетр
+weapon.AncientScepter.desc|Launches a golden bird and restores the army's health.|Запускает золотую птицу и лечит армию.
+weapon.BloodDagger|Blood Dagger|Кинжал крови
+weapon.BloodDagger.desc|A quick thrust and a sweep for nearby enemies.|Быстрый выпад и размашистый удар по ближайшим врагам.
+weapon.CursedWand|Cursed Wand|Проклятая палочка
+weapon.CursedWand.desc|Fires a scarab at an enemy and can release a volley.|Посылает скарабея во врага и выпускает залп скарабеев.
+weapon.CrystalShard|Crystal Shard|Осколок кристалла
+weapon.CrystalShard.desc|A light strike and a lightning attack.|Лёгкий удар и атака молнией.
+weapon.MetalStaff|Metal Staff|Посох металла
+weapon.MetalStaff.desc|A solid strike and a launched metal pipe.|Уверенный удар и выстрел металлической трубой.
+weapon.StoneSword|Sword in the Stone|Меч в камне
+weapon.StoneSword.desc|A slow strike and a slam that opens a crater.|Медленный удар и обрушение, оставляющее кратер.
+weapon.MageStaff|Mage's Staff|Посох мага
+weapon.MageStaff.desc|Casts chain lightning and can annihilate a target.|Выпускает цепную молнию и может уничтожить цель.
+weapon.DeadGrimoire|Grimoire of the Dead|Гримуар мёртвых
+weapon.DeadGrimoire.desc|Casts a poison ball or unleashes a volley.|Выпускает ядовитый шар или залп снарядов.
+weapon.ScaryStaff|Grim Staff|Стрёмный посох
+weapon.ScaryStaff.desc|A light strike and a cursed projectile.|Лёгкий удар и проклятый снаряд.
+weapon.ObsidianStaff|Obsidian Staff|Посох обсидиана
+weapon.ObsidianStaff.desc|Fires a shard and conjures a ring of projectiles.|Выпускает осколок и создаёт кольцо снарядов.
+weapon.RuneSword|Rune Sword|Рунный меч
+weapon.RuneSword.desc|A thrust and a mine placed at your feet. An enemy stepping on it becomes a ghoul.|Выпад и руна-мина под ногами. Наступивший на неё враг превращается в гуля.
+hud.slots|Q  {0} ({1:0.0} s)   •   E  {2} ({3:0.0} s)|Q  {0} ({1:0.0} с)   •   E  {2} ({3:0.0} с)
+unit.MageBlu|Blue Mage|Синий маг
+unit.MageBlu.desc|Throws fireballs and retreats from nearby foes.|Бросает огненные шары и отступает, когда Лич или миньоны подходят близко.
+unit.MageRed|Red Mage|Красный маг
+unit.MageRed.desc|Charges a chain lightning attack that targets minions first.|Заряжается и выпускает цепную молнию. В первую очередь целится в миньонов.
+unit.CoolArcher|Elite Archer|Крутой лучник
+unit.CoolArcher.desc|Fires three arrows. The outer arrows fan out at 45 degrees.|Стреляет тремя стрелами. Две крайние отклоняются на 45 градусов.
+unit.Boomer|Boomer|Бумер
+unit.Boomer.desc|A slow, fragile minion that damages nearby enemies when it dies.|Медленный и хрупкий миньон. При смерти взрывается и ранит ближайших врагов.
+unit.CoolerSceleton|Skeleton Archer|Скелет с шляпой
+unit.CoolerSceleton.desc|Attacks enemies from a distance with a bow.|Стреляет по врагам из лука.
+unit.T700|T700|Т700
+unit.T700.desc|A sturdy robotic skeleton. Charges up and lunges through enemies.|Прочный робоскелет. Заряжается и делает выпад, поражая врагов на пути.
+menu.shopShort|Loadout|Набор
+ui.number|{0:0.#}|{0:0.#}
+ui.slotSelected|Slot {0} · Equipped|Слот {0} · выбран
+ui.slotAdd|Slot {0} +|Слот {0} +
+ui.bar|{0:0} / {1:0}|{0:0} / {1:0}
+ui.wave|Room {0}|Комната {0}
+ui.enemies|Enemies {0}|Враги {0}
+ui.incoming|Incoming {0}|Подходят {0}
+ui.army|Army {0} / {1}|Армия {0} / {1}
+ui.corpses|Corpses {0}|Трупы {0}
+ui.seconds|{0:0.0} s|{0:0.0} с
+ui.mouse|LMB / RMB|ЛКМ / ПКМ
+ui.summon|Summon|Призыв
+ui.interact|F · Interact|F · Действие
+ui.defeatWave|Room|Комната
+ui.defeatKills|Defeated|Побеждено
+ui.defeatSouls|Souls stored|Души в банке
+inventory.title|Inventory|Инвентарь
+inventory.empty|Empty slot|Пустой слот
+inventory.sell|Sell · {0}|Продать · {0}
+inventory.replace|Store {0}: choose a slot to replace|Сохранить {0}: выбери слот для замены
+upgrade.title|Upgrades|Прокачка
+upgrade.max|MAX|МАКС.
+upgrade.Damage|Damage|Урон
+upgrade.Health|Health|Здоровье
+upgrade.Mana|Mana capacity|Запас маны
+upgrade.ManaRegen|Mana regen / sec|Мана в секунду
+upgrade.HealthRegen|Health regen / sec|HP в секунду
+upgrade.CorpseRadius|Corpse radius|Радиус трупов
+settings.scale|UI scale|Масштаб UI
+run.end|End run early|Завершить досрочно
+hud.primary|{0} · {1:0.#} DMG · {2:0.#} mana|{0} · {1:0.#} урона · {2:0.#} маны
+hud.secondary|{0} · {1:0.#} mana|{0} · {1:0.#} маны
+hud.primaryTitle|PRIMARY / LMB|ОСНОВНАЯ / ЛКМ
+hud.secondaryTitle|SECONDARY / RMB|ВТОРАЯ / ПКМ
+hud.passiveTitle|PASSIVES|ПАССИВКИ
+hud.inventoryKey|I · Inventory|I · Инвентарь
+hud.closeKey|I / Esc · Close|I / Esc · Закрыть
+hud.scroll|Scroll for details|Прокрути для подробностей
+summon.corpses|{0} / {1} corpses|{0} / {1} трупов
+summon.ready|READY|ГОТОВО
+summon.cooldown|Ready in {0:0.0} s|Готово через {0:0.0} с
+summon.armyFull|Army is full|Армия заполнена
+summon.missingCorpses|Need {0} more corpse(s)|Нужно ещё трупов: {0}
+summon.missingMana|Need {0:0.#} more mana|Нужно ещё маны: {0:0.#}
+summon.unavailable|Unavailable|Недоступно
+context.portal|Enter the portal to continue|Войди в портал, чтобы продолжить
+context.shadow|F · Trade with the Shadow|F · Торговать с тенью
+context.shadowTouch|Interact · Trade with the Shadow|Действие · Торговать с тенью
+context.pickup|F · Pick up {0}|F · Подобрать: {0}
+context.pickupTouch|Interact · Pick up {0}|Действие · Подобрать: {0}
+inventory.equipped|EQUIPPED|ЭКИПИРОВАНО
+inventory.stored|STORED|В ИНВЕНТАРЕ
+inventory.lastWeapon|You cannot sell your last weapon|Последнее оружие нельзя продать
+inventory.pickup|NEW WEAPON|НОВОЕ ОРУЖИЕ
+inventory.active|Equipped weapon|Активное оружие
+inventory.reserve|Reserve slots|Запасные слоты
+info.damage|{0:0.#} damage|{0:0.#} урона
+info.mana|{0:0.#} mana|{0:0.#} маны
+info.maxManaFraction| ({0:0.#}% max)| ({0:0.#}% макс.)
+info.cooldown|Cooldown: {0:0.##} s|Перезарядка: {0:0.##} с
+info.lifetime|Lifetime: {0:0.##} s|Время жизни: {0:0.##} с
+info.count|Targets / projectiles: {0}|Целей / снарядов: {0}
+attack.Strike|Strike|Удар
+attack.Sweep|Sweep|Размах
+attack.LifeStealThrust|Vampiric thrust|Кровавый укол
+attack.Lightning|Lightning|Молния
+attack.ChainLightning|Chain lightning|Цепная молния
+attack.Annihilate|Annihilation|Аннигиляция
+attack.ConversionRune|Conversion rune|Руна обращения
+attack.GoldenBird|Golden bird|Золотая птица
+attack.HealArmy|Army healing|Лечение армии
+attack.Scarab|Scarab|Скарабей
+attack.ScarabVolley|Scarab volley|Залп скарабеев
+attack.OrbitSword|Orbiting blade|Вращающийся клинок
+attack.DashCrater|Crater slam|Обрушение
+attack.PoisonBall|Poison ball|Ядовитый шар
+attack.PoisonVolley|Poison volley|Ядовитый залп
+attack.CursedBall|Cursed ball|Проклятый шар
+attack.MetalPipe|Metal pipe|Металлическая труба
+attack.ObsidianBolt|Obsidian shard|Обсидиановый осколок
+attack.ObsidianRing|Obsidian ring|Обсидиановое кольцо
+attack.DeathBall|Death ball|Шар смерти
+attack.execute|Destroys a vulnerable target|Уничтожает уязвимую цель
+attack.heal|Restores army health|Восстанавливает здоровье армии
+passive.none|No passive bonuses|Нет пассивных бонусов
+passive.manaRegen|+{0:0.#} mana / sec|+{0:0.#} маны / с
+passive.maxMana|{0:+0.#;-0.#;0}% maximum mana|{0:+0.#;-0.#;0}% максимума маны
+passive.lifesteal|{0:0.#}% life steal|{0:0.#}% вампиризма
+passive.skeletonLifesteal|Skeletons: {0:0.#}% life steal|Скелеты: {0:0.#}% вампиризма
+passive.minionLifesteal|Minions: {0:0.#}% life steal|Миньоны: {0:0.#}% вампиризма
+passive.minionRegen|Minions recover {0:0.#}% HP / sec|Миньоны лечат {0:0.#}% HP / с
+passive.minionDamage|{0:+0.#;-0.#;0}% minion damage|{0:+0.#;-0.#;0}% урона миньонов
+passive.minionAttack|Minion attack interval: ×{0:0.##}|Интервал атак миньонов: ×{0:0.##}
+passive.armorBreak|{0:0.#}% armor break chance|{0:0.#}% шанс разрушения брони
+passive.summonDiscount|Summoning costs {0:0.#}% less mana|Призыв тратит на {0:0.#}% меньше маны
+passive.playerArmor|{0:0.#}% less damage received|На {0:0.#}% меньше входящего урона
+passive.minionArmor|Minions receive {0:0.#}% less damage|Миньоны получают на {0:0.#}% меньше урона
+passive.zombieSlow|Zombie attacks slow enemies|Атаки зомби замедляют врагов
+ui.lmb|LMB|ЛКМ
+ui.rmb|RMB|ПКМ
+ui.closeSymbol|×|×
+summon.missing.0|Need {0} more corpse|Нужен ещё {0} труп
+summon.missing.1|Need {0} more corpses|Нужно ещё {0} трупа
+summon.missing.2|Need {0} more corpses|Нужно ещё {0} трупов
+hud.primaryTouchTitle|PRIMARY ATTACK|ОСНОВНАЯ АТАКА
+hud.secondaryTouchTitle|SECONDARY ATTACK|ВТОРАЯ АТАКА
+upgrade.Speed|Movement speed|Скорость движения
+inventory.rewardReplace|Received {0}: choose a slot. Its weapon will be sold.|Получено {0}: выбери слот. Старое оружие будет продано.
+reset.open|Reset progress|Сбросить прогресс
+reset.title|Reset all progress?|Сбросить весь прогресс?
+reset.body|Stored souls, purchases, upgrades and your starting loadout will be erased. This cannot be undone.|Души в хранилище, покупки, прокачка и стартовый набор будут удалены. Это действие нельзя отменить.
+reset.confirm|Reset|Сбросить
+reset.cancel|Cancel|Отмена
+reset.done|Progress reset|Прогресс сброшен

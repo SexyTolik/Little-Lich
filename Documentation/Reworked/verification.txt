@@ -1,0 +1,39 @@
+SUCCESS — 38 checks
+PASS: Game frames and simulation time advance in background
+PASS: All original enemy and minion types migrated
+PASS: Staff and spell art references survive scene reload
+PASS: Clean player initialization
+PASS: Exactly one vitals component on every actor prefab
+PASS: No legacy behavior on arena systems
+PASS: Wallet rejects negative prices
+PASS: Preparation opens sanctuary gate
+PASS: Remote shop purchase rejected
+PASS: Wave cannot be started twice and closes gate
+PASS: Shop disabled during combat
+PASS: First wave spawns exactly four enemies
+PASS: Last enemy death completes wave and opens gate
+PASS: Enemy deaths yield currency, score and corpses exactly once
+PASS: Zombie summon consumes mana and nearby corpse
+PASS: Summon cooldown prevents duplicate cast
+PASS: Independent second slot summons ghoul using three corpses
+PASS: Corpse accounting and minion registry remain consistent
+PASS: Insufficient funds leave equipment and wallet intact
+PASS: Staff purchase succeeds between waves at merchant
+PASS: Exactly one staff equipped and correct price charged
+PASS: Replaced staff drops on floor with original definition
+PASS: Fresh drop has pickup grace period
+PASS: Combat spell resolves from newly equipped staff
+PASS: Spell cooldown prevents repeat cast
+PASS: Dropped staff can be picked back up
+PASS: Swapping staff does not bypass spell cooldown
+PASS: Healer restores health for twenty coins
+PASS: Full-health healing cannot spend currency
+PASS: Pause freezes simulation and player actions
+PASS: AI finds path around courtyard obstacles
+PASS: Melee hits only nearest enemy with original base damage
+PASS: Death ball heals allied minions
+PASS: Death ball damages enemies
+PASS: Army capacity blocks additional summon
+PASS: Player death ends run and blocks actions
+PASS: Dead player cannot cast
+PASS: No runtime errors or exceptions during integration verification

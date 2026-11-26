@@ -1,0 +1,47 @@
+SUCCESS
+PASS ZombieData starts attack animation
+PASS ZombieData no damage before strike
+PASS ZombieData visible windup pose
+PASS ZombieData anticipation does not move physics root
+PASS ZombieData attack deals damage
+PASS ZombieData restores idle pose
+PASS SceletonData starts attack animation
+PASS SceletonData no damage before strike
+PASS SceletonData visible windup pose
+PASS SceletonData anticipation does not move physics root
+PASS SceletonData attack deals damage
+PASS SceletonData restores idle pose
+PASS GhoulData starts attack animation
+PASS GhoulData no damage before strike
+PASS GhoulData visible windup pose
+PASS GhoulData anticipation does not move physics root
+PASS Ghoul uses the configured Brigadier effect
+PASS GhoulData attack deals damage
+PASS GhoulData restores idle pose
+PASS Boomer starts attack animation
+PASS Boomer no damage before strike
+PASS Boomer visible windup pose
+PASS Boomer anticipation does not move physics root
+PASS Boomer attack deals damage
+PASS Boomer restores idle pose
+PASS CoolerSceleton starts attack animation
+PASS CoolerSceleton no damage before strike
+PASS CoolerSceleton visible windup pose
+PASS CoolerSceleton anticipation does not move physics root
+PASS Skeleton archer releases an actual arrow
+PASS CoolerSceleton attack deals damage
+PASS CoolerSceleton restores idle pose
+PASS T700 starts attack animation
+PASS T700 no damage before strike
+PASS T700 visible windup pose
+PASS T700 anticipation does not move physics root
+PASS T700 attack deals damage
+PASS T700 restores idle pose
+PASS T700 performs real dash after charge
+PASS GhoulData starts attack animation
+PASS Minion animation and damage freeze on pause
+PASS Minion attack resumes after pause
+PASS GhoulData starts attack animation
+PASS Death cancels pending minion attack
+PASS GhoulData starts attack animation
+PASS Room reset cancels pending minion attack

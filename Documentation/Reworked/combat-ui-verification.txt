@@ -1,0 +1,1 @@
+PASS: summon blockers/resources/action, minion HP, weapon data/passives, inventory swap/sell/replacement/scroll, EN/RU, 120% scale and mobile layout.

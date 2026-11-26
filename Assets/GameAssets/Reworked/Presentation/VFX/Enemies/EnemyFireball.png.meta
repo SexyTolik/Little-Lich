@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 67f95946cf3a82942835ec223f52474b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5313106028294863251
+    second: EnemyFireball_0
+  - first:
+      213: 1769816922587622444
+    second: EnemyFireball_1
+  - first:
+      213: 8647024983380544642
+    second: EnemyFireball_2
+  - first:
+      213: -8154529279853793750
+    second: EnemyFireball_3
+  - first:
+      213: -5163341558533405224
+    second: EnemyFireball_4
+  - first:
+      213: 1849538030786192450
+    second: EnemyFireball_5
+  - first:
+      213: 8077587346146345663
+    second: EnemyFireball_6
+  - first:
+      213: -3703774419387833172
+    second: EnemyFireball_7
+  - first:
+      213: 4371508768763668960
+    second: EnemyFireball_8
+  - first:
+      213: -2925598290466593216
+    second: EnemyFireball_9
+  - first:
+      213: 8543686678962820171
+    second: EnemyFireball_10
+  - first:
+      213: 4149701637544102281
+    second: EnemyFireball_11
+  - first:
+      213: 3773033658357623427
+    second: EnemyFireball_12
+  - first:
+      213: -5152724736815208367
+    second: EnemyFireball_13
+  - first:
+      213: 6161328868357644996
+    second: EnemyFireball_14
+  - first:
+      213: -6712053729617984963
+    second: EnemyFireball_15
+  - first:
+      213: 9050413294713501562
+    second: EnemyFireball_16
+  - first:
+      213: -2021945970807542736
+    second: EnemyFireball_17
+  - first:
+      213: -4333720232174066031
+    second: EnemyFireball_18
+  - first:
+      213: -3355513539538964383
+    second: EnemyFireball_19
+  - first:
+      213: -131942924274425434
+    second: EnemyFireball_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyFireball_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1515
+        height: 981
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399708e58c1fbb940800000000000000
+      internalID: 5313106028294863251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_1
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 802
+        width: 104
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c6f4c3d17af8810800000000000000
+      internalID: 1769816922587622444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_2
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 849
+        width: 89
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c43529867600870800000000000000
+      internalID: 8647024983380544642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_3
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 877
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2eeac313da45de80800000000000000
+      internalID: -8154529279853793750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_4
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 893
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5ca9585302858b0800000000000000
+      internalID: -5163341558533405224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_5
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 879
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244269b2a01eaa910800000000000000
+      internalID: 1849538030786192450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_6
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 889
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb24e39f4ea591070800000000000000
+      internalID: 8077587346146345663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_7
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 880
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4a53cf9cc899cc0800000000000000
+      internalID: -3703774419387833172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_8
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 863
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9e9ae5018baac30800000000000000
+      internalID: 4371508768763668960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_9
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 776
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046af35fadf2667d0800000000000000
+      internalID: -2925598290466593216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_10
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 815
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44d0d3a4c5419670800000000000000
+      internalID: 8543686678962820171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 349
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9894cad37a3b69930800000000000000
+      internalID: 4149701637544102281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_12
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 265
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38aaff33f128c5430800000000000000
+      internalID: 3773033658357623427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_13
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 87
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158e2c4f628dd78b0800000000000000
+      internalID: -5152724736815208367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_14
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 108
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c221de26ff618550800000000000000
+      internalID: 6161328868357644996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_15
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 107
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32c8c4e1bef9d2a0800000000000000
+      internalID: -6712053729617984963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_16
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 87
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77feddb0f6899d70800000000000000
+      internalID: 9050413294713501562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_17
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 57
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cebfe2ada90f3e0800000000000000
+      internalID: -2021945970807542736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_18
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 63
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196675de8688bd3c0800000000000000
+      internalID: -4333720232174066031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_19
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 49
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16034ccc632de61d0800000000000000
+      internalID: -3355513539538964383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyFireball_20
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 33
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a12ff30c9e3b2ef0800000000000000
+      internalID: -131942924274425434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnemyFireball_0: 5313106028294863251
+      EnemyFireball_1: 1769816922587622444
+      EnemyFireball_10: 8543686678962820171
+      EnemyFireball_11: 4149701637544102281
+      EnemyFireball_12: 3773033658357623427
+      EnemyFireball_13: -5152724736815208367
+      EnemyFireball_14: 6161328868357644996
+      EnemyFireball_15: -6712053729617984963
+      EnemyFireball_16: 9050413294713501562
+      EnemyFireball_17: -2021945970807542736
+      EnemyFireball_18: -4333720232174066031
+      EnemyFireball_19: -3355513539538964383
+      EnemyFireball_2: 8647024983380544642
+      EnemyFireball_20: -131942924274425434
+      EnemyFireball_3: -8154529279853793750
+      EnemyFireball_4: -5163341558533405224
+      EnemyFireball_5: 1849538030786192450
+      EnemyFireball_6: 8077587346146345663
+      EnemyFireball_7: -3703774419387833172
+      EnemyFireball_8: 4371508768763668960
+      EnemyFireball_9: -2925598290466593216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

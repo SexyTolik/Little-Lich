@@ -1,0 +1,1 @@
+PASS: cast without targets at player's feet; mana/cooldown; stationary on move/swap; physics trigger ignores allies/protected enemies; one-shot conversion without souls/corpse; overlapping mines cannot convert twice; Duration expiry and pause; army limit and overlap retry; room/death cleanup. Original profile restored; balance assets not modified.

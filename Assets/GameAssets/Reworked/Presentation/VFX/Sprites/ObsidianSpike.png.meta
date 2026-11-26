@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: e3f96fcb7c8745e4ba6917a10c45c34e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8910849747077620058
+    second: ObsidianSpike_0
+  - first:
+      213: 3403844379032517926
+    second: ObsidianSpike_1
+  - first:
+      213: 302394608342244159
+    second: ObsidianSpike_2
+  - first:
+      213: -194107440162193860
+    second: ObsidianSpike_3
+  - first:
+      213: 471715592510288238
+    second: ObsidianSpike_4
+  - first:
+      213: -7771169653100897305
+    second: ObsidianSpike_5
+  - first:
+      213: -3332570424679532749
+    second: ObsidianSpike_6
+  - first:
+      213: 522324244857021865
+    second: ObsidianSpike_7
+  - first:
+      213: -6730116074940953020
+    second: ObsidianSpike_8
+  - first:
+      213: -4312237699786174635
+    second: ObsidianSpike_9
+  - first:
+      213: -6195743500824755030
+    second: ObsidianSpike_10
+  - first:
+      213: -7229597480502398266
+    second: ObsidianSpike_11
+  - first:
+      213: -7152970148391454293
+    second: ObsidianSpike_12
+  - first:
+      213: 1522924801600295352
+    second: ObsidianSpike_13
+  - first:
+      213: -1939155365821586481
+    second: ObsidianSpike_14
+  - first:
+      213: -1858724061594136464
+    second: ObsidianSpike_15
+  - first:
+      213: 3281294830700004973
+    second: ObsidianSpike_16
+  - first:
+      213: -3242344252808908586
+    second: ObsidianSpike_17
+  - first:
+      213: -7719651219395209789
+    second: ObsidianSpike_18
+  - first:
+      213: -8512704797632105657
+    second: ObsidianSpike_19
+  - first:
+      213: -3750741826041429571
+    second: ObsidianSpike_20
+  - first:
+      213: -6710128346641521519
+    second: ObsidianSpike_21
+  - first:
+      213: 1901639357550074586
+    second: ObsidianSpike_22
+  - first:
+      213: -1071854058553315617
+    second: ObsidianSpike_23
+  - first:
+      213: -5692961675667690818
+    second: ObsidianSpike_24
+  - first:
+      213: 6842876049401387583
+    second: ObsidianSpike_25
+  - first:
+      213: -1896431573691822136
+    second: ObsidianSpike_26
+  - first:
+      213: -2373592513584809717
+    second: ObsidianSpike_27
+  - first:
+      213: -1739931299889519577
+    second: ObsidianSpike_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ObsidianSpike_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 1207
+        height: 1222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae1f82ed5d465480800000000000000
+      internalID: -8910849747077620058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_1
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1181
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d71faad62ec3f20800000000000000
+      internalID: 3403844379032517926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_2
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1175
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b9b3c4b42523400800000000000000
+      internalID: 302394608342244159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_3
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1158
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e3fd4cf446e4df0800000000000000
+      internalID: -194107440162193860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_4
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1161
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61b69605dedb8600800000000000000
+      internalID: 471715592510288238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_5
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 640
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb10a9bf52472490800000000000000
+      internalID: -7771169653100897305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_6
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 562
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337f0000bd450c1d0800000000000000
+      internalID: -3332570424679532749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_7
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 416
+        width: 114
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5e640222baf3700800000000000000
+      internalID: 522324244857021865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 531
+        width: 55
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e8ff76613d992a0800000000000000
+      internalID: -6730116074940953020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_9
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 473
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f8235c8aad724c0800000000000000
+      internalID: -4312237699786174635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_10
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 469
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4c7e9cc1c440aa0800000000000000
+      internalID: -6195743500824755030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_11
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 419
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c27891456f4bab90800000000000000
+      internalID: -7229597480502398266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 286
+        width: 96
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba977205c8b8bbc90800000000000000
+      internalID: -7152970148391454293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_13
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 361
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1940bc904822510800000000000000
+      internalID: 1522924801600295352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_14
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 359
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc369e7087cb615e0800000000000000
+      internalID: -1939155365821586481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_15
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 326
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070d53d505c7436e0800000000000000
+      internalID: -1858724061594136464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_16
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 276
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6603337340898d20800000000000000
+      internalID: 3281294830700004973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_17
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 319
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0bbcba411e003d0800000000000000
+      internalID: -3242344252808908586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_18
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5990ecd1a4ed490800000000000000
+      internalID: -7719651219395209789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_19
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 308
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743ff5bb61cccd980800000000000000
+      internalID: -8512704797632105657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_20
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 258
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1c9967e20b2fbc0800000000000000
+      internalID: -3750741826041429571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_21
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 284
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194272d02d5d0e2a0800000000000000
+      internalID: -6710128346641521519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 75
+        width: 90
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada9cad9beaf36a10800000000000000
+      internalID: 1901639357550074586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_23
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 209
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde6ed4a9620021f0800000000000000
+      internalID: -1071854058553315617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_24
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 232
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba2ae1c4898ef0b0800000000000000
+      internalID: -5692961675667690818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_25
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 194
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a19960387c6fe50800000000000000
+      internalID: 6842876049401387583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_26
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 196
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf834d08858ea5e0800000000000000
+      internalID: -1896431573691822136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_27
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 57
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09304a4f2e4f0fd0800000000000000
+      internalID: -2373592513584809717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ObsidianSpike_28
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 55
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724608883b58ad7e0800000000000000
+      internalID: -1739931299889519577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ObsidianSpike_0: -8910849747077620058
+      ObsidianSpike_1: 3403844379032517926
+      ObsidianSpike_10: -6195743500824755030
+      ObsidianSpike_11: -7229597480502398266
+      ObsidianSpike_12: -7152970148391454293
+      ObsidianSpike_13: 1522924801600295352
+      ObsidianSpike_14: -1939155365821586481
+      ObsidianSpike_15: -1858724061594136464
+      ObsidianSpike_16: 3281294830700004973
+      ObsidianSpike_17: -3242344252808908586
+      ObsidianSpike_18: -7719651219395209789
+      ObsidianSpike_19: -8512704797632105657
+      ObsidianSpike_2: 302394608342244159
+      ObsidianSpike_20: -3750741826041429571
+      ObsidianSpike_21: -6710128346641521519
+      ObsidianSpike_22: 1901639357550074586
+      ObsidianSpike_23: -1071854058553315617
+      ObsidianSpike_24: -5692961675667690818
+      ObsidianSpike_25: 6842876049401387583
+      ObsidianSpike_26: -1896431573691822136
+      ObsidianSpike_27: -2373592513584809717
+      ObsidianSpike_28: -1739931299889519577
+      ObsidianSpike_3: -194107440162193860
+      ObsidianSpike_4: 471715592510288238
+      ObsidianSpike_5: -7771169653100897305
+      ObsidianSpike_6: -3332570424679532749
+      ObsidianSpike_7: 522324244857021865
+      ObsidianSpike_8: -6730116074940953020
+      ObsidianSpike_9: -4312237699786174635
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

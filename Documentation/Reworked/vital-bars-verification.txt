@@ -1,0 +1,1 @@
+PASS: health and mana use identical sliced corner borders and aligned bounds; clipping matches 0%, 50%, 100%; resizing tracks preserves geometry. No vitals or saved profile changed.

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f98ff977d4634c4bbf9811d32a29275, type: 3}
+  m_Name: CoolerSceleton
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.UnitDefinition
+  Id: CoolerSceleton
+  DisplayName: Skeleton Archer
+  Prefab: {fileID: 1623881750833418832, guid: 7934d16cd5356a34996a1abfab035308, type: 3}
+  Icon: {fileID: -1992207886, guid: 831e2d7363124d844bbda94a76604e2a, type: 3}
+  MirrorLeftFacing: 1
+  DeathGhostAnimation: {fileID: -2025961599986594855, guid: 4d348707a6d08504786d7a76679f94b1, type: 2}
+  Health: 24
+  Speed: 2.35
+  Vision: 8
+  Range: 5.6
+  Damage: 8
+  AttackDelay: 1.55
+  Tier: 0
+  CorpseCost: 2
+  ManaCost: 34
+  SummonCooldown: 7
+  Ranged: 1
+  AttackWindup: 0.22
+  AttackStrike: 0.1
+  AttackRecovery: 0.16
+  AttackSwingAngle: 30
+  AttackBodyMotion: 0.06
+  MeleeEffect: 0
+  Ability: 0
+  RetreatDistance: 0
+  ChargeSeconds: 0
+  AbilityRadius: 0
+  AbilitySpeed: 0
+  ExplosionDamage: 0
+  ChainTargets: 3
+  ChainDamageMultiplier: 0.7
+  VolleyAngle: 45

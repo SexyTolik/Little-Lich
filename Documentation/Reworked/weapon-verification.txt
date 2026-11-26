@@ -1,0 +1,123 @@
+SUCCESS — 122 checks
+PASS: Editor simulation advances
+PASS: 12 weapons and 24 attack definitions
+PASS: 12 distinct weapon sprites from MainWeaponAtlas
+PASS: WeaponLab excluded from Build Settings
+PASS: Осколок кристалла: primary attack cost and cooldown
+PASS: Осколок кристалла: primary cooldown blocks repeat
+PASS: Осколок кристалла: primary attack hits actual target
+PASS: Осколок кристалла: secondary attack cost
+PASS: Осколок кристалла: secondary cooldown blocks repeat
+PASS: Quarter-mana cost uses maximum mana
+PASS: Осколок кристалла: secondary damages actual enemies
+PASS: Посох мага: primary attack cost and cooldown
+PASS: Посох мага: primary cooldown blocks repeat
+PASS: Посох мага: primary attack hits actual target
+PASS: Chain lightning jumps between separate enemies
+PASS: Посох мага: secondary attack cost
+PASS: Посох мага: secondary cooldown blocks repeat
+PASS: Посох мага: secondary damages actual enemies
+PASS: Annihilation instantly kills exactly nearest normal enemy
+PASS: Кинжал крови: primary attack cost and cooldown
+PASS: Кинжал крови: primary cooldown blocks repeat
+PASS: Кинжал крови: primary attack hits actual target
+PASS: Blood dagger sweep hits multiple enemies
+PASS: Кинжал крови: secondary attack cost
+PASS: Кинжал крови: secondary cooldown blocks repeat
+PASS: Weapon thrust steals actual health
+PASS: Кинжал крови: secondary damages actual enemies
+PASS: Рунный меч: primary attack cost and cooldown
+PASS: Рунный меч: primary cooldown blocks repeat
+PASS: Рунный меч: primary attack hits actual target
+PASS: Runic sword primary thrust steals health
+PASS: Рунный меч: secondary attack cost
+PASS: Rune mine is planted at the player's feet
+PASS: Рунный меч: secondary cooldown blocks repeat
+PASS: Rune converts enemy to a ghoul and removes enemy from registry
+PASS: Conversion does not create a corpse or death reward
+PASS: Древний скипитр: primary attack cost and cooldown
+PASS: Древний скипитр: primary cooldown blocks repeat
+PASS: Древний скипитр: primary attack hits actual target
+PASS: Древний скипитр: secondary attack cost
+PASS: Древний скипитр: secondary cooldown blocks repeat
+PASS: Scepter instantly heals player and minions by 30% max HP
+PASS: Проклятая палочка: primary attack cost and cooldown
+PASS: Проклятая палочка: primary cooldown blocks repeat
+PASS: Проклятая палочка: primary attack hits actual target
+PASS: Проклятая палочка: secondary attack cost
+PASS: Проклятая палочка: secondary cooldown blocks repeat
+PASS: Проклятая палочка: secondary damages actual enemies
+PASS: Scarab volley launches all eight projectiles
+PASS: Меч Артура: primary attack cost and cooldown
+PASS: Меч Артура: primary cooldown blocks repeat
+PASS: Меч Артура: primary attack hits actual target
+PASS: Меч Артура: secondary attack cost
+PASS: Меч Артура: secondary cooldown blocks repeat
+PASS: Меч Артура: secondary damages actual enemies
+PASS: Orbit ends after three seconds
+PASS: Меч в камне: primary attack cost and cooldown
+PASS: Меч в камне: primary cooldown blocks repeat
+PASS: Меч в камне: primary attack hits actual target
+PASS: Меч в камне: secondary attack cost
+PASS: Меч в камне: secondary cooldown blocks repeat
+PASS: Меч в камне: secondary damages actual enemies
+PASS: Stone sword performs an actual dash
+PASS: Crater epicenter damage exceeds outer area damage
+PASS: Гримуар мёртвых: primary attack cost and cooldown
+PASS: Гримуар мёртвых: primary cooldown blocks repeat
+PASS: Гримуар мёртвых: primary attack hits actual target
+PASS: Гримуар мёртвых: secondary attack cost
+PASS: Гримуар мёртвых: secondary cooldown blocks repeat
+PASS: Гримуар мёртвых: secondary damages actual enemies
+PASS: Grimoire fires four poisonous balls and applies poison
+PASS: Стрёмный посох: primary attack cost and cooldown
+PASS: Стрёмный посох: primary cooldown blocks repeat
+PASS: Стрёмный посох: primary attack hits actual target
+PASS: Стрёмный посох: secondary attack cost
+PASS: Стрёмный посох: secondary cooldown blocks repeat
+PASS: Quarter-mana cost uses maximum mana
+PASS: Стрёмный посох: secondary damages actual enemies
+PASS: Cursed ball heals allies in explosion area
+PASS: Посох металла: primary attack cost and cooldown
+PASS: Посох металла: primary cooldown blocks repeat
+PASS: Посох металла: primary attack hits actual target
+PASS: Посох металла: secondary attack cost
+PASS: Посох металла: secondary cooldown blocks repeat
+PASS: Посох металла: secondary damages actual enemies
+PASS: Посох обсидиана: primary attack cost and cooldown
+PASS: Посох обсидиана: primary cooldown blocks repeat
+PASS: Посох обсидиана: primary attack hits actual target
+PASS: Посох обсидиана: secondary attack cost
+PASS: Посох обсидиана: secondary cooldown blocks repeat
+PASS: Посох обсидиана: secondary damages actual enemies
+PASS: Crystal increases actual mana regeneration
+PASS: Mage staff increases maximum mana by 50%
+PASS: Swapping capacity bonus cannot refill mana
+PASS: Unequipping staff removes mana passives
+PASS: Blood dagger gives skeletons 20% lifesteal
+PASS: Blood dagger does not give zombies lifesteal
+PASS: Runic sword grants lifesteal to other minion types
+PASS: Lifesteal passive disappears on weapon swap
+PASS: Scepter regenerates minion HP over time
+PASS: Scepter regeneration stops on unequip
+PASS: Arthur sword increases minion damage by 50%
+PASS: Arthur passive delays minion next attack
+PASS: Minion attacks again after increased interval
+PASS: Stone sword minion attacks can break armor
+PASS: Armor break increases incoming damage by 30%
+PASS: Grimoire reduces summon mana cost by 25%
+PASS: Summoning spends discounted mana and still requires a corpse
+PASS: Scary staff zombie attacks halve enemy speed
+PASS: Metal staff reduces player incoming damage by 30%
+PASS: Obsidian staff reduces minion incoming damage by 25%
+PASS: Obsidian protection does not apply to player
+PASS: Golden birds are capped at three per target
+PASS: Stacked golden birds deal periodic damage
+PASS: Poison delivers all four damage ticks including final duration boundary
+PASS: Expired poison stops dealing damage
+PASS: Full army prevents conversion without spending mana
+PASS: Protected enemy cannot be annihilated or consume mana
+PASS: Weapon swap cannot bypass secondary cooldown
+PASS: Unequipping Arthur sword cancels active orbit
+PASS: Unequipping cursed wand cancels unfinished volley
+PASS: No runtime errors during weapon verification

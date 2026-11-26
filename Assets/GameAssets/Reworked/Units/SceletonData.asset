@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f98ff977d4634c4bbf9811d32a29275, type: 3}
+  m_Name: SceletonData
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.UnitDefinition
+  Id: SceletonData
+  DisplayName: "\u0421\u043A\u0435\u043B\u0435\u0442"
+  Prefab: {fileID: 6106484490407994513, guid: ed9e4523862eff54281ef194d5a8cb80, type: 3}
+  Icon: {fileID: 536224427, guid: 770874c9a4e220549af1a3995732ea54, type: 3}
+  MirrorLeftFacing: 0
+  DeathGhostAnimation: {fileID: 0}
+  Health: 14
+  Speed: 7.2
+  Vision: 4
+  Range: 1
+  Damage: 9
+  AttackDelay: 0.5
+  Tier: 0
+  CorpseCost: 2
+  ManaCost: 10
+  SummonCooldown: 2
+  Ranged: 0
+  AttackWindup: 0.12
+  AttackStrike: 0.07
+  AttackRecovery: 0.1
+  AttackSwingAngle: 120
+  AttackBodyMotion: 0.1
+  MeleeEffect: 0
+  Ability: 0
+  RetreatDistance: 0
+  ChargeSeconds: 0
+  AbilityRadius: 0
+  AbilitySpeed: 0
+  ExplosionDamage: 0
+  ChainTargets: 3
+  ChainDamageMultiplier: 0.7
+  VolleyAngle: 45
