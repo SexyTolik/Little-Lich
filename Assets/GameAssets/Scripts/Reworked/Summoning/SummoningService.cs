@@ -77,7 +77,8 @@ namespace LittleLich.Reworked
             if(!session.Player.Vitals.SpendMana(ManaCost(definition))) {session.ShowNotice("notice.mana");return false;}
             var position = corpses.Length == 0 ? session.Player.transform.position : corpses[corpses.Length - 1].transform.position;
             foreach(var corpse in corpses) {session.Unregister(corpse);Destroy(corpse.gameObject);}
-            session.Spawn(definition,position,Allegiance.Minion);if(session.Effects)session.Effects.Summon(position);readyAt[slot]=Time.time+definition.SummonCooldown;session.Refresh();return true;
+            session.Spawn(definition,position,Allegiance.Minion);if(session.Effects)session.Effects.Summon(position);readyAt[slot]=Time.time+definition.SummonCooldown;session.Tutorial?.Summoned(slot);session.Refresh();return true;
         }
+        public void ResetCooldowns(){readyAt[0]=readyAt[1]=0;}
     }
 }

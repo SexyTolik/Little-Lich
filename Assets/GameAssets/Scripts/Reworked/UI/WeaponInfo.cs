@@ -27,7 +27,7 @@ namespace LittleLich.Reworked
             if (!weapon) return 0;
             var attack = secondary ? weapon.Secondary : weapon.Primary;
             float damage = attack ? attack.Damage : secondary ? weapon.Spell ? weapon.Spell.Damage : 0 : weapon.MeleeDamage;
-            return damage * player.Progression.Modifiers.Damage;
+            return damage * player.Progression.Modifiers.Damage * player.Session.Run.WeaponDamage * player.EnvironmentDamage;
         }
 
         public static string Summary(StaffDefinition weapon, UnitActor player, bool secondary)
@@ -49,7 +49,7 @@ namespace LittleLich.Reworked
             if (attack && attack.MaxManaCostFraction > 0) cost += ReworkedText.Format("info.maxManaFraction", attack.MaxManaCostFraction * 100);
             lines.Add(cost);
             float cooldown = attack ? attack.Cooldown : secondary && weapon.Spell ? weapon.Spell.Cooldown : weapon.MeleeCooldown;
-            lines.Add(ReworkedText.Format("info.cooldown", cooldown));
+            lines.Add(ReworkedText.Format("info.cooldown", cooldown * player.Session.Run.WeaponCooldown));
             if (attack && attack.Kind == WeaponAttackKind.ConversionRune)
                 lines.Add(ReworkedText.Format("info.lifetime", attack.Duration));
             if (attack && attack.Count > 1) lines.Add(ReworkedText.Format("info.count", attack.Count));

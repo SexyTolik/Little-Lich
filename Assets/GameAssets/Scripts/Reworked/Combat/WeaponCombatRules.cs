@@ -19,14 +19,20 @@ namespace LittleLich.Reworked
             return (1 - Mathf.Clamp01(reduction)) * (target.Statuses ? target.Statuses.DamageTakenMultiplier : 1);
         }
 
-        public static float Deal(UnitActor source, UnitActor target, float damage, float lifeSteal = 0, bool triggerPassives = true, bool allowDeadSource = false, bool melee = false)
+        public static float Deal(UnitActor source, UnitActor target, float damage, float lifeSteal = 0, bool triggerPassives = true, bool allowDeadSource = false, bool melee = false, bool periodic = false)
         {
             if (!source || !target || (!allowDeadSource && !source.Vitals.Alive) || !target.Vitals.Alive) return 0;
             var passive = Passives(source);
-            float multiplier = source.Team == Allegiance.Minion && passive != null ? passive.MinionDamageMultiplier : 1;
+            float multiplier = source.EnvironmentDamage * (source.Team == Allegiance.Minion && passive != null ? passive.MinionDamageMultiplier : 1);
+            var run=source.Session.Run;
+            if(source.Team==Allegiance.Player)multiplier*=run.WeaponDamage;
+            if(source.Team==Allegiance.Minion)multiplier*=run.MinionDamage*(target.Statuses.Marked?1+run.MarkBonus:1);
+            var brain=target.GetComponent<UnitBrain>();
+            if(brain&&!periodic)multiplier*=brain.GuardMultiplier(source.transform.position);
             float before = target.Vitals.Health;
             target.Vitals.Damage(damage * multiplier, source, melee);
             float actual = before - target.Vitals.Health;
+            if(actual>0&&source.Team==Allegiance.Player&&run.MarkBonus>0)target.Statuses.Mark(run.MarkSeconds);
             if (triggerPassives && source.Team == Allegiance.Minion && passive != null)
             {
                 lifeSteal = Mathf.Max(lifeSteal, passive.MinionLifeSteal);

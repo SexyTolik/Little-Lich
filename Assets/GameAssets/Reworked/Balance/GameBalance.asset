@@ -46,19 +46,19 @@ MonoBehaviour:
     FirstWave: 1
     Souls: 1
   - Unit: {fileID: 11400000, guid: debccc43dd10fc54e85dc8f3d9ad76ac, type: 2}
-    FirstWave: 2
+    FirstWave: 4
     Souls: 1
   - Unit: {fileID: 11400000, guid: b2ffbab6e2862f6469d115dba0ece9f8, type: 2}
-    FirstWave: 3
+    FirstWave: 2
     Souls: 2
   - Unit: {fileID: 11400000, guid: ebced2b284a480142b2b0139acb22b5a, type: 2}
-    FirstWave: 4
+    FirstWave: 3
     Souls: 2
   - Unit: {fileID: 11400000, guid: 5f4017f28c9937f459f62544986326b4, type: 2}
-    FirstWave: 5
+    FirstWave: 6
     Souls: 3
   - Unit: {fileID: 11400000, guid: 2c4cc9807444fae4582e3ab9309ab327, type: 2}
-    FirstWave: 6
+    FirstWave: 5
     Souls: 4
   - Unit: {fileID: 11400000, guid: 945d8662d67d24240a68be1e88b23e76, type: 2}
     FirstWave: 7
@@ -67,9 +67,20 @@ MonoBehaviour:
     FirstWave: 8
     Souls: 5
   Rooms:
-  - {fileID: 720042188904447518, guid: d9b4ca31760d4d54c855cc3ef6f306bd, type: 3}
-  - {fileID: 3717780655159414740, guid: c477527bf3309a04da955e0220f43fb5, type: 3}
+  - {fileID: 5038655908179427731, guid: e1d37dd0f3a03af419a8302f624f0707, type: 3}
+  - {fileID: 4242489666129658365, guid: 3dab15adbf764ac49a5ec6296fff839c, type: 3}
+  - {fileID: 6473388778270302577, guid: 637bf2148eac1a54792fd9a770e2c35b, type: 3}
+  - {fileID: 3295937414565196690, guid: 3c36c5cb1a2e95d4abc43c7cf88a8ece, type: 3}
+  - {fileID: 8906178991001453874, guid: 9e4ac82f98f1b544fa469cecf9d80a0e, type: 3}
+  - {fileID: 6739948522964841106, guid: db2372971bf3e11468f33562e8843edf, type: 3}
+  - {fileID: 2173073433211691678, guid: 37b7115f595c0e840a67fde6572f827c, type: 3}
+  - {fileID: 8156660190955687552, guid: c4c04f9238994734c9120652ef59cc47, type: 3}
+  - {fileID: 3834477508483275904, guid: f9929401f581ca7449bf47aba2378763, type: 3}
+  - {fileID: 1353450127799606961, guid: a7ba2ab2815ce1042a1ee7108508776e, type: 3}
   MetaUpgrades: {fileID: 11400000, guid: 5df541177cc5c0b4a9ff64dbd077a4ec, type: 2}
+  Tutorial: {fileID: 11400000, guid: 04f2504a35126ac4485801d3a4bc7f8f, type: 2}
+  Encounters: {fileID: 11400000, guid: 0552ae5907fc5354abd111da73d7daed, type: 2}
+  WheelRewards: {fileID: 11400000, guid: e1c80144d94790349abbe85f9419f45f, type: 2}
   WeaponSaleFraction: 0.5
   MinimumWeaponSale: 1
   Health: 100
@@ -79,8 +90,8 @@ MonoBehaviour:
   ArmyCapacity: 5
   CorpseRange: 3
   FirstWaveSize: 5
-  MaxEnemiesAlive: 24
-  MaxWaveSize: 90
+  MaxEnemiesAlive: 8
+  MaxWaveSize: 18
   EnemiesPerWave: 1.25
   SpawnInterval: 1.15
   HealthGrowth: 0.1

@@ -1,0 +1,153 @@
+CHECKS 151
+PASS old profile migrates preserving purchases, souls and upgrades
+PASS fresh profile needs tutorial
+PASS first launch bypasses menu into lesson 1
+PASS tutorial fixed loadout
+PASS tutorial death restores checkpoint without banking
+PASS lesson 1 movement and primary attack
+PASS lesson progress saved
+PASS scene reopen resumes current lesson setup
+PASS lesson 2 starts with one opponent before summon
+PASS Q summons zombie from nearby corpse
+PASS second opponent arrives after zombie summon
+PASS lesson 2 zombie and clear
+PASS secondary attack accepted
+PASS secondary spends mana
+PASS lesson 3 secondary gate
+PASS knight is withheld until skeleton summon
+PASS E summons skeleton from corpse
+PASS knight appears after skeleton summon
+PASS lesson 4 summon and knight defeated
+PASS tutorial trial weapon can be selected
+PASS lesson 5 opens wheel automatically after clear
+PASS duplicate clear notification cannot replace the offer
+PASS free spin previews result without applying or charging
+PASS one paid reroll replaces first preview
+PASS second reroll rejected
+PASS one reward claimed and tutorial ready
+PASS duplicate claim rejected
+PASS tutorial ends in normal room 1 with full mana
+PASS normal room opens reward wheel automatically
+PASS walking onto portal does not activate it
+PASS F activates portal and restores full mana
+PASS knight guard front, side/back and periodic bypass
+PASS mage starts one retreat after reaction delay
+PASS hit interrupts retreat and starts stationary attack window
+PASS same retreat cannot be interrupted repeatedly
+PASS mage can retreat again only after attack window and reaction
+PASS retreat automatically stops after at most one second
+PASS enemy selects nearby minion
+PASS enemy retains living minion target for at least a second
+PASS enemy may retarget after minimum hold
+PASS room composition 1 within total cap
+PASS room composition 2 within total cap
+PASS room composition 3 within total cap
+PASS room composition 4 within total cap
+PASS room composition 5 within total cap
+PASS room composition 6 within total cap
+PASS room composition 7 within total cap
+PASS room composition 8 within total cap
+PASS room composition 9 within total cap
+PASS room composition 10 within total cap
+PASS room composition 11 within total cap
+PASS room composition 12 within total cap
+PASS room composition 13 within total cap
+PASS room composition 14 within total cap
+PASS room composition 15 within total cap
+PASS room composition 16 within total cap
+PASS room composition 17 within total cap
+PASS room composition 18 within total cap
+PASS room composition 19 within total cap
+PASS room composition 20 within total cap
+PASS room composition 21 within total cap
+PASS room composition 22 within total cap
+PASS room composition 23 within total cap
+PASS room composition 24 within total cap
+PASS room composition 25 within total cap
+PASS room composition 26 within total cap
+PASS room composition 27 within total cap
+PASS room composition 28 within total cap
+PASS room composition 29 within total cap
+PASS room composition 30 within total cap
+PASS room composition 31 within total cap
+PASS room composition 32 within total cap
+PASS room composition 33 within total cap
+PASS room composition 34 within total cap
+PASS room composition 35 within total cap
+PASS room composition 36 within total cap
+PASS room composition 37 within total cap
+PASS room composition 38 within total cap
+PASS room composition 39 within total cap
+PASS room composition 40 within total cap
+PASS room composition 41 within total cap
+PASS room composition 42 within total cap
+PASS room composition 43 within total cap
+PASS room composition 44 within total cap
+PASS room composition 45 within total cap
+PASS room composition 46 within total cap
+PASS room composition 47 within total cap
+PASS room composition 48 within total cap
+PASS room composition 49 within total cap
+PASS room composition 50 within total cap
+PASS room composition 51 within total cap
+PASS room composition 52 within total cap
+PASS room composition 53 within total cap
+PASS room composition 54 within total cap
+PASS room composition 55 within total cap
+PASS room composition 56 within total cap
+PASS room composition 57 within total cap
+PASS room composition 58 within total cap
+PASS room composition 59 within total cap
+PASS room composition 60 within total cap
+PASS room composition 61 within total cap
+PASS room composition 62 within total cap
+PASS room composition 63 within total cap
+PASS room composition 64 within total cap
+PASS room composition 65 within total cap
+PASS room composition 66 within total cap
+PASS room composition 67 within total cap
+PASS room composition 68 within total cap
+PASS room composition 69 within total cap
+PASS room composition 70 within total cap
+PASS room composition 71 within total cap
+PASS room composition 72 within total cap
+PASS room composition 73 within total cap
+PASS room composition 74 within total cap
+PASS room composition 75 within total cap
+PASS room composition 76 within total cap
+PASS room composition 77 within total cap
+PASS room composition 78 within total cap
+PASS room composition 79 within total cap
+PASS room composition 80 within total cap
+PASS room composition 81 within total cap
+PASS room composition 82 within total cap
+PASS room composition 83 within total cap
+PASS room composition 84 within total cap
+PASS room composition 85 within total cap
+PASS room composition 86 within total cap
+PASS room composition 87 within total cap
+PASS room composition 88 within total cap
+PASS room composition 89 within total cap
+PASS room composition 90 within total cap
+PASS room composition 91 within total cap
+PASS room composition 92 within total cap
+PASS room composition 93 within total cap
+PASS room composition 94 within total cap
+PASS room composition 95 within total cap
+PASS room composition 96 within total cap
+PASS room composition 97 within total cap
+PASS room composition 98 within total cap
+PASS room composition 99 within total cap
+PASS room composition 100 within total cap
+PASS cannot sell only weapon
+PASS equal inventory slots select directly
+PASS selling active weapon equips remaining one
+PASS full inventory requests replacement
+PASS reward replacement sells displaced gear into run wallet
+PASS unique rune cannot stack twice
+PASS settings replay starts separate tutorial
+PASS replay skip returns to menu preserving saved profile
+PASS first tutorial skip starts normal room 1
+PASS ordinary early end banks remaining souls and introduces upgrades
+PASS reset creates new tutorial profile
+SUCCESS

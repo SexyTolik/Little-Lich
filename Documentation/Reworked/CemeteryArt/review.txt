@@ -1,0 +1,14 @@
+Gravestones: 30
+PASS Arrival to portal
+PASS Entry NW
+PASS Entry NE
+PASS Entry W
+PASS Entry E
+PASS Altar mechanics preserved
+PASS Five minions traverse altar court: 5/5
+Minion position (-0.35, 5.31), distance 1,73
+Minion position (0.35, 5.31), distance 1,73
+Minion position (-0.45, 4.86), distance 2,18
+Minion position (-0.64, 3.97), distance 3,09
+Minion position (0.45, 4.86), distance 2,18
+Preview captured without building a player

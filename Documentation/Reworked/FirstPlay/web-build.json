@@ -1,0 +1,12 @@
+{
+    "state": "succeeded",
+    "target": "WebGL",
+    "path": "C:\\gamebuild",
+    "started": "",
+    "finished": "2026-11-26T06:33:42.5613227Z",
+    "bytes": "56767367",
+    "message": "",
+    "errors": 0,
+    "warnings": 0,
+    "seconds": 1529.829775
+}

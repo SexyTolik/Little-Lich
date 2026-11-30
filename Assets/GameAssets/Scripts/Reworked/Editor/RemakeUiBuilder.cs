@@ -193,7 +193,7 @@ namespace LittleLich.Reworked.Editor
             root.gameObject.AddComponent<Image>().color = new Color(.02f, .025f, .04f, .37f);
             var view = root.gameObject.AddComponent<ShadowWheelView>();
             view.Panel = Frame(root, "WheelPanel", "Panel", Center, Vector2.zero, new Vector2(476, 411), true);
-            Heading(view.Panel, "Title", "shadow.title", new Vector2(0, 172), new Vector2(438, 40), 34);
+            Heading(view.Panel, "Title", "wheel.title", new Vector2(0, 172), new Vector2(438, 40), 34);
             view.Disk = Rect("Disk", view.Panel, Center, new Vector2(0, 6), new Vector2(252, 252));
             var white = AssetDatabase.GetBuiltinExtraResource<Sprite>("UI/Skin/Knob.psd");
             var colors = new[] { new Color(.25f,.41f,.34f), new Color(.32f,.26f,.45f), new Color(.28f,.35f,.49f), new Color(.45f,.31f,.22f) };
@@ -224,7 +224,7 @@ namespace LittleLich.Reworked.Editor
             marker.color = Gold;
             view.Spin = Action(view.Panel, "Spin", "", new Vector2(-110, -163), new Vector2(200, 58), skin: "Primary");
             view.SpinLabel = view.Spin.GetComponentInChildren<TMP_Text>();
-            view.NextWave = Action(view.Panel, "NextWave", "shadow.next", new Vector2(110, -163), new Vector2(200, 58));
+            view.NextWave = Action(view.Panel, "NextWave", "wheel.skip", new Vector2(110, -163), new Vector2(200, 58));
             return Save(root, parent);
         }
 

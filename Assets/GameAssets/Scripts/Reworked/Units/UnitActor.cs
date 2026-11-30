@@ -18,6 +18,7 @@ namespace LittleLich.Reworked
         public ArenaSession Session { get; private set; }
         public ProgressionState Progression { get; private set; }
         public UnitStatuses Statuses { get; private set; }
+        public UnitActor LastDamageSource { get; set; }
         public UnitAttackMotion AttackMotion { get; private set; }
         public bool CanBeConverted = true, CanBeAnnihilated = true;
         public Vector2 Facing { get; private set; } = Vector2.down;
@@ -26,7 +27,11 @@ namespace LittleLich.Reworked
         public int SoulReward { get; set; } = 1;
         public float BaseMana => Session.Balance ? Session.Balance.Mana : 45;
         float BaseHealth => Definition ? Definition.Health : Session.Balance ? Session.Balance.Health : 100;
-        public float Speed => (Definition ? Definition.Speed : Session.Balance ? Session.Balance.MoveSpeed : 3) * Progression.Modifiers.Speed * (Statuses ? Statuses.SpeedMultiplier : 1);
+        public float EnvironmentSpeed = 1, EnvironmentDamage = 1;
+        public bool HiddenByRoom { get; internal set; }
+        public float RevealedUntil { get; private set; }
+        public void Reveal(){RevealedUntil=Time.time+(Session.Rooms&&Session.Rooms.Current.Environment?Session.Rooms.Current.Environment.Balance.RevealSeconds:2);}
+        public float Speed => (Definition ? Definition.Speed : Session.Balance ? Session.Balance.MoveSpeed : 3) * Progression.Modifiers.Speed * (Statuses ? Statuses.SpeedMultiplier : 1) * EnvironmentSpeed;
         public bool Corpse { get; private set; }
         public event Action<UnitActor> Killed;
         static Material reactionMaterial;
@@ -40,7 +45,7 @@ namespace LittleLich.Reworked
         readonly List<(SpriteRenderer Renderer, bool WasEnabled)> hiddenOnDeath = new();
         static readonly int Death = UnityEngine.Animator.StringToHash("Death");
         public bool ManualMovement { get; set; }
-        public void Swing() {swing=.15f;}
+        public void Swing() {swing=.15f;Reveal();}
         public void KnockBack(Vector2 impulse) {if(Vitals.Alive)knockback+=impulse;}
         public void Revive()
         {
@@ -62,6 +67,7 @@ namespace LittleLich.Reworked
         {
             Session = session; Definition = definition; Team = team; Progression = progression ?? new ProgressionState();
             Vitals = GetComponent<Vitals>(); Body = GetComponent<Rigidbody2D>();
+            Body.interpolation=RigidbodyInterpolation2D.Interpolate;
             Vitals.Actor = this;
             if (team == Allegiance.Player && session.Balance) Vitals.ManaRegen = session.Balance.ManaRegen;
             Statuses = GetComponent<UnitStatuses>(); if (!Statuses) Statuses = gameObject.AddComponent<UnitStatuses>(); Statuses.Initialize(this);
@@ -148,6 +154,7 @@ namespace LittleLich.Reworked
         }
         void Die()
         {
+            Session.Rooms?.Current.Environment?.RevealUnit(this);
             if (AttackMotion) AttackMotion.Cancel();
             if(Statuses)Statuses.Clear();
             Motion = Vector2.zero; Body.linearVelocity = Vector2.zero;

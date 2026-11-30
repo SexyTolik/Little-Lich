@@ -71,7 +71,7 @@ namespace LittleLich.Reworked
         {
             if (!Canvas || !Session.Shadow) return;
             var stage = Session.Shadow.State;
-            if (Wheel.gameObject.activeSelf) Wheel.PlaceAbove(worldCamera, Canvas, Session.Shadow.Merchant.position);
+            if (Wheel.gameObject.activeSelf) Wheel.PlaceCentered();
             bool modal = stage >= ArenaShop.Stage.Open || Session.Paused || Session.Phase == ArenaPhase.Defeated;
             TouchControls.SetActive(input.UsingTouch && !modal);
             RotateHint.SetActive(input.UsingTouch && Screen.height > Screen.width && !modal);
@@ -89,22 +89,25 @@ namespace LittleLich.Reworked
             HealthValue.text = ReworkedText.Format("ui.bar", hp.Health, hp.MaxHealth);
             ManaValue.text = ReworkedText.Format("ui.bar", hp.Mana, hp.MaxMana);
             Vitals.text = Session.Wallet.Coins.ToString();
-            Wave.text = ReworkedText.Format("ui.wave", Session.Waves.Wave);
+            Wave.text = Session.Training ? ReworkedText.Format("tutorial.room",Session.Tutorial.Room+1) : ReworkedText.Format("ui.wave", Session.Waves.Wave);
             if (lastSouls >= 0 && Session.Wallet.Coins > lastSouls)
                 Pulse(Vitals.transform, soulScale, ref soulTween);
             if (lastWave >= 0 && Session.Waves.Wave > lastWave)
                 Pulse(Wave.transform, waveScale, ref waveTween);
             lastSouls = Session.Wallet.Coins;
             lastWave = Session.Waves.Wave;
-            Enemies.text = ReworkedText.Format("ui.enemies", Session.Waves.Alive);
-            Incoming.text = ReworkedText.Format("ui.incoming", Session.Waves.Pending);
+            int enemies=Session.Waves.Alive;
+            if(Session.Training){enemies=0;foreach(var unit in Session.Units)if(unit&&unit.Team==Allegiance.Enemy&&unit.Vitals.Alive)enemies++;}
+            Enemies.text = ReworkedText.Format("ui.enemies", enemies);
+            int roomPending=Session.Rooms&&Session.Rooms.Current.Environment?Session.Rooms.Current.Environment.RemainingReinforcements:0;
+            Incoming.text = ReworkedText.Format("ui.incoming", Session.Waves.Pending+roomPending);
             Weapon.text = ReworkedText.Name(equipment.Current);
             WeaponIcon.sprite = equipment.Current ? equipment.Current.Sprite : null;
             WeaponIcon.enabled = WeaponIcon.sprite;
             Army.text = ReworkedText.Format("ui.army", Session.Summoning.Count, Session.Summoning.Capacity);
             Corpses.text = ReworkedText.Format("ui.corpses", Session.Summoning.NearbyCorpses);
-            Notice.text = !Compact && Session.Shadow.InRange ? ReworkedText.Get(input.UsingTouch ? "shadow.touch" : "shadow.key") :
-                Session.NoticeKey == null ? Session.Message : ReworkedText.Format(Session.NoticeKey, Session.NoticeArguments);
+            Notice.gameObject.SetActive(!Session.Training&&!Session.Shadow.IsModal);
+            Notice.text = Session.NoticeKey == null ? Session.Message : ReworkedText.Format(Session.NoticeKey, Session.NoticeArguments);
             DesktopControls.SetActive(!Compact && !input.UsingTouch);
             for (int i = 0; i < SummonLabels.Length; i++)
             {
@@ -133,7 +136,9 @@ namespace LittleLich.Reworked
             }
 
             var stage = Session.Shadow.State;
-            Show(Wheel.gameObject, !defeated && (stage == ArenaShop.Stage.Open || stage == ArenaShop.Stage.Spinning), Wheel.Panel);
+            // The wheel owns its entrance animation, including the backdrop fade.
+            bool wheelVisible = !defeated && (stage == ArenaShop.Stage.Open || stage == ArenaShop.Stage.Spinning);
+            if (Wheel.gameObject.activeSelf != wheelVisible) Wheel.gameObject.SetActive(wheelVisible);
             if (Wheel.gameObject.activeSelf) Wheel.Refresh();
             Show(MinionReward, !defeated && stage == ArenaShop.Stage.ChoosingSlot);
             if (MinionReward.activeSelf)

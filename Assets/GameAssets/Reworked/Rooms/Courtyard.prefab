@@ -104,6 +104,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &16009516703053098
 GameObject:
   m_ObjectHideFlags: 0
@@ -208,6 +210,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &62900182941308908
 GameObject:
   m_ObjectHideFlags: 0
@@ -313,6 +317,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &8095202132609589882
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -325,6 +331,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &127020747869573114
 GameObject:
   m_ObjectHideFlags: 0
@@ -429,6 +437,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &174809700709246669
 GameObject:
   m_ObjectHideFlags: 0
@@ -625,6 +635,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &4653498393655898543
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -637,6 +649,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &498230506745956254
 GameObject:
   m_ObjectHideFlags: 0
@@ -742,6 +756,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &7892692085694700447
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -754,6 +770,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &595931817433571167
 GameObject:
   m_ObjectHideFlags: 0
@@ -858,6 +876,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &598428958880854625
 GameObject:
   m_ObjectHideFlags: 0
@@ -962,6 +982,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &630979727229145107
 GameObject:
   m_ObjectHideFlags: 0
@@ -1066,6 +1088,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &702351409033659603
 GameObject:
   m_ObjectHideFlags: 0
@@ -1262,6 +1286,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &8602669340948702315
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1274,6 +1300,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &819377457226834803
 GameObject:
   m_ObjectHideFlags: 0
@@ -1379,6 +1407,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &2832727462565851269
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1391,6 +1421,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &875112390530481194
 GameObject:
   m_ObjectHideFlags: 0
@@ -1496,6 +1528,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &1106754466061534994
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1508,6 +1542,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1004028256384731066
 GameObject:
   m_ObjectHideFlags: 0
@@ -1613,6 +1649,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &3568599691665389022
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1625,6 +1663,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1008087691031376650
 GameObject:
   m_ObjectHideFlags: 0
@@ -1729,6 +1769,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1011558582977721539
 GameObject:
   m_ObjectHideFlags: 0
@@ -2016,6 +2058,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &6593084299991829673
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2028,6 +2072,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1077157618929063134
 GameObject:
   m_ObjectHideFlags: 0
@@ -2223,6 +2269,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1092948867288525169
 GameObject:
   m_ObjectHideFlags: 0
@@ -2358,6 +2406,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1188259155729777199
 GameObject:
   m_ObjectHideFlags: 0
@@ -2624,6 +2674,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1369905014153503482
 GameObject:
   m_ObjectHideFlags: 0
@@ -2819,6 +2871,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1430275105892666934
 GameObject:
   m_ObjectHideFlags: 0
@@ -2924,6 +2978,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &8332563554421249166
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2936,6 +2992,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1446682793879225735
 GameObject:
   m_ObjectHideFlags: 0
@@ -3041,6 +3099,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &5810046149128857487
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3053,6 +3113,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1471188160402723169
 GameObject:
   m_ObjectHideFlags: 0
@@ -3158,6 +3220,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &3818794844521539928
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3170,6 +3234,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1543657375074833726
 GameObject:
   m_ObjectHideFlags: 0
@@ -3366,6 +3432,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &399257528257402959
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3378,6 +3446,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1648107055326986944
 GameObject:
   m_ObjectHideFlags: 0
@@ -3482,6 +3552,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &1787241682365770890
 GameObject:
   m_ObjectHideFlags: 0
@@ -3678,6 +3750,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &1517128871921795013
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3690,6 +3764,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2024713244722530954
 GameObject:
   m_ObjectHideFlags: 0
@@ -3873,6 +3949,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &2861190251473980058
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3885,6 +3963,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2194544138006231962
 GameObject:
   m_ObjectHideFlags: 0
@@ -3990,6 +4070,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &3108801651833535873
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4002,6 +4084,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2195488188798083869
 GameObject:
   m_ObjectHideFlags: 0
@@ -4106,6 +4190,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2211335272566749156
 GameObject:
   m_ObjectHideFlags: 0
@@ -4423,6 +4509,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2668165336249612128
 GameObject:
   m_ObjectHideFlags: 0
@@ -4528,6 +4616,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &9214734881987830238
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4540,6 +4630,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2825339399103114441
 GameObject:
   m_ObjectHideFlags: 0
@@ -4645,6 +4737,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &4496144223605045794
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4657,6 +4751,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2828154512094236119
 GameObject:
   m_ObjectHideFlags: 0
@@ -4761,6 +4857,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2868377798740524141
 GameObject:
   m_ObjectHideFlags: 0
@@ -4866,6 +4964,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &3371743532284189241
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4878,6 +4978,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2897603962859481700
 GameObject:
   m_ObjectHideFlags: 0
@@ -4982,6 +5084,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &2940942506220087188
 GameObject:
   m_ObjectHideFlags: 0
@@ -5087,6 +5191,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &2862833030098694098
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5099,6 +5205,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3086027446502483774
 GameObject:
   m_ObjectHideFlags: 0
@@ -5203,6 +5311,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3091830350938386705
 GameObject:
   m_ObjectHideFlags: 0
@@ -5307,6 +5417,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3106632931348265602
 GameObject:
   m_ObjectHideFlags: 0
@@ -5593,6 +5705,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3345435315721051324
 GameObject:
   m_ObjectHideFlags: 0
@@ -5788,6 +5902,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3392932516150077633
 GameObject:
   m_ObjectHideFlags: 0
@@ -5984,6 +6100,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &6757617205312297182
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5996,6 +6114,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3461286133862968979
 GameObject:
   m_ObjectHideFlags: 0
@@ -6452,6 +6572,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &1722158641987695594
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6464,6 +6586,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3802449746956699104
 GameObject:
   m_ObjectHideFlags: 0
@@ -6568,6 +6692,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3826057024717911559
 GameObject:
   m_ObjectHideFlags: 0
@@ -6672,6 +6798,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3873856635557383887
 GameObject:
   m_ObjectHideFlags: 0
@@ -6776,6 +6904,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3886530400225346154
 GameObject:
   m_ObjectHideFlags: 0
@@ -6880,6 +7010,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3895901697449999164
 GameObject:
   m_ObjectHideFlags: 0
@@ -6985,6 +7117,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &591937926170551645
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6997,6 +7131,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &3940435481855895238
 GameObject:
   m_ObjectHideFlags: 0
@@ -7269,6 +7405,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4134210162932552937
 GameObject:
   m_ObjectHideFlags: 0
@@ -7452,6 +7590,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &6687055440882694588
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7464,6 +7604,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4432940643438782149
 GameObject:
   m_ObjectHideFlags: 0
@@ -7568,6 +7710,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4464178076575413315
 GameObject:
   m_ObjectHideFlags: 0
@@ -7673,6 +7817,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &8855915188958611228
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7685,6 +7831,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4499493613496579948
 GameObject:
   m_ObjectHideFlags: 0
@@ -7880,6 +8028,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4572433558942355804
 GameObject:
   m_ObjectHideFlags: 0
@@ -7984,6 +8134,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4769838639027792278
 GameObject:
   m_ObjectHideFlags: 0
@@ -8179,6 +8331,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4821798098787339693
 GameObject:
   m_ObjectHideFlags: 0
@@ -8284,6 +8438,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &4065853331913222581
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8296,6 +8452,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4956893560138736048
 GameObject:
   m_ObjectHideFlags: 0
@@ -8401,6 +8559,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &8658887586862853382
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8413,6 +8573,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4962725827965098921
 GameObject:
   m_ObjectHideFlags: 0
@@ -8518,6 +8680,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &4003658228952133282
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8530,6 +8694,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &4980681836481172119
 GameObject:
   m_ObjectHideFlags: 0
@@ -8725,6 +8891,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5067452785420459969
 GameObject:
   m_ObjectHideFlags: 0
@@ -8829,6 +8997,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5087777705535578567
 GameObject:
   m_ObjectHideFlags: 0
@@ -8934,6 +9104,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &8305541427053361683
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8946,6 +9118,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5247164392152397342
 GameObject:
   m_ObjectHideFlags: 0
@@ -9141,6 +9315,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5323466570862410430
 GameObject:
   m_ObjectHideFlags: 0
@@ -9245,6 +9421,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5329707379196946090
 GameObject:
   m_ObjectHideFlags: 0
@@ -9350,6 +9528,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &2360952546337720532
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9362,6 +9542,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5401245099161601706
 GameObject:
   m_ObjectHideFlags: 0
@@ -9545,6 +9727,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &9033887559327923517
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9557,6 +9741,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5534418869305949318
 GameObject:
   m_ObjectHideFlags: 0
@@ -9752,6 +9938,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5819328804418796434
 GameObject:
   m_ObjectHideFlags: 0
@@ -9856,6 +10044,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &5872136817724226111
 GameObject:
   m_ObjectHideFlags: 0
@@ -10254,6 +10444,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &2646142426080783870
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10266,6 +10458,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6094428259657416187
 GameObject:
   m_ObjectHideFlags: 0
@@ -10552,6 +10746,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6142184036663824832
 GameObject:
   m_ObjectHideFlags: 0
@@ -10657,6 +10853,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &135019792997993431
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10669,6 +10867,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6229773476238959464
 GameObject:
   m_ObjectHideFlags: 0
@@ -10773,6 +10973,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6372495484474352350
 GameObject:
   m_ObjectHideFlags: 0
@@ -10878,6 +11080,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &1057928442627268503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10890,6 +11094,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6388367809946788485
 GameObject:
   m_ObjectHideFlags: 0
@@ -10995,6 +11201,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &1122502489311504390
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11007,6 +11215,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6400185321648997558
 GameObject:
   m_ObjectHideFlags: 0
@@ -11311,6 +11521,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6449989348727871029
 GameObject:
   m_ObjectHideFlags: 0
@@ -11416,6 +11628,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &7023230060011075693
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11428,6 +11642,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6462567420304136825
 GameObject:
   m_ObjectHideFlags: 0
@@ -11532,6 +11748,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6494056553973460683
 GameObject:
   m_ObjectHideFlags: 0
@@ -11770,6 +11988,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &1068848301512049414
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11782,6 +12002,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6763023438602441118
 GameObject:
   m_ObjectHideFlags: 0
@@ -12042,6 +12264,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &6855447571605478216
 GameObject:
   m_ObjectHideFlags: 0
@@ -12315,6 +12539,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7025817672386509320
 GameObject:
   m_ObjectHideFlags: 0
@@ -12420,6 +12646,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &8768530499654147297
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12432,6 +12660,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7039567067218479202
 GameObject:
   m_ObjectHideFlags: 0
@@ -12537,6 +12767,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &4421706650531032894
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12549,6 +12781,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7107363771668036644
 GameObject:
   m_ObjectHideFlags: 0
@@ -12835,6 +13069,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7215243395289075871
 GameObject:
   m_ObjectHideFlags: 0
@@ -12939,6 +13175,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7215265607976121464
 GameObject:
   m_ObjectHideFlags: 0
@@ -13043,6 +13281,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7255731502240222874
 GameObject:
   m_ObjectHideFlags: 0
@@ -13269,6 +13509,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7416196016809074741
 GameObject:
   m_ObjectHideFlags: 0
@@ -13373,6 +13615,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7443464010109909868
 GameObject:
   m_ObjectHideFlags: 0
@@ -13568,6 +13812,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7468914244125348330
 GameObject:
   m_ObjectHideFlags: 0
@@ -13672,6 +13918,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7555669877327858523
 GameObject:
   m_ObjectHideFlags: 0
@@ -13945,6 +14193,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7657229875598760230
 GameObject:
   m_ObjectHideFlags: 0
@@ -14049,6 +14299,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7686170562823835312
 GameObject:
   m_ObjectHideFlags: 0
@@ -14153,6 +14405,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7774685985737336071
 GameObject:
   m_ObjectHideFlags: 0
@@ -14386,6 +14640,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &4134729002113934990
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14398,6 +14654,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7837956349423378657
 GameObject:
   m_ObjectHideFlags: 0
@@ -14489,37 +14747,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!1 &7850544480463304047
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 583085384204844569}
-  m_Layer: 0
-  m_Name: Shadow
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &583085384204844569
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7850544480463304047}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.1, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3964595006033786347}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7852427684846796282
 GameObject:
   m_ObjectHideFlags: 0
@@ -20558,6 +20785,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &8092803082380661715
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20570,6 +20799,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &7979103986969997315
 GameObject:
   m_ObjectHideFlags: 0
@@ -20675,6 +20906,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &1210224976168300079
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20687,6 +20920,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &8149492032659628663
 GameObject:
   m_ObjectHideFlags: 0
@@ -20854,6 +21089,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &7434422623070645773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20866,6 +21103,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &8313432822647713259
 GameObject:
   m_ObjectHideFlags: 0
@@ -20970,6 +21209,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &8363210565978403026
 GameObject:
   m_ObjectHideFlags: 0
@@ -21102,7 +21343,6 @@ Transform:
   - {fileID: 3746578883754845440}
   - {fileID: 8210560947048687989}
   - {fileID: 1562404089715988092}
-  - {fileID: 583085384204844569}
   - {fileID: 3474219652933679348}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -21120,7 +21360,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.ArenaRoom
   Arrival: {fileID: 8210560947048687989}
   PortalPoint: {fileID: 1562404089715988092}
-  MerchantPoint: {fileID: 583085384204844569}
   EnemyEntries:
   - {fileID: 7874044742095575416}
   - {fileID: 321045270332061015}
@@ -21424,6 +21663,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &4669996017842105561
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21436,6 +21677,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &8595048720243376300
 GameObject:
   m_ObjectHideFlags: 0
@@ -21540,6 +21783,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &8660231187131201119
 GameObject:
   m_ObjectHideFlags: 0
@@ -21644,6 +21889,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &8736354896591983590
 GameObject:
   m_ObjectHideFlags: 0
@@ -21749,6 +21996,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &6939901317224326519
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21761,6 +22010,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &8996803229289922350
 GameObject:
   m_ObjectHideFlags: 0
@@ -21866,6 +22117,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &3495557946940299143
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -21878,6 +22131,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!1 &9018837047268838341
 GameObject:
   m_ObjectHideFlags: 0
@@ -23058,6 +23313,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0
 --- !u!114 &3782592918347345606
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23070,3 +23327,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3e898888da77504dbc981063d118038, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.OcclusionSilhouette
+  source: {fileID: 0}
+  mask: 0

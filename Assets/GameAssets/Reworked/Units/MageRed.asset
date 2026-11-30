@@ -34,8 +34,22 @@ MonoBehaviour:
   AttackRecovery: 0.3
   AttackSwingAngle: 30
   AttackBodyMotion: 0.05
+  MeleeEffect: 0
+  FrontGuard: 0
+  GuardDamageMultiplier: 0.35
+  GuardAngle: 120
+  TargetHoldSeconds: 1
+  ComboAttacks: 1
+  ComboWindup: 0.18
+  ComboRecovery: 0.6
   Ability: 2
   RetreatDistance: 0
+  RetreatReactionDelay: 0.45
+  RetreatMinSeconds: 0.9
+  RetreatExitPadding: 0.8
+  RetreatSettleSeconds: 0.4
+  RetreatMaxSeconds: 1
+  RetreatAttackWindow: 1
   ChargeSeconds: 2.25
   AbilityRadius: 3.3
   AbilitySpeed: 0

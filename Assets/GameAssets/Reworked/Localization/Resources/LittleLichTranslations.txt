@@ -25,13 +25,10 @@ hud.summon|{0} · {1}\n{2:0.0} s|{0} · {1}\n{2:0.0} с
 hud.keys|WASD Move   •   LMB/RMB Attack   •   Q/E Summon   •   F Interact|WASD Движение   •   ЛКМ/ПКМ Атака   •   Q/E Призыв   •   F Взаимодействие
 hud.rotate|Rotate your phone to landscape|Поверни телефон горизонтально
 touch.attack|Attack|Удар
-touch.cast|Spell|Заклинание
+touch.cast|Secondary|Вторая атака
 touch.interact|Interact|Действие
 wave.invalid|No enemies or spawn points configured for this room.|Для этой комнаты не настроены враги или точки появления.
 wave.started|Room {0}|Комната {0}
-shadow.arrived|Room cleared. Enter the portal when ready.|Комната зачищена. Войди в портал, когда будешь готов.
-shadow.touch|Tap Interact to speak to the Shadow|Нажми «Действие», чтобы поговорить с Тенью
-shadow.key|Press F to speak to the Shadow|Нажми F, чтобы поговорить с Тенью
 shadow.title|Wheel of Fortune|Колесо фортуны
 shadow.spin|Spin · {0} souls|Прокрутить · {0} душ
 shadow.next|Next wave|Следующая волна
@@ -163,9 +160,9 @@ summon.armyFull|Army is full|Армия заполнена
 summon.missingCorpses|Need {0} more corpse(s)|Нужно ещё трупов: {0}
 summon.missingMana|Need {0:0.#} more mana|Нужно ещё маны: {0:0.#}
 summon.unavailable|Unavailable|Недоступно
-context.portal|Enter the portal to continue|Войди в портал, чтобы продолжить
-context.shadow|F · Trade with the Shadow|F · Торговать с тенью
-context.shadowTouch|Interact · Trade with the Shadow|Действие · Торговать с тенью
+context.portal|[F] Enter portal|[F] Войти в портал
+context.shadow|[F] Trade|[F] Торговать
+context.shadowTouch|Trade|Торговать
 context.pickup|F · Pick up {0}|F · Подобрать: {0}
 context.pickupTouch|Interact · Pick up {0}|Действие · Подобрать: {0}
 inventory.equipped|EQUIPPED|ЭКИПИРОВАНО
@@ -232,3 +229,116 @@ reset.body|Stored souls, purchases, upgrades and your starting loadout will be e
 reset.confirm|Reset|Сбросить
 reset.cancel|Cancel|Отмена
 reset.done|Progress reset|Прогресс сброшен
+menu.startRun|Start run|Начать забег
+settings.shake|Camera shake|Тряска камеры
+beacon.shadow|TRADER|ТОРГОВЕЦ
+beacon.portal|NEXT ROOM|СЛЕДУЮЩАЯ КОМНАТА
+portal.key|[F] Enter portal|[F] Войти в портал
+portal.touch|Enter portal|Войти в портал
+shadow.key|[F] Trade|[F] Торговать
+shadow.touch|Trade|Торговать
+wheel.free|Spin — FREE|Крутить — БЕСПЛАТНО
+wheel.result|YOUR REWARD|ВАША НАГРАДА
+wheel.claim|Take reward|Забрать награду
+wheel.reroll|Reroll — {0} souls|Перекрут — {0} душ
+wheel.burn|One reroll. The current reward will be lost.|Один перекрут. Текущая награда сгорит.
+wheel.rerolled|Reroll used. Take your reward.|Перекрут использован. Заберите награду.
+wheel.weaponInfo|Added to your inventory. With three weapons, choose one to sell and replace.|Добавится в инвентарь. Если он полон, выберите оружие для продажи и замены.
+wheel.minionInfo|Choose a summon slot. This type is available for the rest of the run.|Выберите слот призыва. Этот тип доступен до конца забега.
+run.weaponDamage|Stronger attacks|Сильнее удары
+run.weaponDamage.desc|Weapon damage +{0}% for this run. Applies to every weapon.|Урон оружием +{0}% до конца забега. Работает при смене оружия.
+run.weaponCooldown|Quick hands|Быстрые руки
+run.weaponCooldown.desc|Weapon cooldown -{0}% for this run.|Перезарядка оружия -{0}% до конца забега.
+run.minionDamage|Hungry army|Голодная армия
+run.minionDamage.desc|Minion damage +{0}% for this run.|Урон миньонов +{0}% до конца забега.
+run.minionHealth|Undying army|Неумирающая армия
+run.minionHealth.desc|Minion health +{0}% for this run, including existing allies.|Здоровье миньонов +{0}% до конца забега, включая уже призванных.
+run.manaRune|Rune of harvest|Руна жатвы
+run.manaRune.desc|Minion kills restore {0} mana to the lich.|Убийство миньоном восстанавливает личу {0} маны.
+run.markRune|Rune of pursuit|Руна преследования
+run.markRune.desc|For {1}s after your hit, your army deals +{0}% damage to that target.|В течение {1} с после вашего попадания армия наносит цели на {0}% больше урона.
+tutorial.title|FIRST STEPS · {0} / 5|ПЕРВЫЕ ШАГИ · {0} / 5
+tutorial.retry|Repeat situation|Повторить ситуацию
+tutorial.skip|Skip tutorial|Пропустить обучение
+tutorial.replay|Replay tutorial|Повторить обучение
+tutorial.meta|Souls from your run are stored. Spend them on Upgrades below the lich.|Души забега теперь в хранилище. Кнопка «Прокачка» под личом — постоянные улучшения.
+loadout.explain|Starting gear: one weapon and two summons|Стартовый набор: оружие и два призыва
+tutorial.room|Lesson {0}|Урок {0}
+loadout.weapon|WEAPON · primary and secondary attack|ОРУЖИЕ · основная и вторичная атаки
+loadout.summon|SUMMON · two starting slots|ПРИЗЫВ · два стартовых слота
+loadout.weapons|Weapons|Оружие
+loadout.summons|Summons (2 slots)|Призывы (2 слота)
+wheel.minionPreview|Base HP {0} · damage {1} · speed {2}\nSummon: {3} mana · {4} corpses|Базовые HP {0} · урон {1} · скорость {2}\nПризыв: {3} маны · {4} трупов
+tutorial.move|WASD — move to the marked spot.|WASD — дойдите до отмеченного места.
+tutorial.move.touch|Use the left stick to reach the marked spot.|Левым стиком дойдите до отмеченного места.
+tutorial.attack|Aim at the enemy and press LMB to attack.|Наведите мышь на врага и нажмите ЛКМ.
+tutorial.attack.touch|Tap Attack to defeat the marked enemy.|Кнопкой атаки победите отмеченного врага.
+tutorial.makeCorpse|Defeat this enemy. Its corpse can become a zombie.|Победите врага. Из его трупа поднимем зомби.
+tutorial.makeCorpse.touch|Defeat this enemy. Its corpse can become a zombie.|Победите врага. Из его трупа поднимем зомби.
+tutorial.makeCorpses|Defeat the weak enemies to prepare corpses.|Победите слабых врагов — нужны их трупы.
+tutorial.makeCorpses.touch|Defeat the weak enemies to prepare corpses.|Победите слабых врагов — нужны их трупы.
+tutorial.approachCorpse|Move closer to the marked corpses.|Подойдите к отмеченным трупам.
+tutorial.approachCorpse.touch|Move closer to the marked corpses.|Подойдите к отмеченным трупам.
+tutorial.q|Q — raise a zombie from the marked corpse.|Q — поднимите зомби из отмеченного трупа.
+tutorial.q.touch|Tap the first summon card to raise a zombie.|Первая кнопка призыва — поднять зомби.
+tutorial.army|Fight alongside your zombie.|Победите следующего врага вместе с зомби.
+tutorial.army.touch|Fight alongside your zombie.|Победите следующего врага вместе с зомби.
+tutorial.secondary|RMB — try the weapon’s secondary attack. It uses mana.|ПКМ — вторая атака оружия. Она тратит ману.
+tutorial.secondary.touch|Tap Secondary. This weapon attack uses mana.|Нажмите «Вторая атака». Она тратит ману.
+tutorial.finishFight|Finish off the remaining enemies.|Победите оставшихся врагов.
+tutorial.finishFight.touch|Finish off the remaining enemies.|Победите оставшихся врагов.
+tutorial.e|E — raise a skeleton from two nearby corpses.|E — поднимите скелета из двух трупов рядом.
+tutorial.e.touch|Tap the second summon card to raise a skeleton.|Вторая кнопка призыва — поднять скелета.
+tutorial.knight|Your army distracts the knight. Strike from the side.|Армия отвлечёт рыцаря. Ударьте сбоку.
+tutorial.knight.touch|Your army distracts the knight. Strike from the side.|Армия отвлечёт рыцаря. Ударьте сбоку.
+tutorial.inventory|I — open the weapon inventory.|I — откройте инвентарь оружия.
+tutorial.inventory.touch|Tap Inventory to inspect your weapons.|Нажмите «Инвентарь», чтобы увидеть оружие.
+tutorial.switchWeapon|Choose another slot, or switch with 1 / 2 / 3.|Выберите другой слот или нажмите 1 / 2 / 3.
+tutorial.switchWeapon.touch|Tap the second weapon slot to equip it.|Нажмите другой слот, чтобы сменить оружие.
+tutorial.closeInventory|I / Esc — close the inventory.|I / Esc — закройте инвентарь.
+tutorial.closeInventory.touch|Close the inventory with the highlighted button.|Закройте инвентарь отмеченной кнопкой.
+tutorial.portal|Approach the portal and press F to enter.|Подойдите к порталу и нажмите F.
+tutorial.portal.touch|Approach the portal and tap Enter.|Подойдите к порталу и нажмите «Войти».
+tutorial.retryNeeded|Not enough corpses. Retry this situation.|Не хватает трупов. Повторите ситуацию.
+tutorial.retryNeeded.touch|Not enough corpses. Retry this situation.|Не хватает трупов. Повторите ситуацию.
+tutorial.acknowledge|Got it|Понятно
+tutorial.retryShort|Retry|Повторить
+wheel.skip|Skip reward|Пропустить награду
+wheel.title|ROOM REWARD|НАГРАДА ЗА КОМНАТУ
+buff.tab|Run buffs|Усиления забега
+buff.weaponsTab|Weapons|Оружие
+buff.empty|No run buffs yet. Earn them from the wheel after clearing rooms.|Усилений пока нет. Получайте их из колеса после зачистки комнат.
+buff.stacks|×{0}|×{0}
+buff.WeaponDamage|Weapon damage|Урон оружия
+buff.WeaponCooldown|Weapon cooldown|Перезарядка оружия
+buff.MinionDamage|Army damage|Урон армии
+buff.MinionHealth|Army health|Здоровье армии
+buff.ManaOnMinionKill|Rune of harvest|Руна жатвы
+buff.MarkedTarget|Rune of pursuit|Руна преследования
+buff.effect.WeaponDamage|Damage with all weapons +{0:0.#}%|Урон любым оружием +{0:0.#}%
+buff.effect.WeaponCooldown|Cooldown reduced by {0:0.#}% in total|Перезарядка сокращена суммарно на {0:0.#}%
+buff.effect.MinionDamage|Minion damage +{0:0.#}%|Урон миньонов +{0:0.#}%
+buff.effect.MinionHealth|Minion health +{0:0.#}%|Здоровье миньонов +{0:0.#}%
+buff.effect.ManaOnMinionKill|+{0:0.#} mana for each minion kill|+{0:0.#} маны за убийство миньоном
+buff.effect.MarkedTarget|Army deals +{0:0.#}% damage for {1:0.#}s after the lich hits a target|Армия наносит на {0:0.#}% больше урона в течение {1:0.#} с после попадания лича
+tutorial.wheel|The reward wheel opens after a clear. Take your free spin.|После зачистки открывается колесо. Крутите бесплатно.
+tutorial.wheel.touch|Tap Free spin to receive your room reward.|Нажмите «Крутить бесплатно» для награды.
+shadow.arrived|Room cleared. Choose your reward.|Комната зачищена. Выберите награду.
+room.sourceDestroyed|Corruption source destroyed|Источник скверны уничтожен
+room.source|DESTROY THE SOURCE|УНИЧТОЖЬТЕ ИСТОЧНИК
+room.altar|ALTAR • REINFORCEMENTS|АЛТАРЬ • ПОДКРЕПЛЕНИЯ
+room.mana|MANA • STAY NEARBY|МАНА • БУДЬТЕ РЯДОМ
+room.ritual|RITUAL • DAMAGE AND MANA|РИТУАЛ • УРОН И МАНА
+room.crystal|CRYSTAL • ARMY AND MANA|КРИСТАЛЛ • АРМИЯ И МАНА
+room.manor|BREAK LINE OF SIGHT|ИСПОЛЬЗУЙТЕ УКРЫТИЯ
+room.OvergrownRuins|Overgrown ruins|Заросшие руины
+room.CursedSwamp|Cursed swamp|Проклятое болото
+room.AncientNecropolis|Ancient necropolis|Древний некрополь
+room.CorruptedFields|Corrupted fields|Осквернённые поля
+room.DesecratedCemetery|Desecrated cemetery|Осквернённое кладбище
+room.RitualCircle|Ritual circle|Ритуальный круг
+room.RuinedManor|Ruined manor|Разрушенная усадьба
+room.InfectedFields|Infected fields|Заражённые поля
+room.AbandonedFortress|Abandoned fortress|Заброшенная крепость
+room.SanctuaryRuins|Sanctuary ruins|Руины святилища
+room.cemetery.altar|Necromantic altar|Алтарь некроманта

@@ -19,20 +19,31 @@ namespace LittleLich.Reworked
             portal.transform.SetParent(transform, false);
             Portal = portal.AddComponent<RoomPortal>();
             Portal.Initialize(this, session);
+            if(session.Balance.WheelRewards)
+            {
+                var beacon=portal.AddComponent<InteractionBeacon>();beacon.Icon=session.Balance.WheelRewards.PortalIcon;beacon.LabelKey="beacon.portal";beacon.Tint=new Color(.8f,.5f,1);
+            }
             Portal.gameObject.SetActive(false);
             LoadRoom();
         }
 
         public void Cleared()
         {
+            ShowExit(true);
+        }
+        public void ShowExit(bool rewards)
+        {
             Portal.transform.position = Current.PortalPoint.position;
             Portal.gameObject.SetActive(true);
-            session.Shadow.Arrive();
+            WeaponVfx.Burst(session.Effects.Root,"rune",Portal.transform.position,1.2f,new Color(.8f,.5f,1));
+            session.SetPhase(ArenaPhase.Intermission);
+            if(rewards)session.Shadow.Arrive();
         }
 
         public void EnterPortal()
         {
             if (!session.CanAct || session.Phase != ArenaPhase.Intermission || !Portal.gameObject.activeSelf) return;
+            if(session.Training){session.Tutorial.EnterPortal();return;}
             Portal.gameObject.SetActive(false);
             session.Shadow.LeaveRoom();
             foreach (var unit in session.Units.ToArray())
@@ -58,15 +69,21 @@ namespace LittleLich.Reworked
             session.Refresh();
         }
 
-        void LoadRoom()
+        public void LoadRoom(ArenaRoom requested = null)
         {
             if (Current)
             {
                 Current.gameObject.SetActive(false);
                 pool[activePrefab].Push(Current);
             }
+            var previous=activePrefab;
             var rooms = session.Balance.Rooms;
-            activePrefab = rooms[Random.Range(0, rooms.Length)];
+            var eligible=rooms.Where(x=>x&&(!x.Environment||x.Environment.Balance.FirstRoom<=session.Waves.Wave+1)).ToArray();
+            if(eligible.Length==0)eligible=new[]{rooms.OrderBy(x=>x.Environment?x.Environment.Balance.FirstRoom:1).First()};
+            var choices=eligible.Where(x=>x!=previous).ToArray();if(choices.Length==0)choices=eligible;
+            float total=choices.Sum(x=>x.Environment?x.Environment.Balance.Weight:1),roll=Random.value*total;
+            activePrefab=choices[choices.Length-1];foreach(var choice in choices){roll-=choice.Environment?choice.Environment.Balance.Weight:1;if(roll<=0){activePrefab=choice;break;}}
+            if(requested)activePrefab=requested;
             if (!pool.TryGetValue(activePrefab, out var available))
             {
                 available = new Stack<ArenaRoom>();
@@ -74,12 +91,12 @@ namespace LittleLich.Reworked
             }
             Current = available.Count > 0 ? available.Pop() : Instantiate(activePrefab, transform);
             Current.gameObject.SetActive(true);
+            if(Current.Environment)Current.Environment.Initialize(session);
             session.SpawnPoints = Current.EnemyEntries;
             session.Navigation.Obstacles = Current.Obstacles;
             session.Navigation.Gate = null;
             Physics2D.SyncTransforms();
             session.Navigation.Initialize();
-            session.Shadow.Merchant.position = Current.MerchantPoint.position;
             Vector2 arrival = Current.Arrival.position;
             int index = 0;
             foreach (var unit in session.Units)
@@ -94,5 +111,6 @@ namespace LittleLich.Reworked
             }
             Physics2D.SyncTransforms();
         }
+        public void HideExit(){if(Portal)Portal.gameObject.SetActive(false);}
     }
 }

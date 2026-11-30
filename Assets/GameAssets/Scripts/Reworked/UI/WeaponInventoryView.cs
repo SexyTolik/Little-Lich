@@ -19,6 +19,7 @@ namespace LittleLich.Reworked
         public ScrollRect DetailsScroll;
         public TMP_Text ReplacementPrompt, CloseHint;
         public TMP_Text OpenLabel, PrimaryHeading, SecondaryHeading;
+        InventoryRunBuffsView buffTabs;
         StaffEquipment equipment;
         ArenaHud hud;
         UnitActor player;
@@ -31,6 +32,7 @@ namespace LittleLich.Reworked
             hud = GetComponentInParent<ArenaHud>();
             player = hud.Session.Player;
             equipment = player.GetComponent<StaffEquipment>();
+            buffTabs=GetComponent<InventoryRunBuffsView>();
             selected = equipment.EquippedSlot;
             equipment.Changed += OnEquipmentChanged;
             ReworkedText.Changed += Refresh;
@@ -58,7 +60,7 @@ namespace LittleLich.Reworked
         {
             if (!equipment || !player.Vitals.Alive || hud.Session.Paused || hud.Session.Shadow.IsModal) return;
             if (IsOpen) ClosePanel();
-            else { selected = equipment.EquippedSlot; Panel.SetActive(true); Refresh(); ResetScroll(); }
+            else { if(buffTabs)buffTabs.ShowWeapons();selected = equipment.EquippedSlot; Panel.SetActive(true); Refresh(); ResetScroll(); hud.Session.Tutorial?.InventoryOpened(); }
         }
 
         public void ClosePanel()

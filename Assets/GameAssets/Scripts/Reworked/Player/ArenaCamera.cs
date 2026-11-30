@@ -9,10 +9,19 @@ namespace LittleLich.Reworked
         bool initialized;
         float shake;
         Tween shakeTween;
+        public static bool ShakeEnabled
+        {
+            get=>PlayerPrefs.GetInt("LittleLich.CameraShake",0)==1;
+            set{PlayerPrefs.SetInt("LittleLich.CameraShake",value?1:0);PlayerPrefs.Save();}
+        }
+        void Awake()
+        {
+            var camera=GetComponent<Camera>();camera.allowMSAA=false;camera.allowHDR=false;
+        }
 
         public void Impact(float strength)
         {
-            if (strength <= 0 || (shakeTween.isAlive && shake > strength)) return;
+            if (!ShakeEnabled || strength <= 0 || (shakeTween.isAlive && shake > strength)) return;
             if (shakeTween.isAlive) shakeTween.Stop();
             shake = strength;
             shakeTween = Tween.Custom(this, strength, 0f, .21f, (camera, value) => camera.shake = value,
@@ -28,10 +37,10 @@ namespace LittleLich.Reworked
                 follow = target;
                 initialized = true;
             }
-            else follow = Vector2.Lerp(follow, target, 1 - Mathf.Exp(-22 * Time.deltaTime));
+            else follow = target;
             float time = Time.unscaledTime * 95;
             Vector2 position = follow + shake * new Vector2(Mathf.Sin(time), Mathf.Sin(time * .73f + 1));
-            transform.position = new Vector3(Mathf.Round(position.x * 16) / 16, Mathf.Round(position.y * 16) / 16, -10);
+            transform.position = new Vector3(position.x,position.y,-10);
         }
 
         void OnDisable()

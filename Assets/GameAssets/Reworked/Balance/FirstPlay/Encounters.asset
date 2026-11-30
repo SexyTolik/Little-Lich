@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63781236be33c01439fea4881cc644fa, type: 3}
+  m_Name: Encounters
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.EncounterBalance
+  FirstEight:
+  - Id: weak-group
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+      Count: 4
+  - Id: archer-and-escort
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+      Count: 3
+    - Unit: {fileID: 11400000, guid: b2ffbab6e2862f6469d115dba0ece9f8, type: 2}
+      Count: 1
+  - Id: knight-introduction
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+      Count: 2
+    - Unit: {fileID: 11400000, guid: ebced2b284a480142b2b0139acb22b5a, type: 2}
+      Count: 1
+  - Id: miners-and-archer
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: debccc43dd10fc54e85dc8f3d9ad76ac, type: 2}
+      Count: 3
+    - Unit: {fileID: 11400000, guid: b2ffbab6e2862f6469d115dba0ece9f8, type: 2}
+      Count: 1
+  - Id: blue-mage-introduction
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+      Count: 2
+    - Unit: {fileID: 11400000, guid: 2c4cc9807444fae4582e3ab9309ab327, type: 2}
+      Count: 1
+  - Id: brigadier-introduction
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: debccc43dd10fc54e85dc8f3d9ad76ac, type: 2}
+      Count: 2
+    - Unit: {fileID: 11400000, guid: 5f4017f28c9937f459f62544986326b4, type: 2}
+      Count: 1
+  - Id: archer-and-guard
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: ebced2b284a480142b2b0139acb22b5a, type: 2}
+      Count: 1
+    - Unit: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+      Count: 3
+    - Unit: {fileID: 11400000, guid: 945d8662d67d24240a68be1e88b23e76, type: 2}
+      Count: 1
+  - Id: lightning-introduction
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: debccc43dd10fc54e85dc8f3d9ad76ac, type: 2}
+      Count: 2
+    - Unit: {fileID: 11400000, guid: f85bf0a5f0c65ae40ac2a5e56b060d94, type: 2}
+      Count: 1
+  Endless:
+  - Id: guard-formation
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: ebced2b284a480142b2b0139acb22b5a, type: 2}
+      Count: 2
+    - Unit: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+      Count: 5
+    - Unit: {fileID: 11400000, guid: b2ffbab6e2862f6469d115dba0ece9f8, type: 2}
+      Count: 2
+  - Id: mage-support
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: debccc43dd10fc54e85dc8f3d9ad76ac, type: 2}
+      Count: 4
+    - Unit: {fileID: 11400000, guid: 2c4cc9807444fae4582e3ab9309ab327, type: 2}
+      Count: 1
+    - Unit: {fileID: 11400000, guid: ebced2b284a480142b2b0139acb22b5a, type: 2}
+      Count: 1
+  - Id: brigadier-pressure
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: 5f4017f28c9937f459f62544986326b4, type: 2}
+      Count: 2
+    - Unit: {fileID: 11400000, guid: debccc43dd10fc54e85dc8f3d9ad76ac, type: 2}
+      Count: 5
+    - Unit: {fileID: 11400000, guid: 945d8662d67d24240a68be1e88b23e76, type: 2}
+      Count: 1
+  - Id: mixed-threat
+    FirstRoom: 1
+    Groups:
+    - Unit: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+      Count: 5
+    - Unit: {fileID: 11400000, guid: ebced2b284a480142b2b0139acb22b5a, type: 2}
+      Count: 2
+    - Unit: {fileID: 11400000, guid: f85bf0a5f0c65ae40ac2a5e56b060d94, type: 2}
+      Count: 1
+    - Unit: {fileID: 11400000, guid: 945d8662d67d24240a68be1e88b23e76, type: 2}
+      Count: 1
+  MaxAlive: 8
+  MaxTotal: 18
+  MaxBlueMages: 1
+  MaxRanged: 2
+  MaxHealthMultiplier: 1.5
+  HealthGrowth: 0.03
+  DamageGrowth: 0.03
+  RoomsPerReinforcement: 3

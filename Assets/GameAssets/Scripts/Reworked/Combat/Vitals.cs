@@ -35,6 +35,7 @@ namespace LittleLich.Reworked
         {
             float previous = Health;
             Health = Mathf.Max(0, Health - amount);
+            if(Actor){Actor.Reveal();Actor.LastDamageSource=source;var brain=Actor.GetComponent<UnitBrain>();if(brain)brain.NotifyHit();}
             if (Actor && Actor.Session && Actor.Session.Effects)
                 Actor.Session.Effects.Hit(Actor, source, previous - Health, melee);
             Damaged?.Invoke(); Changed?.Invoke();
@@ -51,6 +52,7 @@ namespace LittleLich.Reworked
             MaxMana = Mathf.Max(0, maximum); Mana = Mathf.Min(Mana, MaxMana); Changed?.Invoke();
         }
         public void RestoreMana(float amount) { Mana = Mathf.Min(MaxMana, Mana + Mathf.Max(0, amount)); Changed?.Invoke(); }
+        public void ScaleHealth(float multiplier) { MaxHealth*=Mathf.Max(.01f,multiplier);Health=Mathf.Min(MaxHealth,Health*Mathf.Max(.01f,multiplier));Changed?.Invoke(); }
         public void ApplyModifiers(StatModifiers previous, StatModifiers next)
         {
             var healthRatio = Health / MaxHealth;

@@ -1,0 +1,21 @@
+CHECKS 19
+PASS inventory has two authored tabs
+PASS buff tab has an empty-run state
+PASS all six buff types are listed
+PASS two damage upgrades show count and additive total
+PASS cooldown total respects the actual gameplay cap
+PASS rejected duplicate rune does not increment stack count
+PASS buff page renders all acquired rows
+PASS full inventory replacement forces the weapon tab
+PASS real room clear automatically opens and pauses at the reward wheel
+PASS no merchant NPC or interaction beacon exists
+PASS automatic wheel is centered on screen
+PASS automatic opening keeps free preview semantics
+PASS claim adds exactly one stack
+PASS same room cannot reopen a second reward
+PASS skip reward resumes gameplay without starting another wave
+PASS skipped reward cannot be reopened
+PASS buffs remain accessible after the reward
+PASS new-run reset clears all stack rows
+PASS no runtime errors
+SUCCESS

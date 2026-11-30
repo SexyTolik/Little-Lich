@@ -1,0 +1,8 @@
+{
+  "result": "passed",
+  "browser": "Codex in-app browser",
+  "target": "http://127.0.0.1:8765/",
+  "observed": ["A fresh browser profile opens tutorial room 1 automatically", "Russian tutorial and HUD rendered", "Fullscreen button expands canvas and removes footer", "1920x1080 fullscreen screenshot inspected", "Browser console error list is empty"],
+  "scope": "The single WebGL build completed at 2026-11-26T06:33:42Z; final tutorial staging and balance refinements were made in source after that build snapshot. No rebuild was started.",
+  "remaining": ["Three new-player observation sessions", "Physical Samsung Galaxy A51 performance and touch playtest"]
+}

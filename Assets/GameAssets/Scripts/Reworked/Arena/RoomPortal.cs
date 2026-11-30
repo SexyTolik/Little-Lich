@@ -7,7 +7,6 @@ namespace LittleLich.Reworked
         RoomDirector rooms;
         ArenaSession session;
         SpriteRenderer graphics;
-        bool armed;
 
         public void Initialize(RoomDirector director, ArenaSession owner)
         {
@@ -20,15 +19,12 @@ namespace LittleLich.Reworked
             transform.localScale = new Vector3(1.6f, 1.6f, 1);
         }
 
-        void OnEnable() => armed = false;
-
         void Update()
         {
-            float distance = Vector2.Distance(session.Player.transform.position, transform.position);
-            if (distance > 1.1f) armed = true;
-            if (session.CanAct && armed && distance < .65f) rooms.EnterPortal();
             graphics.color = Color.Lerp(new Color(.5f, .17f, .85f), new Color(.88f, .65f, 1),
                 .5f + .5f * Mathf.Sin(Time.time * 3));
         }
+        public bool InRange => gameObject.activeInHierarchy&&session.CanAct&&Vector2.Distance(session.Player.transform.position,transform.position)<=1.5f;
+        public bool Interact(){if(!InRange)return false;rooms.EnterPortal();return true;}
     }
 }

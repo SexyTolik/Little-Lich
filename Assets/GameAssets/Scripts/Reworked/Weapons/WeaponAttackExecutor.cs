@@ -8,6 +8,11 @@ namespace LittleLich.Reworked
     public sealed class WeaponAttackExecutor : MonoBehaviour
     {
         UnitActor owner;
+        RoomDestructible Objective(float range)
+        {
+            var room=owner.Session.Rooms?owner.Session.Rooms.Current.Environment:null;var target=room?room.Objective:null;
+            return target&&Vector2.Distance(transform.position,target.ClosestPoint(transform.position))<=range?target:null;
+        }
         public void Initialize(UnitActor actor){owner=actor;}
         public UnitActor Nearest(Vector2 origin,float range,ISet<UnitActor> excluded=null)
         {
@@ -15,6 +20,7 @@ namespace LittleLich.Reworked
             foreach(var unit in owner.Session.Units)
             {
                 if(!unit||!unit.Vitals.Alive||unit.Team!=Allegiance.Enemy||(excluded!=null&&excluded.Contains(unit)))continue;
+                if(owner.Session.Rooms&&owner.Session.Rooms.Current.Environment&&!owner.Session.Rooms.Current.Environment.Visible(owner,unit))continue;
                 float candidate=Vector2.Distance(origin,unit.transform.position);
                 if(candidate<distance && owner.Session.Navigation.ClearShot(origin,unit.transform.position)){nearest=unit;distance=candidate;}
             }
@@ -24,7 +30,7 @@ namespace LittleLich.Reworked
         {
             bool targeted=attack.Kind==WeaponAttackKind.Lightning||attack.Kind==WeaponAttackKind.ChainLightning||attack.Kind==WeaponAttackKind.Annihilate||attack.Kind==WeaponAttackKind.GoldenBird||attack.Kind==WeaponAttackKind.Scarab||attack.Kind==WeaponAttackKind.ScarabVolley||attack.Kind==WeaponAttackKind.MetalPipe||attack.Kind==WeaponAttackKind.ObsidianBolt;
             var target=targeted?Nearest(transform.position,attack.Range):null;
-            if(targeted&&!target){owner.Session.ShowNotice("notice.target");return false;}
+            if(targeted&&!target&&(!Objective(attack.Range)||attack.Kind==WeaponAttackKind.Annihilate)){owner.Session.ShowNotice("notice.target");return false;}
             if(attack.Kind==WeaponAttackKind.Annihilate&&!target.CanBeAnnihilated){owner.Session.ShowNotice("notice.protected");return false;}
             if(attack.Kind==WeaponAttackKind.ConversionRune && owner.Session.Summoning.Count>=owner.Session.Summoning.Capacity){owner.Session.ShowNotice("notice.conversion");return false;}
             return true;
@@ -54,6 +60,7 @@ namespace LittleLich.Reworked
                 case WeaponAttackKind.DashCrater:StartCoroutine(Dash(attack));break;
                 case WeaponAttackKind.ObsidianRing:
                     owner.Session.Effects.Attack(transform.position, Vector2.zero, attack.Tint, true);
+                    Objective(attack.Radius)?.Damage(owner,Damage(attack),false);
                     foreach(var enemy in EnemiesInRange(attack.Radius))WeaponCombatRules.Deal(owner,enemy,Damage(attack));
                     for (int i = 0; i < 12; i++)
                     {
@@ -70,9 +77,10 @@ namespace LittleLich.Reworked
         UnitActor[] EnemiesInRange(float range)=>owner.Session.Units.Where(x=>x&&x.Vitals.Alive&&x.Team==Allegiance.Enemy&&Vector2.Distance(transform.position,x.transform.position)<=range).ToArray();
         void Strike(WeaponAttackDefinition attack,bool area)
         {
+            owner.Session.Rooms?.Current.Environment?.Melee(owner,transform.position,owner.Facing,attack.Range,Damage(attack));
             owner.Session.Effects.Attack((Vector2)transform.position + owner.Facing * .5f, owner.Facing, attack.Tint, false);
             WeaponVfx.Burst(owner.Session.Effects.Root,"slash",(Vector2)transform.position+owner.Facing*(attack.Range*.45f),attack.Range*1.35f,Color.Lerp(attack.Tint,Color.white,.65f),owner.Facing,growth:1.15f);
-            var targets=EnemiesInRange(attack.Range).Where(x=>Vector2.Dot(owner.Facing,((Vector2)(x.transform.position-transform.position)).normalized)>=0).OrderBy(x=>(x.transform.position-transform.position).sqrMagnitude);
+            var targets=EnemiesInRange(attack.Range).Where(x=>owner.Session.Navigation.ClearShot(transform.position,x.transform.position)&&Vector2.Dot(owner.Facing,((Vector2)(x.transform.position-transform.position)).normalized)>=0).OrderBy(x=>(x.transform.position-transform.position).sqrMagnitude);
             foreach(var target in targets){WeaponCombatRules.Deal(owner,target,Damage(attack),attack.LifeSteal, melee: true);target.KnockBack(owner.Facing*2);if(!area)break;}
         }
         void Lightning(WeaponAttackDefinition attack)
@@ -81,7 +89,13 @@ namespace LittleLich.Reworked
             var visited=new HashSet<UnitActor>();Vector2 origin=transform.position;
             for(int i=0;i<attack.Count;i++)
             {
-                var target=Nearest(origin,i==0?attack.Range:4,visited);if(!target)break;
+                var target=Nearest(origin,i==0?attack.Range:4,visited);
+                if(!target)
+                {
+                    var objective=Objective(attack.Range);
+                    if(i==0&&objective&&attack.Kind!=WeaponAttackKind.Annihilate){WeaponVfx.Lightning(origin,objective.transform.position,attack.Tint,owner.Session.Effects.Root);objective.Damage(owner,Damage(attack),false);}
+                    break;
+                }
                 WeaponVfx.Lightning(origin,target.transform.position,attack.Tint,owner.Session.Effects.Root);visited.Add(target);
                 WeaponVfx.Burst(owner.Session.Effects.Root,"impact",target.transform.position,attack.Kind==WeaponAttackKind.Annihilate?1.6f:.65f,Color.Lerp(attack.Tint,Color.white,.65f));
                 if(attack.Kind==WeaponAttackKind.Annihilate && target.CanBeAnnihilated)target.Vitals.Damage(target.Vitals.Health/Mathf.Max(.01f,WeaponCombatRules.ReceivedDamageMultiplier(target))+1, owner);
@@ -112,12 +126,13 @@ namespace LittleLich.Reworked
             owner.Session.Effects.Attack(transform.position, owner.Facing, attack.Tint, false);
             var blade=new GameObject("Orbiting sword",typeof(SpriteRenderer));var renderer=blade.GetComponent<SpriteRenderer>();renderer.sprite=owner.GetComponent<StaffEquipment>().Current.Sprite;renderer.sortingOrder=450;
             blade.transform.SetParent(owner.Session.Effects.Root,true);
-            orbitVisual=blade;float finish=Time.time+attack.Duration, nextTrail=0;
+            orbitVisual=blade;float finish=Time.time+attack.Duration, nextTrail=0,nextPropHit=0;
             var nextHit=new Dictionary<UnitActor,float>();
             while(Time.time<finish&&owner.Vitals.Alive)
             {
                 var offset=new Vector2(Mathf.Cos(Time.time*12),Mathf.Sin(Time.time*12))*attack.Radius;blade.transform.position=transform.position+(Vector3)offset;blade.transform.right=offset;
                 if(Time.time>=nextTrail){owner.Session.Effects.Trail(blade.transform.position,Vector2.Perpendicular(offset.normalized),attack.Tint);nextTrail=Time.time+.06f;}
+                if(Time.time>=nextPropHit){owner.Session.Rooms?.Current.Environment?.Melee(owner,blade.transform.position,offset,.7f,Damage(attack),360);nextPropHit=Time.time+.25f;}
                 foreach(var target in EnemiesInRange(attack.Radius+.4f))
                     if(Vector2.Distance(target.transform.position,blade.transform.position)<1&&(!nextHit.TryGetValue(target,out float ready)||Time.time>=ready))
                     {nextHit[target]=Time.time+.25f;WeaponCombatRules.Deal(owner,target,Damage(attack), melee: true);}
@@ -142,6 +157,7 @@ namespace LittleLich.Reworked
             owner.AnimateSprite(facing, -.3f, 0, .18f);
             owner.Session.Effects.Dust(transform.position, facing, true);
             owner.Session.Effects.Explosion(transform.position, attack.Radius);
+            owner.Session.Rooms?.Current.Environment?.Melee(owner,transform.position,owner.Facing,attack.Radius,Damage(attack),360);
             WeaponVfx.Burst(owner.Session.Effects.Root,"shockwave",transform.position,attack.Radius*2,growth:1.15f,order:100-Mathf.RoundToInt(transform.position.y*10));
             foreach(var target in EnemiesInRange(attack.Radius))WeaponCombatRules.Deal(owner,target,Vector2.Distance(transform.position,target.transform.position)<.9f?Damage(attack)*4:Damage(attack), melee: true);
         }

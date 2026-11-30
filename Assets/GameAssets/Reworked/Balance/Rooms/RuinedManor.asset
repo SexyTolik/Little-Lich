@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09a315252827b804494a07ad28f0bef2, type: 3}
+  m_Name: RuinedManor
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.RoomMechanicBalance
+  Theme: 6
+  Id: RuinedManor
+  FirstRoom: 4
+  Weight: 1
+  WaterSpeed: 0.6
+  DetectionRadius: 2
+  RevealSeconds: 2
+  SearchSeconds: 4
+  AuraRadius: 3
+  ManaPerSecond: 2
+  LichDamageMultiplier: 1
+  ArmyDamageMultiplier: 1
+  Reinforcement: {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
+  ExtraEnemies: 4
+  SpawnInterval: 5
+  PropHealth: 18
+  SourceHealth: 70
+  CorruptionStartRadius: 1.5
+  CorruptionGrowth: 0.18
+  CorruptionMaxRadius: 8
+  CorruptionDamagePerSecond: 3
+  CorruptionWarningSeconds: 3

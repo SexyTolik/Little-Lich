@@ -42,7 +42,7 @@ namespace LittleLich.Reworked
         {
             if (!overlay || !source) return;
             overlay.enabled = source.enabled && source.gameObject.activeInHierarchy &&
-                (mask || (actor.Vitals != null && actor.Vitals.Alive));
+                (mask || (actor.Vitals != null && actor.Vitals.Alive && !actor.HiddenByRoom && source.color.a > .01f));
             if (!mask && overlay.enabled)
             {
                 overlay.enabled = false;

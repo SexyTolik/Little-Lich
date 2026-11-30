@@ -88,17 +88,12 @@ namespace LittleLich.Reworked.Editor
             }
 
             var balance = AssetDatabase.LoadAssetAtPath<GameBalance>(BalancePath);
-            var shadow = session.GetComponent<ArenaShop>();
-            var merchant = roots.Single(root => root.name == "Торговец посохами");
-            merchant.name = "Shadow";
-            merchant.transform.position = new Vector3(0, 2.3f);
-            merchant.GetComponent<SpriteRenderer>().color = new Color(.39f, .30f, .53f);
-            merchant.GetComponent<SpriteRenderer>().sortingOrder = 77;
-            merchant.SetActive(false);
-            shadow.Merchant = merchant.transform;
+            var merchant=roots.SingleOrDefault(root=>root.name=="Торговец посохами");
+            if(merchant)UnityEngine.Object.DestroyImmediate(merchant);
 
             foreach (var root in roots)
-                if (root.name == "Целитель" || root.name == "ЦЕЛИТЕЛЬ" || root.name == "ПОСОХИ" ||
+                if (!root)continue;
+                else if (root.name == "Целитель" || root.name == "ЦЕЛИТЕЛЬ" || root.name == "ПОСОХИ" ||
                     root.name.StartsWith("Ancient grave", StringComparison.Ordinal) || root.name == "Ossuary plinth" ||
                     root.name.StartsWith("Sanctuary ", StringComparison.Ordinal))
                     Object.DestroyImmediate(root);

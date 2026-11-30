@@ -10,12 +10,14 @@ namespace LittleLich.Reworked
         public TMP_Text MusicValue, EffectsValue;
         public Slider ScaleSlider;
         public TMP_Text ScaleValue;
+        public Toggle CameraShake;
         JuiceAudio preview;
         bool dirty;
 
         void OnEnable()
         {
             preview = GetComponentInParent<JuiceAudio>();
+            if(CameraShake){CameraShake.SetIsOnWithoutNotify(ArenaCamera.ShakeEnabled);CameraShake.onValueChanged.AddListener(SetShake);}
             MusicSlider.SetValueWithoutNotify(Mathf.RoundToInt(AudioPreferences.Music * 100));
             EffectsSlider.SetValueWithoutNotify(Mathf.RoundToInt(AudioPreferences.Effects * 100));
             SetLabel(MusicValue, MusicSlider.value);
@@ -35,6 +37,7 @@ namespace LittleLich.Reworked
             MusicSlider.onValueChanged.RemoveListener(SetMusic);
             EffectsSlider.onValueChanged.RemoveListener(SetEffects);
             if (ScaleSlider) ScaleSlider.onValueChanged.RemoveListener(SetScale);
+            if(CameraShake)CameraShake.onValueChanged.RemoveListener(SetShake);
             Save();
         }
 
@@ -71,6 +74,7 @@ namespace LittleLich.Reworked
             SetLabel(ScaleValue, value);
             dirty = true;
         }
+        void SetShake(bool value)=>ArenaCamera.ShakeEnabled=value;
 
         static void SetLabel(TMP_Text label, float value) => label.text = Mathf.RoundToInt(value) + "%";
     }

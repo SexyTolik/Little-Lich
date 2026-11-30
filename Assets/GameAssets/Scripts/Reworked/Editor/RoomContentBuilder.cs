@@ -65,15 +65,13 @@ namespace LittleLich.Reworked.Editor
                 foreach (var root in roots)
                 {
                     if (root == session.gameObject || root.GetComponent<Camera>() || root.GetComponent<Canvas>() ||
-                        root.GetComponent<UnitActor>() || root.GetComponent<UnityEngine.EventSystems.EventSystem>() ||
-                        root.transform == session.GetComponent<ArenaShop>().Merchant) continue;
+                        root.GetComponent<UnitActor>() || root.GetComponent<UnityEngine.EventSystems.EventSystem>()) continue;
                     root.transform.SetParent(room.transform, true);
                 }
                 room.Obstacles = navigation.Obstacles.Where(obstacle => obstacle).ToArray();
                 room.EnemyEntries = session.SpawnPoints;
                 room.Arrival = Marker(room.transform, "Player Arrival", new Vector2(0, -2.7f));
                 room.PortalPoint = Marker(room.transform, "Portal", Vector2.zero);
-                room.MerchantPoint = Marker(room.transform, "Shadow", new Vector2(2.1f, 0));
                 AddBoundaries(room.transform, false);
                 foreach (var renderer in room.GetComponentsInChildren<SpriteRenderer>())
                 {

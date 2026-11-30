@@ -14,6 +14,8 @@ namespace LittleLich.Reworked
         UnitActor actor, target;
         Collider2D bodyCollider;
         Vector2 direction, lungeDirection;
+        Vector2 steeringDestination;
+        float steeringStop;
         float nextThink, nextAttack, chargeEnds, lungeRemaining;
         SpriteRenderer chargeMarker;
         enum AttackStage { Ready, Windup, Strike, Recovery }
@@ -26,6 +28,15 @@ namespace LittleLich.Reworked
         RetreatStage retreatStage;
         UnitActor retreatThreat;
         float retreatReadyAt, retreatUntil, settleUntil;
+        float escapeStarted,exposedUntil,targetHoldUntil,nextBlockFeedback;
+        int comboRemaining;
+        Vector2 lastKnown;
+        float searchUntil,propStrikeAt;
+        RoomDestructible propTarget;
+        public Vector2 LastKnownPosition=>lastKnown;
+        public bool Searching=>!target&&Time.time<searchUntil;
+        RoomEnvironment Environment=>actor.Session.Rooms?actor.Session.Rooms.Current.Environment:null;
+        bool Perceives(UnitActor unit)=>unit&&(!Environment||Environment.Visible(actor,unit));
         UnitDefinition Definition => actor.Definition;
         Vector2 Position => actor.Body.position;
         float Damage => Definition.Damage * actor.Progression.Modifiers.Damage * actor.WaveDamage;
@@ -47,6 +58,22 @@ namespace LittleLich.Reworked
             }
 
             if (lungeRemaining > 0) return;
+            RememberTarget();
+            if(propTarget)
+            {
+                actor.Move(Vector2.zero);
+                if(Time.time>=propStrikeAt)
+                {
+                    actor.AttackMotion?.Release(actor.Facing);
+                    if(Vector2.Distance(Position,propTarget.ClosestPoint(Position))<=Definition.Range+.2f)
+                    {
+                        if(Definition.Ranged)LaunchArrow(actor.Facing);
+                        else propTarget.Damage(actor,Damage,true);
+                    }
+                    propTarget=null;
+                }
+                return;
+            }
             if (chargeEnds > 0)
             {
                 UpdateCharge();
@@ -62,16 +89,39 @@ namespace LittleLich.Reworked
             if (Time.time >= nextThink)
             {
                 nextThink = Time.time + .25f;
-                target = FindTarget();
-                Vector2 destination = target ? target.transform.position : actor.Session.Player.transform.position;
-                float stopDistance = target ? Definition.Range * .8f : 1.8f;
+                var candidate=FindTarget();
+                if(!Hostile(target)||!Perceives(target)||Vector2.Distance(Position,target.transform.position)>Definition.Vision||Time.time>=targetHoldUntil)
+                {
+                    if(target!=candidate)targetHoldUntil=Time.time+Definition.TargetHoldSeconds;
+                    target=candidate;
+                }
+                RememberTarget();
+                Vector2 destination = target ? (Vector2)target.transform.position : actor.Team==Allegiance.Minion ? (Vector2)actor.Session.Player.transform.position : Searching?lastKnown+(Time.time%2>1?Vector2.right:Vector2.left)*.5f:Position;
+                bool pursuingObjective=false;
+                if(!target&&actor.Team==Allegiance.Minion&&Environment&&Environment.Objective)
+                {
+                    pursuingObjective=true;
+                    var objective=Environment.Objective;
+                    destination=(Vector2)objective.transform.position+(Position-(Vector2)objective.transform.position).normalized*1.5f;
+                    if(TryAttackProp(objective))return;
+                }
+                float stopDistance = target ? Definition.Range * .8f : pursuingObjective?.1f:1.8f;
+                steeringDestination=destination;steeringStop=stopDistance;
                 direction = Vector2.Distance(Position, destination) > stopDistance || (target && !CanHit(target))
                     ? actor.Session.Navigation.Direction(Position, destination)
                     : Vector2.zero;
+                if(direction.sqrMagnitude<.001f&&target&&!CanHit(target)&&Environment)
+                    foreach(var prop in Environment.Props)if(prop&&TryAttackProp(prop))return;
             }
 
             if (!CanHit(target))
             {
+                // Fast units can pass several navigation cells between target-selection ticks.
+                // Steer from the current body position so they cannot oscillate around an old waypoint.
+                if(target)steeringDestination=target.transform.position;
+                else if(actor.Team==Allegiance.Minion&&(!Environment||!Environment.Objective))steeringDestination=actor.Session.Player.transform.position;
+                direction=Vector2.Distance(Position,steeringDestination)>steeringStop||target?
+                    actor.Session.Navigation.Direction(Position,steeringDestination):Vector2.zero;
                 actor.Move(direction);
                 return;
             }
@@ -91,7 +141,13 @@ namespace LittleLich.Reworked
                 if (CanHit(player)) return player;
             }
             var nearest = NearestHostile(Position, Definition.Vision);
-            return nearest ? nearest : actor.Team == Allegiance.Enemy ? actor.Session.Player : null;
+            return nearest ? nearest : actor.Team == Allegiance.Enemy && Perceives(actor.Session.Player) ? actor.Session.Player : null;
+        }
+        void RememberTarget()
+        {
+            if(!Hostile(target))return;
+            if(Perceives(target)){lastKnown=target.transform.position;searchUntil=Time.time+(Environment?Environment.Balance.SearchSeconds:4);}
+            else target=null;
         }
 
         UnitActor NearestHostile(Vector2 origin, float range, bool minionsOnly = false, bool clearShot = false, bool excludeHit = false)
@@ -100,7 +156,7 @@ namespace LittleLich.Reworked
             float best = range * range;
             foreach (var unit in actor.Session.Units)
             {
-                if (!Hostile(unit) || (minionsOnly && unit.Team != Allegiance.Minion) || (excludeHit && hit.Contains(unit))) continue;
+                if (!Hostile(unit) || !Perceives(unit) || (minionsOnly && unit.Team != Allegiance.Minion) || (excludeHit && hit.Contains(unit))) continue;
                 Vector2 point = unit.transform.position;
                 float distance = (point - origin).sqrMagnitude;
                 if (distance > best || (clearShot && !actor.Session.Navigation.ClearShot(origin, point))) continue;
@@ -113,9 +169,17 @@ namespace LittleLich.Reworked
         bool Hostile(UnitActor unit) => unit && unit.Vitals.Alive &&
             (unit.Team == Allegiance.Enemy) != (actor.Team == Allegiance.Enemy);
 
-        bool CanHit(UnitActor unit) => Hostile(unit) &&
+        bool CanHit(UnitActor unit) => Hostile(unit) && Perceives(unit) &&
             Vector2.Distance(Position, unit.transform.position) <= Definition.Range &&
             actor.Session.Navigation.ClearShot(Position, unit.transform.position);
+
+        bool TryAttackProp(RoomDestructible prop)
+        {
+            if(prop.Broken||Time.time<nextAttack||(prop.MeleeOnly&&Definition.Ranged)||(prop.Objective&&actor.Team==Allegiance.Enemy)||Vector2.Distance(Position,prop.ClosestPoint(Position))>Definition.Range+.1f)return false;
+            propTarget=prop;actor.Aim((Vector2)prop.transform.position-Position);actor.Reveal();actor.Move(Vector2.zero);
+            propStrikeAt=Time.time+Definition.AttackWindup;nextAttack=propStrikeAt+Definition.AttackDelay;
+            actor.AttackMotion?.Begin(actor.Facing,Definition.AttackWindup,Definition.Ranged);return true;
+        }
 
         Vector2 RetreatFrom(UnitActor threat)
         {
@@ -131,6 +195,20 @@ namespace LittleLich.Reworked
 
         bool UpdateRetreat()
         {
+            if(Time.time<exposedUntil)
+            {
+                actor.Move(Vector2.zero);
+                if(attackStage!=AttackStage.Ready)UpdateAttackSequence();
+                else
+                {
+                    if(!Hostile(target)||Vector2.Distance(Position,target.transform.position)>Definition.Vision||Time.time>=targetHoldUntil)
+                    {
+                        var candidate=FindTarget();if(target!=candidate)targetHoldUntil=Time.time+Definition.TargetHoldSeconds;target=candidate;
+                    }
+                    if(CanHit(target)&&Time.time>=nextAttack){actor.Aim((Vector2)target.transform.position-Position);Attack();}
+                }
+                return true;
+            }
             if (retreatStage == RetreatStage.Settling)
             {
                 if (Time.time < settleUntil) { actor.Move(Vector2.zero); return true; }
@@ -138,13 +216,11 @@ namespace LittleLich.Reworked
             }
             if (retreatStage == RetreatStage.Escaping)
             {
+                if(Time.time-escapeStarted>=Definition.RetreatMaxSeconds){EndRetreat();return true;}
                 var nearby = NearestHostile(Position, Definition.RetreatDistance + Definition.RetreatExitPadding);
                 if (Time.time >= retreatUntil && !nearby)
                 {
-                    retreatStage = RetreatStage.Settling;
-                    settleUntil = Time.time + Definition.RetreatSettleSeconds;
-                    nextAttack = Mathf.Max(nextAttack, settleUntil);
-                    actor.Move(Vector2.zero);
+                    EndRetreat();
                     return true;
                 }
                 if (!Hostile(retreatThreat)) retreatThreat = nearby;
@@ -161,14 +237,42 @@ namespace LittleLich.Reworked
             }
             if (Time.time < retreatReadyAt) return false;
             retreatStage = RetreatStage.Escaping;
+            escapeStarted=Time.time;
             retreatUntil = Time.time + Definition.RetreatMinSeconds;
             ResetOrdinaryAttack();
             actor.Move(RetreatFrom(retreatThreat ? retreatThreat : threat));
             return true;
         }
 
+        void EndRetreat()
+        {
+            retreatStage=RetreatStage.Settling;
+            settleUntil=exposedUntil=Time.time+Definition.RetreatAttackWindow;
+            nextAttack=Mathf.Min(nextAttack,Time.time+.15f);
+            actor.Move(Vector2.zero);
+        }
+        public void NotifyHit()
+        {
+            if(!actor)actor=GetComponent<UnitActor>();
+            if(actor&&Definition&&Definition.Ability==UnitAbility.Fireball&&retreatStage==RetreatStage.Escaping)EndRetreat();
+        }
+        public float GuardMultiplier(Vector2 attacker)
+        {
+            if(!actor)actor=GetComponent<UnitActor>();
+            if(!actor||!Definition||!Definition.FrontGuard||attackStage!=AttackStage.Ready||!actor.Vitals.Alive)return 1;
+            if(Vector2.Dot(actor.Facing,(attacker-(Vector2)transform.position).normalized)<Mathf.Cos(Definition.GuardAngle*.5f*Mathf.Deg2Rad))return 1;
+            if(Time.time>=nextBlockFeedback)
+            {
+                nextBlockFeedback=Time.time+.12f;
+                actor.Session.Effects.Play(JuiceSound.Armor,.45f);
+                WeaponVfx.Burst(actor.Session.Effects.Root,"impact",Position+actor.Facing*.3f,.5f,new Color(.6f,.85f,1));
+            }
+            return Definition.GuardDamageMultiplier;
+        }
+
         void Attack()
         {
+            actor.Reveal();
             if (Definition.Ability == UnitAbility.ChainLightning || Definition.Ability == UnitAbility.Lunge)
             {
                 chargeEnds = Time.time + Mathf.Max(.01f, Definition.ChargeSeconds);
@@ -188,6 +292,7 @@ namespace LittleLich.Reworked
                 attackFacing = actor.Facing;
                 attackRanged = Definition.Ranged || Definition.Ability == UnitAbility.Fireball || Definition.Ability == UnitAbility.ArrowVolley;
                 attackStage = AttackStage.Windup;
+                comboRemaining=Definition.ComboAttacks;
                 attackAt = Time.time + Mathf.Max(.01f, Definition.AttackWindup);
                 actor.AttackMotion?.Begin(attackFacing, Definition.AttackWindup, attackRanged);
                 return;
@@ -201,7 +306,15 @@ namespace LittleLich.Reworked
             actor.Aim(attackFacing);
             if (attackStage == AttackStage.Recovery)
             {
-                if (Time.time >= recoveryUntil) attackStage = AttackStage.Ready;
+                if(Time.time>=recoveryUntil)
+                {
+                    if(comboRemaining>1&&Hostile(attackTarget))
+                    {
+                        comboRemaining--;attackStage=AttackStage.Windup;attackAt=Time.time+Definition.ComboWindup;
+                        actor.AttackMotion?.Begin(attackFacing,Definition.ComboWindup,false);
+                    }
+                    else { attackStage=AttackStage.Ready;if(Definition.ComboAttacks>1)nextAttack=Mathf.Max(nextAttack,Time.time+Definition.ComboRecovery); }
+                }
                 return;
             }
             if (Time.time < attackAt) return;
@@ -229,7 +342,7 @@ namespace LittleLich.Reworked
             }
             // Lock the strike at the start of the windup; dodging out of reach or behind cover avoids damage.
             if (!CanHit(attackTarget)) return;
-            if (!attackRanged && Vector2.Dot(attackFacing, ((Vector2)attackTarget.transform.position - Position).normalized) < .15f) return;
+            if (!attackRanged && Vector2.Dot(attackFacing, ((Vector2)attackTarget.transform.position - Position).normalized) < Mathf.Cos(Definition.AttackSwingAngle * .5f * Mathf.Deg2Rad)) return;
             target = attackTarget;
             ReleaseOrdinaryAttack();
         }
@@ -265,6 +378,7 @@ namespace LittleLich.Reworked
         {
             attackStage = AttackStage.Ready;
             attackTarget = null;
+            comboRemaining=0;
             if (actor.AttackMotion && actor.AttackMotion.Active) actor.AttackMotion.Cancel();
         }
 
@@ -404,8 +518,10 @@ namespace LittleLich.Reworked
 
         void ResetAbility()
         {
+            propTarget=null;
             retreatStage = RetreatStage.Calm;
             retreatThreat = null;
+            exposedUntil=targetHoldUntil=0;
             ResetOrdinaryAttack();
             ClearChargeMarker();
             chargeEnds = 0;
@@ -430,6 +546,7 @@ namespace LittleLich.Reworked
         {
             ResetAbility();
             target = null;
+            searchUntil=0;
             nextThink = 0;
         }
 

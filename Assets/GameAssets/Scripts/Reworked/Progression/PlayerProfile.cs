@@ -9,6 +9,11 @@ namespace LittleLich.Reworked
     public sealed class PlayerProfile
     {
         const string Key = "LittleLich.Reworked.Profile";
+        public const int CurrentVersion = 2;
+        public int Version;
+        public bool TutorialCompleted, MetaHelpSeen;
+        public bool MetaHelpPending;
+        public int TutorialRoom;
         public int Souls;
         public string Weapon, SlotOne, SlotTwo;
         public List<string> PurchasedWeapons = new List<string>();
@@ -31,7 +36,13 @@ namespace LittleLich.Reworked
         {
             var json = PlayerPrefs.GetString(Key);
             var profile = string.IsNullOrEmpty(json) ? null : JsonUtility.FromJson<PlayerProfile>(json);
-            profile ??= new PlayerProfile();
+            profile ??= new PlayerProfile { Version = CurrentVersion };
+            if (!string.IsNullOrEmpty(json) && profile.Version < CurrentVersion)
+            {
+                profile.TutorialCompleted = true;
+                profile.TutorialRoom = 0;
+            }
+            profile.Version = CurrentVersion;
             profile.PurchasedWeapons ??= new List<string>();
             profile.PurchasedMinions ??= new List<string>();
             if (profile.UpgradeLevels == null || profile.UpgradeLevels.Length != StatCount)
@@ -57,6 +68,7 @@ namespace LittleLich.Reworked
 
         public void Save()
         {
+            Version = CurrentVersion;
             PlayerPrefs.SetString(Key, JsonUtility.ToJson(this));
             PlayerPrefs.Save();
         }

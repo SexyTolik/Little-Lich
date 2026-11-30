@@ -33,6 +33,7 @@ namespace LittleLich.Reworked
                 if (hit.collider.isTrigger) continue;
                 var unit = hit.collider.GetComponentInParent<UnitActor>();
                 if (unit == source || (unit && (!unit.Vitals.Alive || (unit.Team == source.Team && !heals) || (source.Team != Allegiance.Enemy && unit.Team == Allegiance.Player)))) continue;
+                hit.collider.GetComponentInParent<RoomDestructible>()?.Damage(source,damage,false);
                 transform.position = hit.point; Explode(); return;
             }
             transform.position += (Vector3)step;

@@ -28,6 +28,9 @@ namespace LittleLich.Reworked
         public EnemyEntry[] Enemies;
         public ArenaRoom[] Rooms;
         public MetaUpgradeBalance MetaUpgrades;
+        public TutorialSequence Tutorial;
+        public EncounterBalance Encounters;
+        public WheelRewardBalance WheelRewards;
         [Range(0, 1)] public float WeaponSaleFraction = .5f;
         [Min(0)] public int MinimumWeaponSale = 1;
 

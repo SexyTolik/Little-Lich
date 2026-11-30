@@ -122,8 +122,8 @@ namespace LittleLich.Reworked
         public void Interact()
         {
             if (!actor.Session.CanAct) return;
-            var shadow = actor.Session.Shadow;
-            if (shadow && shadow.Open()) return;
+            var portal=actor.Session.Rooms?actor.Session.Rooms.Portal:null;
+            if(portal&&portal.InRange){portal.Interact();return;}
             PickUpNearest();
         }
 

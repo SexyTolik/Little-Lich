@@ -17,7 +17,7 @@ namespace LittleLich.Reworked
         {
             System.Array.Clear(blocked, 0, blocked.Length);
             for (int i=0;i<blocked.Length;i++)
-                foreach (var obstacle in Obstacles) if (obstacle && Inside(obstacle,World(i))) { blocked[i] = true; break; }
+                    foreach (var obstacle in Obstacles) if (obstacle && obstacle.enabled && Inside(obstacle,World(i))) { blocked[i] = true; break; }
         }
         static bool Inside(BoxCollider2D box, Vector2 p) { var bounds = box.bounds; bounds.Expand(.4f); return bounds.Contains(new Vector3(p.x,p.y,bounds.center.z)); }
         public Vector2 Direction(Vector2 from, Vector2 to)

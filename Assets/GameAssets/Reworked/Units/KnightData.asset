@@ -23,19 +23,33 @@ MonoBehaviour:
   Vision: 8
   Range: 1
   Damage: 11
-  AttackDelay: 1
+  AttackDelay: 1.5
   Tier: 2
   CorpseCost: 0
   ManaCost: 0
   SummonCooldown: 0
   Ranged: 0
-  AttackWindup: 0.42
-  AttackStrike: 0.14
-  AttackRecovery: 0.28
+  AttackWindup: 0.55
+  AttackStrike: 0.15
+  AttackRecovery: 0.65
   AttackSwingAngle: 145
   AttackBodyMotion: 0.1
+  MeleeEffect: 0
+  FrontGuard: 1
+  GuardDamageMultiplier: 0.35
+  GuardAngle: 120
+  TargetHoldSeconds: 1
+  ComboAttacks: 1
+  ComboWindup: 0.18
+  ComboRecovery: 0.6
   Ability: 0
   RetreatDistance: 0
+  RetreatReactionDelay: 0.45
+  RetreatMinSeconds: 0.9
+  RetreatExitPadding: 0.8
+  RetreatSettleSeconds: 0.4
+  RetreatMaxSeconds: 1
+  RetreatAttackWindow: 1
   ChargeSeconds: 0
   AbilityRadius: 0
   AbilitySpeed: 0

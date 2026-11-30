@@ -1,0 +1,125 @@
+CHECKS 123
+PASS ten new room prefabs replace the original room pool
+PASS OvergrownRuins has authored mechanics and balance
+PASS OvergrownRuins arrival can reach portal
+PASS OvergrownRuins entry reachable: Entry NW
+PASS OvergrownRuins entry reachable: Entry NE
+PASS OvergrownRuins entry reachable: Entry W
+PASS OvergrownRuins entry reachable: Entry E
+PASS CursedSwamp has authored mechanics and balance
+PASS CursedSwamp arrival can reach portal
+PASS CursedSwamp entry reachable: Entry NW
+PASS CursedSwamp entry reachable: Entry NE
+PASS CursedSwamp entry reachable: Entry W
+PASS CursedSwamp entry reachable: Entry E
+PASS AncientNecropolis has authored mechanics and balance
+PASS AncientNecropolis arrival can reach portal
+PASS AncientNecropolis entry reachable: Entry NW
+PASS AncientNecropolis entry reachable: Entry NE
+PASS AncientNecropolis entry reachable: Entry W
+PASS AncientNecropolis entry reachable: Entry E
+PASS CorruptedFields has authored mechanics and balance
+PASS CorruptedFields arrival can reach portal
+PASS CorruptedFields entry reachable: Entry NW
+PASS CorruptedFields entry reachable: Entry NE
+PASS CorruptedFields entry reachable: Entry W
+PASS CorruptedFields entry reachable: Entry E
+PASS DesecratedCemetery has authored mechanics and balance
+PASS DesecratedCemetery arrival can reach portal
+PASS DesecratedCemetery entry reachable: Entry NW
+PASS DesecratedCemetery entry reachable: Entry NE
+PASS DesecratedCemetery entry reachable: Entry W
+PASS DesecratedCemetery entry reachable: Entry E
+PASS RitualCircle has authored mechanics and balance
+PASS RitualCircle arrival can reach portal
+PASS RitualCircle entry reachable: Entry NW
+PASS RitualCircle entry reachable: Entry NE
+PASS RitualCircle entry reachable: Entry W
+PASS RitualCircle entry reachable: Entry E
+PASS RuinedManor has authored mechanics and balance
+PASS RuinedManor arrival can reach portal
+PASS RuinedManor entry reachable: Entry NW
+PASS RuinedManor entry reachable: Entry NE
+PASS RuinedManor entry reachable: Entry W
+PASS RuinedManor entry reachable: Entry E
+PASS InfectedFields has authored mechanics and balance
+PASS InfectedFields arrival can reach portal
+PASS InfectedFields entry reachable: Entry NW
+PASS InfectedFields entry reachable: Entry NE
+PASS InfectedFields entry reachable: Entry W
+PASS InfectedFields entry reachable: Entry E
+PASS AbandonedFortress has authored mechanics and balance
+PASS AbandonedFortress arrival can reach portal
+PASS AbandonedFortress entry reachable: Entry NW
+PASS AbandonedFortress entry reachable: Entry NE
+PASS AbandonedFortress entry reachable: Entry W
+PASS AbandonedFortress entry reachable: Entry E
+PASS SanctuaryRuins has authored mechanics and balance
+PASS SanctuaryRuins arrival can reach portal
+PASS SanctuaryRuins entry reachable: Entry NW
+PASS SanctuaryRuins entry reachable: Entry NE
+PASS SanctuaryRuins entry reachable: Entry W
+PASS SanctuaryRuins entry reachable: Entry E
+PASS ranged damage cannot break walls
+PASS melee breaks wall and releases its collider
+PASS pooled room restores broken walls and navigation blockers
+PASS water slows player, minion and enemy equally
+PASS water slow ends outside water
+PASS grass hides enemy visually and from targeting
+PASS attacking reveals a concealed unit
+PASS concealed allied minion remains visible to player
+PASS death restores hidden sprite so the corpse remains readable
+PASS nearby crystal grants army damage and mana
+PASS crystal bonus ends when lich leaves radius
+PASS proximity bonus remains active between fights while lich is nearby
+PASS living corruption source blocks a cleared room exit
+PASS corruption has a visible spreading radius
+PASS targeted magic can target source with no living enemy
+PASS lightning damages the mandatory source
+PASS minion closes distance and attacks source after enemies are gone
+PASS active corruption damages all three allegiances
+PASS destroying source clears hazard and opens room reward
+PASS altar reserves reinforcements before normal clear
+PASS altar spawns a counted enemy from a finite budget
+PASS altar enemy leaves a summonable corpse and decrements wave count
+PASS manor wall blocks enemy sight
+PASS manor enemy searches last seen position instead of tracking through wall
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection respects unlock threshold
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS room selection avoids immediate repeat
+PASS no runtime exceptions
+SUCCESS

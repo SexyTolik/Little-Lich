@@ -1,0 +1,18 @@
+CHECKS 16
+PASS tutorial uses TextMeshProUGUI
+PASS new instruction pauses combat until acknowledgement
+PASS compact panel is anchored at upper center
+PASS attention arrow animates while the game is paused
+PASS enemy cannot approach while reading
+PASS Got it resumes combat
+PASS damage numbers bypass the low-resolution world camera
+PASS native damage label follows its world anchor
+PASS expired damage popup releases its canvas label
+PASS merchant and portal names use native-resolution TMP canvas text
+PASS corpse lesson first explains defeating the enemy
+PASS summon instruction waits for acknowledgement near the corpse
+PASS corpse and summon control are both marked by arrows
+PASS tutorial window stays at the upper center instead of following the corpse
+PASS presentation verification preserves the saved profile
+PASS no runtime errors during presentation verification
+SUCCESS

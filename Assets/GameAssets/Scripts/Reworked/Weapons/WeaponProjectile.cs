@@ -32,7 +32,11 @@ namespace LittleLich.Reworked
                 var target=hit.collider.GetComponentInParent<UnitActor>();
                 if(target==source || (target && (!target.Vitals.Alive || (target.Team!=Allegiance.Enemy && attack.Kind!=WeaponAttackKind.CursedBall))))continue;
                 transform.position=hit.centroid;
-                if (!target) source.Session.Effects.Debris(hit.point, attack.Tint);
+                if (!target)
+                {
+                    hit.collider.GetComponentInParent<RoomDestructible>()?.Damage(source,attack.Damage*source.Progression.Modifiers.Damage,false);
+                    source.Session.Effects.Debris(hit.point, attack.Tint);
+                }
                 Impact(target);Destroy(gameObject);return;
             }
             transform.position+=(Vector3)step;transform.right=direction;

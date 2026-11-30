@@ -19,6 +19,8 @@ namespace LittleLich.Reworked
         public UnityEngine.UI.Image[] LoadoutIcons;
         public Sprite EquippedButton, MinionManaIcon, MinionCorpsesIcon;
         public UnityEngine.UI.Button Play, OpenBestiary, OpenShop, OpenSettings;
+        public Button WeaponTab, SummonTab;
+        bool minionsTab;
         public UnityEngine.UI.Button BestiaryBack, ShopBack, SettingsBack, English, Russian;
         public UnityEngine.UI.ScrollRect BestiaryScroll, ShopScroll;
         public UpgradeWindow Upgrades;
@@ -36,6 +38,8 @@ namespace LittleLich.Reworked
             feedbackAudio.Volume = Balance.Feedback == null ? JuiceSettings.Default.SoundVolume : Balance.Feedback.SoundVolume;
             JuiceButton.Bind(transform, feedbackAudio);
             Play.onClick.AddListener(LaunchArena);
+            if(WeaponTab)WeaponTab.onClick.AddListener(()=>ShowLoadoutType(false));
+            if(SummonTab)SummonTab.onClick.AddListener(()=>ShowLoadoutType(true));
             OpenBestiary.onClick.AddListener(() => Open(Page.Bestiary));
             OpenShop.onClick.AddListener(() => Open(Page.Shop));
             OpenSettings.onClick.AddListener(() => Open(Page.Settings));
@@ -52,6 +56,8 @@ namespace LittleLich.Reworked
             ReworkedText.Changed += Refresh;
             PlayerProfile.ProgressReset += ReloadProfile;
             Open(Page.Home);
+            if(!profile.TutorialCompleted&&!RunLaunch.ReturningFromReplay)LaunchArena();
+            RunLaunch.ReturningFromReplay=false;
         }
 
         void Open(Page next)
@@ -105,29 +111,16 @@ namespace LittleLich.Reworked
             UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)BestiaryContent);
         }
 
+        void ShowLoadoutType(bool summons){minionsTab=summons;FillShop();ShopScroll.verticalNormalizedPosition=1;}
+
         void FillShop()
         {
             Clear(ShopContent);
-            foreach (var entry in Balance.Minions)
-            {
-                var unit = entry.Unit;
-                if (!unit) continue;
-                var card = MakeCard(ShopContent, UnitIcon(unit), ReworkedText.Name(unit));
-                card.Details.text = ReworkedText.Get("unit." + unit.Id + ".desc");
-                SetStats(card, unit.ManaCost, unit.CorpseCost, unit.SummonCooldown);
-                if (profile.Owns(Balance, unit))
-                {
-                    card.SelectionFrame.enabled = profile.StartingMinion(Balance, 0) == unit || profile.StartingMinion(Balance, 1) == unit;
-                    EquipMinion(card.FirstAction, card.FirstLabel, unit, 0);
-                    EquipMinion(card.SecondAction, card.SecondLabel, unit, 1);
-                }
-                else Buy(card, entry.Price, () => profile.Buy(unit.Id, entry.Price, profile.PurchasedMinions));
-            }
-            foreach (var weapon in Balance.Weapons)
+            if(!minionsTab)foreach (var weapon in Balance.Weapons)
             {
                 if (!weapon) continue;
                 var card = MakeCard(ShopContent, weapon.Sprite, ReworkedText.Name(weapon));
-                card.Details.text = ReworkedText.Get("weapon." + weapon.Id + ".desc");
+                card.Details.text = ReworkedText.Get("loadout.weapon") + "\n" + ReworkedText.Get("weapon." + weapon.Id + ".desc");
                 foreach (var icon in card.StatIcons) icon.transform.parent.gameObject.SetActive(false);
                 if (profile.Owns(Balance, weapon))
                 {
@@ -140,6 +133,21 @@ namespace LittleLich.Reworked
                 else Buy(card, weapon.Price, () => profile.Buy(weapon.Id, weapon.Price, profile.PurchasedWeapons));
             }
 
+            if(minionsTab)foreach (var entry in Balance.Minions)
+            {
+                var unit = entry.Unit;
+                if (!unit) continue;
+                var card = MakeCard(ShopContent, UnitIcon(unit), ReworkedText.Name(unit));
+                card.Details.text = ReworkedText.Get("loadout.summon") + "\n" + ReworkedText.Get("unit." + unit.Id + ".desc");
+                SetStats(card, unit.ManaCost, unit.CorpseCost, unit.SummonCooldown);
+                if (profile.Owns(Balance, unit))
+                {
+                    card.SelectionFrame.enabled = profile.StartingMinion(Balance, 0) == unit || profile.StartingMinion(Balance, 1) == unit;
+                    EquipMinion(card.FirstAction, card.FirstLabel, unit, 0);
+                    EquipMinion(card.SecondAction, card.SecondLabel, unit, 1);
+                }
+                else Buy(card, entry.Price, () => profile.Buy(unit.Id, entry.Price, profile.PurchasedMinions));
+            }
             UnityEngine.UI.LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)ShopContent);
         }
 

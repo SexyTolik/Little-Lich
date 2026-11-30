@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3671fce25e70080418096125aac34c65, type: 3}
+  m_Name: WheelRewards
+  m_EditorClassIdentifier: Assets::LittleLich.Reworked.WheelRewardBalance
+  Weapon:
+  - {fileID: 11400000, guid: cf7b2a4d87572bc459fc8aa793b79e12, type: 2}
+  - {fileID: 11400000, guid: 7d61e518668e1074a8e238f88f0f0526, type: 2}
+  Army:
+  - {fileID: 11400000, guid: 9d00ffc83532c884aada8167c73d0006, type: 2}
+  - {fileID: 11400000, guid: 760f80d9fd39f7d4fab46ef127eae0d3, type: 2}
+  Runes:
+  - {fileID: 11400000, guid: 461a632825c8ba14b8cd7c86ff6730d3, type: 2}
+  - {fileID: 11400000, guid: 0ee6d378facdbda4fbbdbbfca72ebb84, type: 2}
+  Fallback: {fileID: 11400000, guid: cf7b2a4d87572bc459fc8aa793b79e12, type: 2}
+  MerchantIcon: {fileID: 140433255743585067, guid: 3c4976cbe943a514a8aa422731f6719b, type: 3}
+  PortalIcon: {fileID: 5207804079435638006, guid: c74a3a7312af28c438311858da73f131, type: 3}
+  WeaponEquipmentChance: 0.5
+  MinimumCooldownMultiplier: 0.4

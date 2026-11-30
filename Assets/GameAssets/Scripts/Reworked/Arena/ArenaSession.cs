@@ -26,7 +26,9 @@ namespace LittleLich.Reworked
 
         public ArenaPhase Phase { get; private set; } = ArenaPhase.Loadout;
         public bool Paused { get; private set; }
-        public bool CanAct => Phase != ArenaPhase.Loadout && Phase != ArenaPhase.Defeated && !Paused && !InventoryModal && (!Shadow || !Shadow.IsModal);
+        public bool TutorialReading { get; private set; }
+        public void SetTutorialReading(bool reading){if(TutorialReading==reading)return;TutorialReading=reading;ApplyTimeScale();}
+        public bool CanAct => !TutorialReading && Phase != ArenaPhase.Loadout && Phase != ArenaPhase.Defeated && !Paused && !InventoryModal && (!Shadow || !Shadow.IsModal);
         public int Kills { get; private set; }
         public int BankedSouls { get; private set; }
         public string Message { get; private set; }
@@ -43,6 +45,9 @@ namespace LittleLich.Reworked
         public ArenaEffects Effects { get; private set; }
         public ArenaShop Shadow { get; private set; }
         public RoomDirector Rooms { get; private set; }
+        public TutorialDirector Tutorial { get; private set; }
+        public bool Training => Tutorial && Tutorial.Active;
+        public RunUpgrades Run { get; } = new RunUpgrades();
         public bool InventoryModal { get; set; }
         bool banked;
         public float CorpseRadiusBonus { get; private set; }
@@ -70,9 +75,10 @@ namespace LittleLich.Reworked
             }
 
             var profile = PlayerProfile.Load();
-            ApplyMetaUpgrades(profile);
+            bool training = Balance && !IsWeaponLab && Balance.Tutorial && (!profile.TutorialCompleted || RunLaunch.ReplayTutorial);
+            if (!training) ApplyMetaUpgrades(profile);
             Player.Initialize(this, null, Allegiance.Player, PlayerProgression);
-            if (Balance && Balance.MetaUpgrades)
+            if (Balance && Balance.MetaUpgrades && !training)
             {
                 Player.Vitals.ManaRegen += MetaBonus(profile, MetaStat.ManaRegen);
                 Player.Vitals.HealthRegen = MetaBonus(profile, MetaStat.HealthRegen);
@@ -102,7 +108,12 @@ namespace LittleLich.Reworked
                     Rooms.Initialize(this);
                 }
                 Begin();
-                Waves.StartWave();
+                if(training)
+                {
+                    Tutorial=gameObject.AddComponent<TutorialDirector>();
+                    Tutorial.Initialize(this,Balance.Tutorial,RunLaunch.ReplayTutorial);
+                }
+                else Waves.StartWave();
             }
             Refresh();
         }
@@ -142,6 +153,7 @@ namespace LittleLich.Reworked
                 MinionProgression.Add(definition.Id, progression);
             }
             unit.Initialize(this, definition, team, progression);
+            if(team==Allegiance.Minion&&Run.MinionHealth!=1)unit.Vitals.ScaleHealth(Run.MinionHealth);
             return unit;
         }
 
@@ -165,6 +177,7 @@ namespace LittleLich.Reworked
             }
             if (unit.Team == Allegiance.Player)
             {
+                if(Training){Tutorial.PlayerDied();return;}
                 Paused = false;
                 InventoryModal = false;
                 if (Shadow) Shadow.LeaveRoom();
@@ -176,15 +189,16 @@ namespace LittleLich.Reworked
 
             if (unit.Team == Allegiance.Enemy)
             {
-                Kills++;
+                if(!Training)Kills++;
                 Wallet.Add(unit.SoulReward);
                 if (unit.SoulReward > 0) Effects.Soul(unit.transform.position);
-                PlayerProgression.AddExperience(1);
+                if(unit.LastDamageSource&&unit.LastDamageSource.Team==Allegiance.Minion&&Run.ManaOnKill>0)Player.Vitals.RestoreMana(Run.ManaOnKill);
+                if(!Training)PlayerProgression.AddExperience(1);
                 var rewarded = new HashSet<ProgressionState>();
                 foreach (var ally in Units)
-                    if (ally && ally.Team == Allegiance.Minion && ally.Vitals.Alive && rewarded.Add(ally.Progression))
+                    if (!Training && ally && ally.Team == Allegiance.Minion && ally.Vitals.Alive && rewarded.Add(ally.Progression))
                         ally.Progression.AddExperience(1);
-                Waves.EnemyDied();
+                if(Training)Tutorial.EnemyDied(unit);else Waves.EnemyDied();
             }
             Refresh();
         }
@@ -207,10 +221,10 @@ namespace LittleLich.Reworked
 
         void BankSouls()
         {
-            if (banked || !Balance || IsWeaponLab) return;
+            if (banked || !Balance || IsWeaponLab || Training) return;
             banked = true;
             BankedSouls = Wallet.Coins;
-            PlayerProfile.Load().Deposit(BankedSouls);
+            var profile=PlayerProfile.Load();if(BankedSouls>0)profile.MetaHelpPending=!profile.MetaHelpSeen;profile.Deposit(BankedSouls);
         }
 
         public void EndRun()
@@ -235,7 +249,7 @@ namespace LittleLich.Reworked
             enemy.gameObject.SetActive(false);
             Destroy(enemy.gameObject);
             Spawn(ghoul, position, Allegiance.Minion);
-            Waves.EnemyDied();
+            if(Training)Tutorial.EnemyDied(enemy);else Waves.EnemyDied();
             if (Effects) Effects.Summon(position);
             Refresh();
             return true;
@@ -273,7 +287,7 @@ namespace LittleLich.Reworked
         internal void ApplyTimeScale()
         {
             bool impact = Time.frameCount < hitStopThroughFrame && Time.unscaledTime < hitStopUntil;
-            bool frozen = Paused || InventoryModal || (Shadow && Shadow.IsModal) || impact;
+            bool frozen = TutorialReading || Paused || InventoryModal || (Shadow && Shadow.IsModal) || impact;
             if (frozen)
             {
                 if (Time.timeScale > 0) resumeScale = Time.timeScale;
@@ -302,7 +316,7 @@ namespace LittleLich.Reworked
         }
 
         public void Refresh() => Changed?.Invoke();
-        public void Restart() { Time.timeScale = 1; SceneManager.LoadScene(gameObject.scene.name); }
+        public void Restart() { if(Training){Tutorial.RestartLesson();return;}Time.timeScale = 1; SceneManager.LoadScene(gameObject.scene.name); }
         public void Menu() { EndRun(); Time.timeScale = 1; SceneManager.LoadScene("ReworkedMenu"); }
         void OnDestroy() => Time.timeScale = 1;
     }

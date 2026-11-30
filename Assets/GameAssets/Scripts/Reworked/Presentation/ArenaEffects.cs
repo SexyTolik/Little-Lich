@@ -243,27 +243,25 @@ namespace LittleLich.Reworked
             if (!font || damageNumbers >= 22) return;
             damageNumbers++;
             int generation = roomGeneration;
-            if (!numberMaterial)
-            {
-                numberMaterial = new Material(font.material);
-                numberMaterial.SetFloat(ShaderUtilities.ID_OutlineWidth, .16f);
-                numberMaterial.SetColor(ShaderUtilities.ID_OutlineColor, new Color(.06f, .04f, .08f, .9f));
-            }
             var go = new GameObject("Damage Number");
             go.transform.SetParent(Root, false);
             int lane = target.NextDamageNumberLane();
             float offset = lane == 0 ? 0 : lane % 2 == 1 ? -.4f : .4f;
             go.transform.position = point + new Vector2(offset, .62f + .15f * lane);
-            var number = go.AddComponent<TextMeshPro>();
-            number.font = font;
+            var textLayer=WorldTextLayer.FindOrCreate();
+            var number = WorldTextLabel.Create(go,font,new Vector2(120,52),emphatic?textLayer.EmphaticDamageFontSize:textLayer.DamageFontSize,true).Text;
+            if (!numberMaterial)
+            {
+                numberMaterial = new Material(number.font.material);
+                numberMaterial.SetFloat(ShaderUtilities.ID_OutlineWidth, .16f);
+                numberMaterial.SetColor(ShaderUtilities.ID_OutlineColor, new Color(.06f, .04f, .08f, .9f));
+            }
             number.fontSharedMaterial = numberMaterial;
             number.text = amount < .01f ? "<0.01" : amount < 1 ? amount.ToString("0.##") : Mathf.RoundToInt(amount).ToString();
             number.alignment = TextAlignmentOptions.Center;
-            number.fontSize = emphatic ? 4 : 3.2f;
             number.fontStyle = FontStyles.Bold;
             number.color = target.Team == Allegiance.Player ? new Color(1, .38f, .32f) :
                 emphatic ? new Color(1, .77f, .28f) : Color.white;
-            number.renderer.sortingOrder = 550;
             Tween.Scale(go.transform, .55f, 1f, .22f, Ease.OutBack, useUnscaledTime: true);
             Tween.Position(go.transform, go.transform.position + new Vector3(offset * .45f, .65f), .65f, Ease.OutCubic, useUnscaledTime: true);
             Tween.Custom(number, 1f, 0f, .25f, (label, alpha) => label.alpha = alpha,

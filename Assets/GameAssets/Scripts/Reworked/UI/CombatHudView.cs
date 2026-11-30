@@ -18,6 +18,7 @@ namespace LittleLich.Reworked
         StaffEquipment equipment;
         WeaponInventoryView inventory;
         float nextRefresh;
+        TMP_Text primaryKey,secondaryKey;
         public static readonly Color Gold = new Color(.95f, .76f, .42f);
         public static readonly Color Warning = new Color(1, .65f, .35f);
         public static readonly Color Ready = new Color(.4f, 1, .62f);
@@ -28,6 +29,7 @@ namespace LittleLich.Reworked
             input = session.Player.GetComponent<ArenaPlayerInput>();
             equipment = session.Player.GetComponent<StaffEquipment>();
             inventory = GetComponentInParent<ArenaHud>().GetComponentInChildren<WeaponInventoryView>(true);
+            foreach(var text in WeaponPanel.GetComponentsInChildren<TMP_Text>(true)){if(text.text=="LMB")primaryKey=text;if(text.text=="RMB")secondaryKey=text;}
             ReworkedText.Changed += Refresh;
             equipment.Changed += Refresh;
             Refresh();
@@ -43,6 +45,7 @@ namespace LittleLich.Reworked
         void Refresh()
         {
             if (!session || !session.Summoning) return;
+            if(primaryKey)primaryKey.gameObject.SetActive(!input.UsingTouch);if(secondaryKey)secondaryKey.gameObject.SetActive(!input.UsingTouch);
             Primary.text = WeaponInfo.Summary(equipment.Current, session.Player, false);
             Secondary.text = WeaponInfo.Summary(equipment.Current, session.Player, true);
             bool modal = session.Paused || session.Phase == ArenaPhase.Defeated || session.Shadow.IsModal || session.InventoryModal;
@@ -63,6 +66,8 @@ namespace LittleLich.Reworked
                 Names[i].text = ReworkedText.Name(definition);
                 ManaCosts[i].text = ReworkedText.Format("info.mana", status.Mana);
                 CorpseCosts[i].text = ReworkedText.Format("summon.corpses", status.CorpsesNearby, status.CorpsesRequired);
+                ManaCosts[i].gameObject.SetActive(!status.Ready);
+                CorpseCosts[i].gameObject.SetActive(!status.Ready);
                 Keys[i].text = input.UsingTouch ? (i + 1).ToString() : i == 0 ? "Q" : "E";
                 Portraits[i].sprite = ReworkedMenuNavigation.UnitIcon(definition);
                 Portraits[i].enabled = Portraits[i].sprite;
@@ -75,10 +80,9 @@ namespace LittleLich.Reworked
             string context = string.Empty;
             if (!modal)
             {
-                if (session.Shadow.InRange) context = ReworkedText.Get(input.UsingTouch ? "context.shadowTouch" : "context.shadow");
-                else if (session.Rooms && session.Rooms.Portal.gameObject.activeSelf &&
-                    Vector2.Distance(session.Player.transform.position, session.Rooms.Portal.transform.position) < 2.4f)
-                    context = ReworkedText.Get("context.portal");
+                var portal=session.Rooms?session.Rooms.Portal:null;
+                if(portal&&portal.InRange)
+                    context=ReworkedText.Get(input.UsingTouch?"context.portalTouch":"context.portal");
                 else
                 {
                     foreach (var drop in FindObjectsByType<StaffPickup>(FindObjectsSortMode.None))
@@ -89,6 +93,7 @@ namespace LittleLich.Reworked
                     }
                 }
             }
+            if(input.UsingTouch){var label=Hud.Interact.GetComponentInChildren<TMP_Text>();if(label)label.text=context.Length>0?context:ReworkedText.Get("touch.interact");}
             Context.text = context;
             ContextPanel.SetActive(context.Length > 0);
         }

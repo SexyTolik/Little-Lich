@@ -1,0 +1,2938 @@
+fileFormatVersion: 2
+guid: f0f65f75ecd25e7408f61b987a3bf243
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4019263862938811468
+    second: RoomRelics_0
+  - first:
+      213: -3556685619278585914
+    second: RoomRelics_1
+  - first:
+      213: 7875231454694016669
+    second: RoomRelics_2
+  - first:
+      213: -9163110761652132646
+    second: RoomRelics_3
+  - first:
+      213: -4366643978308244877
+    second: RoomRelics_4
+  - first:
+      213: -8885467496971343057
+    second: RoomRelics_5
+  - first:
+      213: 2000375684196338862
+    second: RoomRelics_6
+  - first:
+      213: 6839507392260886422
+    second: RoomRelics_7
+  - first:
+      213: 6704326839381466700
+    second: RoomRelics_8
+  - first:
+      213: 5677050694825294946
+    second: RoomRelics_9
+  - first:
+      213: -8924695255095401872
+    second: RoomRelics_10
+  - first:
+      213: -5387578932847265100
+    second: RoomRelics_11
+  - first:
+      213: 4805152301358163317
+    second: RoomRelics_12
+  - first:
+      213: 5522353054070143678
+    second: RoomRelics_13
+  - first:
+      213: 2452233252901302710
+    second: RoomRelics_14
+  - first:
+      213: -4586558421796574652
+    second: RoomRelics_15
+  - first:
+      213: -6341112082000131925
+    second: RoomRelics_16
+  - first:
+      213: -656500625329370859
+    second: RoomRelics_17
+  - first:
+      213: 3106514838802335550
+    second: RoomRelics_18
+  - first:
+      213: -685193421861159340
+    second: RoomRelics_19
+  - first:
+      213: -4247750307940163602
+    second: RoomRelics_20
+  - first:
+      213: 5114818061327695983
+    second: RoomRelics_21
+  - first:
+      213: -8984217927604201076
+    second: RoomRelics_22
+  - first:
+      213: -6683864177860199527
+    second: RoomRelics_23
+  - first:
+      213: -6998908809036293424
+    second: RoomRelics_24
+  - first:
+      213: -141644958508763615
+    second: RoomRelics_25
+  - first:
+      213: 1877181557230831045
+    second: RoomRelics_26
+  - first:
+      213: -50838444716827828
+    second: RoomRelics_27
+  - first:
+      213: 5164152146360169762
+    second: RoomRelics_28
+  - first:
+      213: 7083330104567197516
+    second: RoomRelics_29
+  - first:
+      213: -8830190420983778884
+    second: RoomRelics_30
+  - first:
+      213: -6620899173254522309
+    second: RoomRelics_31
+  - first:
+      213: -3003649497995244760
+    second: RoomRelics_32
+  - first:
+      213: -4463827281207028608
+    second: RoomRelics_33
+  - first:
+      213: -4789615648760824250
+    second: RoomRelics_34
+  - first:
+      213: -7383298434738002148
+    second: RoomRelics_35
+  - first:
+      213: -7358902547906874243
+    second: RoomRelics_36
+  - first:
+      213: -6084306055438582782
+    second: RoomRelics_37
+  - first:
+      213: 4170879590503308684
+    second: RoomRelics_38
+  - first:
+      213: -5275091220240415903
+    second: RoomRelics_39
+  - first:
+      213: -3836451987533535588
+    second: RoomRelics_40
+  - first:
+      213: 3608564303800469797
+    second: RoomRelics_41
+  - first:
+      213: -6380574992246582172
+    second: RoomRelics_42
+  - first:
+      213: -485165601915225604
+    second: RoomRelics_43
+  - first:
+      213: -8101734223797227714
+    second: RoomRelics_44
+  - first:
+      213: 1950056480435492463
+    second: RoomRelics_45
+  - first:
+      213: 7759164752933056114
+    second: RoomRelics_46
+  - first:
+      213: -618541124619442524
+    second: RoomRelics_47
+  - first:
+      213: -6509544003528732509
+    second: RoomRelics_48
+  - first:
+      213: -4430065731315945873
+    second: RoomRelics_49
+  - first:
+      213: 202304380286287011
+    second: RoomRelics_50
+  - first:
+      213: -1898386994889683610
+    second: RoomRelics_51
+  - first:
+      213: -2816749766698855488
+    second: RoomRelics_52
+  - first:
+      213: 395562187850257119
+    second: RoomRelics_53
+  - first:
+      213: 2997721891827899385
+    second: RoomRelics_54
+  - first:
+      213: 5977322945363741170
+    second: RoomRelics_55
+  - first:
+      213: -556272946276441560
+    second: RoomRelics_56
+  - first:
+      213: 7821551490982252991
+    second: RoomRelics_57
+  - first:
+      213: -1166520414945873491
+    second: RoomRelics_58
+  - first:
+      213: -1201536131634489654
+    second: RoomRelics_59
+  - first:
+      213: 8421046310062368875
+    second: RoomRelics_60
+  - first:
+      213: 3355079410496146429
+    second: RoomRelics_61
+  - first:
+      213: -1384691577475028779
+    second: RoomRelics_62
+  - first:
+      213: 7838145654457975840
+    second: RoomRelics_63
+  - first:
+      213: 1185561627025219181
+    second: RoomRelics_64
+  - first:
+      213: -1496498527470244163
+    second: RoomRelics_65
+  - first:
+      213: -1833979572753344383
+    second: RoomRelics_66
+  - first:
+      213: 4797603594724903568
+    second: RoomRelics_67
+  - first:
+      213: 4359079821558520557
+    second: RoomRelics_68
+  - first:
+      213: 7011956840710824885
+    second: RoomRelics_69
+  - first:
+      213: 3671084035603814141
+    second: RoomRelics_70
+  - first:
+      213: 5620036110100210113
+    second: RoomRelics_71
+  - first:
+      213: 7664013948046604134
+    second: RoomRelics_72
+  - first:
+      213: -7282129431018774613
+    second: RoomRelics_73
+  - first:
+      213: 3682745432763474431
+    second: RoomRelics_74
+  - first:
+      213: 1102552212878900561
+    second: RoomRelics_75
+  - first:
+      213: -7876014737584126519
+    second: RoomRelics_76
+  - first:
+      213: 7333005428593276724
+    second: RoomRelics_77
+  - first:
+      213: 1744637755752625203
+    second: RoomRelics_78
+  - first:
+      213: -2243718451326227238
+    second: RoomRelics_79
+  - first:
+      213: 7768574127216237485
+    second: RoomRelics_80
+  - first:
+      213: -2125333433384051275
+    second: RoomRelics_81
+  - first:
+      213: 2419469390826886596
+    second: RoomRelics_82
+  - first:
+      213: -7032670501297634075
+    second: RoomRelics_83
+  - first:
+      213: -180218859691618897
+    second: RoomRelics_84
+  - first:
+      213: 2565218613067147210
+    second: RoomRelics_85
+  - first:
+      213: -6477966956022458337
+    second: RoomRelics_86
+  - first:
+      213: -304253052042735868
+    second: RoomRelics_87
+  - first:
+      213: -1508478453883799656
+    second: RoomRelics_88
+  - first:
+      213: -8254190561923636590
+    second: RoomRelics_89
+  - first:
+      213: 2553805434945270101
+    second: RoomRelics_90
+  - first:
+      213: 6680480506050146854
+    second: RoomRelics_91
+  - first:
+      213: 5021528221843947393
+    second: RoomRelics_92
+  - first:
+      213: -3798742933153704514
+    second: RoomRelics_93
+  - first:
+      213: 3482557031785983536
+    second: RoomRelics_94
+  - first:
+      213: 4588619955354515784
+    second: RoomRelics_95
+  - first:
+      213: -163972193231837701
+    second: RoomRelics_96
+  - first:
+      213: -1390148582437597031
+    second: RoomRelics_97
+  - first:
+      213: 7816452147165830351
+    second: RoomRelics_98
+  - first:
+      213: -7660233433035892305
+    second: RoomRelics_99
+  - first:
+      213: -7803248103513297503
+    second: RoomRelics_100
+  - first:
+      213: 5380374086416035463
+    second: RoomRelics_101
+  - first:
+      213: 8650836067088749964
+    second: RoomRelics_102
+  - first:
+      213: 4457271979777166641
+    second: RoomRelics_103
+  - first:
+      213: -2840938944826567583
+    second: RoomRelics_104
+  - first:
+      213: 9012155164722328420
+    second: RoomRelics_105
+  - first:
+      213: 1667314407844105637
+    second: RoomRelics_106
+  - first:
+      213: 2918448208335898971
+    second: RoomRelics_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RoomRelics_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 615
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3c7f6cfc4b838c0800000000000000
+      internalID: -4019263862938811468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1065
+        width: 65
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfd82df54d14aec0800000000000000
+      internalID: -3556685619278585914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_2
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1141
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96050588417a4d60800000000000000
+      internalID: 7875231454694016669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_3
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1107
+        width: 63
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad46a2e7f4716d080800000000000000
+      internalID: -9163110761652132646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_4
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1137
+        width: 93
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37aa65cef609663c0800000000000000
+      internalID: -4366643978308244877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_5
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 643
+        width: 690
+        height: 548
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b6eb3836a70b480800000000000000
+      internalID: -8885467496971343057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_6
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1071
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac0ad91613c2cb10800000000000000
+      internalID: 2000375684196338862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_7
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 1167
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f4e5a6cbfcaee50800000000000000
+      internalID: 6839507392260886422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_8
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1129
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e13774dbd8a0d50800000000000000
+      internalID: 6704326839381466700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_9
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1145
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c32f4578fe8ce40800000000000000
+      internalID: 5677050694825294946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_10
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1143
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072ac6753fc152480800000000000000
+      internalID: -8924695255095401872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_11
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1143
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bab24451897b35b0800000000000000
+      internalID: -5387578932847265100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_12
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1143
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575aa1e2f845fa240800000000000000
+      internalID: 4805152301358163317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_13
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 1147
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebaf42018d653ac40800000000000000
+      internalID: 5522353054070143678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_14
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1147
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b13599a625180220800000000000000
+      internalID: 2452233252901302710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_15
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 1144
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a2d3f7a654950c0800000000000000
+      internalID: -4586558421796574652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_16
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1095
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8c1777828dff7a0800000000000000
+      internalID: -6341112082000131925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_17
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1014
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519cb68d824a3e6f0800000000000000
+      internalID: -656500625329370859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_18
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1055
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e370b4079ce8c1b20800000000000000
+      internalID: 3106514838802335550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_19
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1050
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ef78f8634bd76f0800000000000000
+      internalID: -685193421861159340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_20
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1053
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef9ba8b995fc05c0800000000000000
+      internalID: -4247750307940163602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_21
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1041
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6080346deb7bf640800000000000000
+      internalID: 5114818061327695983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_22
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 1055
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8994703565a15380800000000000000
+      internalID: -8984217927604201076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_23
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1048
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b3faf51f42e33a0800000000000000
+      internalID: -6683864177860199527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_24
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1067
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da1a0e1581eede90800000000000000
+      internalID: -6998908809036293424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_25
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1047
+        width: 60
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1263cd329a6c80ef0800000000000000
+      internalID: -141644958508763615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_26
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 1047
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c588a93ea61d0a10800000000000000
+      internalID: 1877181557230831045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_27
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1033
+        width: 41
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b58b134b26b4ff0800000000000000
+      internalID: -50838444716827828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_28
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 1041
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2257ed92401caa740800000000000000
+      internalID: 5164152146360169762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_29
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1021
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fee85733b0d4260800000000000000
+      internalID: 7083330104567197516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_30
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1004
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb17432b89cd47580800000000000000
+      internalID: -8830190420983778884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_31
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1017
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a9c7ce747dd14a0800000000000000
+      internalID: -6620899173254522309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_32
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1007
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b863212b4e056d0800000000000000
+      internalID: -3003649497995244760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_33
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1010
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08415f4fcbc4d02c0800000000000000
+      internalID: -4463827281207028608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_34
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 997
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e75f4a1fdd78db0800000000000000
+      internalID: -4789615648760824250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_35
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 998
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c176eb62131498990800000000000000
+      internalID: -7383298434738002148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_36
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1005
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d743b4f2f1defd990800000000000000
+      internalID: -7358902547906874243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_37
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 968
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c33dce0e3309ba0800000000000000
+      internalID: -6084306055438582782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_38
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 925
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d50e8a3e0f1e930800000000000000
+      internalID: 4170879590503308684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_39
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 870
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163c9cbdb7c1bc6b0800000000000000
+      internalID: -5275091220240415903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_40
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 765
+        width: 55
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96e8356e3f22cac0800000000000000
+      internalID: -3836451987533535588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_41
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 710
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5298e258d12341230800000000000000
+      internalID: 3608564303800469797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_42
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 699
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464d66ca9d4a377a0800000000000000
+      internalID: -6380574992246582172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_43
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 698
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9ba90a4785449f0800000000000000
+      internalID: -485165601915225604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_44
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 692
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fe0f5f5abd09f80800000000000000
+      internalID: -8101734223797227714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_45
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 636
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f665e40890eff0b10800000000000000
+      internalID: 1950056480435492463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_46
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 611
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e6e44ab371eab60800000000000000
+      internalID: 7759164752933056114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_47
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 644
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a66614df108a67f0800000000000000
+      internalID: -618541124619442524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_48
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 650
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a055e3c73479a5a0800000000000000
+      internalID: -6509544003528732509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_49
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 650
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e284950be3582c0800000000000000
+      internalID: -4430065731315945873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_50
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 618
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac387313cabec200800000000000000
+      internalID: 202304380286287011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_51
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 598
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d0163161397a5e0800000000000000
+      internalID: -1898386994889683610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_52
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 628
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c310cec205e8e8d0800000000000000
+      internalID: -2816749766698855488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_53
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 640
+        height: 643
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2146dc6b15d7500800000000000000
+      internalID: 395562187850257119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_54
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 599
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb50d19d2c0a9920800000000000000
+      internalID: 2997721891827899385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_55
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 436
+        width: 75
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f98232bc87b3f250800000000000000
+      internalID: 5977322945363741170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_56
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 608
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822680fd3b8b748f0800000000000000
+      internalID: -556272946276441560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_57
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 607
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb19c6404abbb8c60800000000000000
+      internalID: 7821551490982252991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_58
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 595
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da1f8e3fcdfafcfe0800000000000000
+      internalID: -1166520414945873491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_59
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 587
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac611291149435fe0800000000000000
+      internalID: -1201536131634489654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_60
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 579
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68a16c90019dd470800000000000000
+      internalID: 8421046310062368875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_61
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 595
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb89d7a2f2af8e20800000000000000
+      internalID: 3355079410496146429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_62
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 563
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d82021c85698cce0800000000000000
+      internalID: -1384691577475028779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_63
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 485
+        height: 577
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0244db7c1ffa6cc60800000000000000
+      internalID: 7838145654457975840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_64
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 537
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e1c26b406f37010800000000000000
+      internalID: 1185561627025219181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_65
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 531
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbead3f948e5b3be0800000000000000
+      internalID: -1496498527470244163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_66
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 519
+        width: 40
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188d6b0ab456c86e0800000000000000
+      internalID: -1833979572753344383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_67
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 529
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a07b4fc03849240800000000000000
+      internalID: 4797603594724903568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_68
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 515
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea919790009e7c30800000000000000
+      internalID: 4359079821558520557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_69
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 484
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b360fe78997f4160800000000000000
+      internalID: 7011956840710824885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_70
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 464
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6d5caea7f42f230800000000000000
+      internalID: 3671084035603814141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_71
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 474
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1246fd0116efd40800000000000000
+      internalID: 5620036110100210113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_72
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 460
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667f4fe741c0c5a60800000000000000
+      internalID: 7664013948046604134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_73
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 472
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf55b76ddda0fa90800000000000000
+      internalID: -7282129431018774613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_74
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 442
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff12f06857dbb1330800000000000000
+      internalID: 3682745432763474431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_75
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 454
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15db7f2656d0d4f00800000000000000
+      internalID: 1102552212878900561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_76
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 398
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c58e883356c2b290800000000000000
+      internalID: -7876014737584126519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_77
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 418
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437305bd59114c560800000000000000
+      internalID: 7333005428593276724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_78
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 418
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334be5d9bc2363810800000000000000
+      internalID: 1744637755752625203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_79
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 428
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adce5bcc4f5bcd0e0800000000000000
+      internalID: -2243718451326227238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_80
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 402
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab930052058fcb60800000000000000
+      internalID: 7768574127216237485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_81
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 376
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdd1e9b08c4182e0800000000000000
+      internalID: -2125333433384051275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_82
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 392
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5da21979ea39120800000000000000
+      internalID: 2419469390826886596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_83
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 239
+        width: 58
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e449c3907fe66e90800000000000000
+      internalID: -7032670501297634075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_84
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 382
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad4146e6ebbf7df0800000000000000
+      internalID: -180218859691618897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_85
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 372
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7661bccbc799320800000000000000
+      internalID: 2565218613067147210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_86
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 378
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18109f0063a916a0800000000000000
+      internalID: -6477966956022458337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_87
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 378
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f0a2f067317cbf0800000000000000
+      internalID: -304253052042735868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_88
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 378
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897fce4a6dec01be0800000000000000
+      internalID: -1508478453883799656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_89
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 283
+        width: 74
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292e820aa69337d80800000000000000
+      internalID: -8254190561923636590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_90
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 328
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551ff5f2380f07320800000000000000
+      internalID: 2553805434945270101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_91
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 338
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6227a0420a5d5bc50800000000000000
+      internalID: 6680480506050146854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_92
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 329
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f7b94005d00b540800000000000000
+      internalID: 5021528221843947393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_93
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 273
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5195ccd67284bc0800000000000000
+      internalID: -3798742933153704514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_94
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 275
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e64a54b27845030800000000000000
+      internalID: 3482557031785983536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_95
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 247
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849bc20b98d0eaf30800000000000000
+      internalID: 4588619955354515784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_96
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 227
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5ef55b82479bdf0800000000000000
+      internalID: -163972193231837701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_97
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 208
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9905bc6ca3335bce0800000000000000
+      internalID: -1390148582437597031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_98
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 166
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc98a380dd997c60800000000000000
+      internalID: 7816452147165830351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_99
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 160
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9135f374261b590800000000000000
+      internalID: -7660233433035892305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 114
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad69d7713b45b390800000000000000
+      internalID: -7803248103513297503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_101
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 63
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e6b83a9bdeaaa40800000000000000
+      internalID: 5380374086416035463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_102
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 65
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8556f4a191fd0870800000000000000
+      internalID: 8650836067088749964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_103
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 63
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d8bedff396bdd30800000000000000
+      internalID: 4457271979777166641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_104
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1641a05e415f298d0800000000000000
+      internalID: -2840938944826567583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_105
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463f9f5bf5b911d70800000000000000
+      internalID: 9012155164722328420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_106
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 37
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad4070ce9d732710800000000000000
+      internalID: 1667314407844105637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RoomRelics_107
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 17
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b598c31de29608820800000000000000
+      internalID: 2918448208335898971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RoomRelics_0: -4019263862938811468
+      RoomRelics_1: -3556685619278585914
+      RoomRelics_10: -8924695255095401872
+      RoomRelics_100: -7803248103513297503
+      RoomRelics_101: 5380374086416035463
+      RoomRelics_102: 8650836067088749964
+      RoomRelics_103: 4457271979777166641
+      RoomRelics_104: -2840938944826567583
+      RoomRelics_105: 9012155164722328420
+      RoomRelics_106: 1667314407844105637
+      RoomRelics_107: 2918448208335898971
+      RoomRelics_11: -5387578932847265100
+      RoomRelics_12: 4805152301358163317
+      RoomRelics_13: 5522353054070143678
+      RoomRelics_14: 2452233252901302710
+      RoomRelics_15: -4586558421796574652
+      RoomRelics_16: -6341112082000131925
+      RoomRelics_17: -656500625329370859
+      RoomRelics_18: 3106514838802335550
+      RoomRelics_19: -685193421861159340
+      RoomRelics_2: 7875231454694016669
+      RoomRelics_20: -4247750307940163602
+      RoomRelics_21: 5114818061327695983
+      RoomRelics_22: -8984217927604201076
+      RoomRelics_23: -6683864177860199527
+      RoomRelics_24: -6998908809036293424
+      RoomRelics_25: -141644958508763615
+      RoomRelics_26: 1877181557230831045
+      RoomRelics_27: -50838444716827828
+      RoomRelics_28: 5164152146360169762
+      RoomRelics_29: 7083330104567197516
+      RoomRelics_3: -9163110761652132646
+      RoomRelics_30: -8830190420983778884
+      RoomRelics_31: -6620899173254522309
+      RoomRelics_32: -3003649497995244760
+      RoomRelics_33: -4463827281207028608
+      RoomRelics_34: -4789615648760824250
+      RoomRelics_35: -7383298434738002148
+      RoomRelics_36: -7358902547906874243
+      RoomRelics_37: -6084306055438582782
+      RoomRelics_38: 4170879590503308684
+      RoomRelics_39: -5275091220240415903
+      RoomRelics_4: -4366643978308244877
+      RoomRelics_40: -3836451987533535588
+      RoomRelics_41: 3608564303800469797
+      RoomRelics_42: -6380574992246582172
+      RoomRelics_43: -485165601915225604
+      RoomRelics_44: -8101734223797227714
+      RoomRelics_45: 1950056480435492463
+      RoomRelics_46: 7759164752933056114
+      RoomRelics_47: -618541124619442524
+      RoomRelics_48: -6509544003528732509
+      RoomRelics_49: -4430065731315945873
+      RoomRelics_5: -8885467496971343057
+      RoomRelics_50: 202304380286287011
+      RoomRelics_51: -1898386994889683610
+      RoomRelics_52: -2816749766698855488
+      RoomRelics_53: 395562187850257119
+      RoomRelics_54: 2997721891827899385
+      RoomRelics_55: 5977322945363741170
+      RoomRelics_56: -556272946276441560
+      RoomRelics_57: 7821551490982252991
+      RoomRelics_58: -1166520414945873491
+      RoomRelics_59: -1201536131634489654
+      RoomRelics_6: 2000375684196338862
+      RoomRelics_60: 8421046310062368875
+      RoomRelics_61: 3355079410496146429
+      RoomRelics_62: -1384691577475028779
+      RoomRelics_63: 7838145654457975840
+      RoomRelics_64: 1185561627025219181
+      RoomRelics_65: -1496498527470244163
+      RoomRelics_66: -1833979572753344383
+      RoomRelics_67: 4797603594724903568
+      RoomRelics_68: 4359079821558520557
+      RoomRelics_69: 7011956840710824885
+      RoomRelics_7: 6839507392260886422
+      RoomRelics_70: 3671084035603814141
+      RoomRelics_71: 5620036110100210113
+      RoomRelics_72: 7664013948046604134
+      RoomRelics_73: -7282129431018774613
+      RoomRelics_74: 3682745432763474431
+      RoomRelics_75: 1102552212878900561
+      RoomRelics_76: -7876014737584126519
+      RoomRelics_77: 7333005428593276724
+      RoomRelics_78: 1744637755752625203
+      RoomRelics_79: -2243718451326227238
+      RoomRelics_8: 6704326839381466700
+      RoomRelics_80: 7768574127216237485
+      RoomRelics_81: -2125333433384051275
+      RoomRelics_82: 2419469390826886596
+      RoomRelics_83: -7032670501297634075
+      RoomRelics_84: -180218859691618897
+      RoomRelics_85: 2565218613067147210
+      RoomRelics_86: -6477966956022458337
+      RoomRelics_87: -304253052042735868
+      RoomRelics_88: -1508478453883799656
+      RoomRelics_89: -8254190561923636590
+      RoomRelics_9: 5677050694825294946
+      RoomRelics_90: 2553805434945270101
+      RoomRelics_91: 6680480506050146854
+      RoomRelics_92: 5021528221843947393
+      RoomRelics_93: -3798742933153704514
+      RoomRelics_94: 3482557031785983536
+      RoomRelics_95: 4588619955354515784
+      RoomRelics_96: -163972193231837701
+      RoomRelics_97: -1390148582437597031
+      RoomRelics_98: 7816452147165830351
+      RoomRelics_99: -7660233433035892305
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

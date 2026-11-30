@@ -1379,7 +1379,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c9b3356600fa7034e8267b22e11dd3b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.LocalizedLabel
-  Key: shadow.title
+  Key: wheel.title
 --- !u!1 &8913443099672957039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1629,7 +1629,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c9b3356600fa7034e8267b22e11dd3b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.LocalizedLabel
-  Key: menu.back
+  Key: wheel.skip
 --- !u!1 &8934416595282656394
 GameObject:
   m_ObjectHideFlags: 0

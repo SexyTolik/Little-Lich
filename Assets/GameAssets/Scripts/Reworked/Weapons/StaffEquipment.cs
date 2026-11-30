@@ -26,6 +26,13 @@ namespace LittleLich.Reworked
         public float SecondaryManaCost => Current && owner && owner.Vitals != null ? Current.Secondary ? Current.Secondary.Cost(owner.Vitals) : Current.Spell ? Current.Spell.ManaCost : 0 : 0;
         public float PrimaryManaCost => Current && Current.Primary && owner && owner.Vitals != null ? Current.Primary.Cost(owner.Vitals) : 0;
         internal void ResetCooldowns() {nextSpell=nextMelee=0;}
+        internal void RefreshPassives()=>ApplyPassives();
+        internal void ResetTutorialInventory(StaffDefinition starter)
+        {
+            Initialize();executor.Cancel();
+            Array.Clear(Slots,0,Slots.Length);EquippedSlot=0;
+            Equip(starter,false);ResetCooldowns();
+        }
         public void CancelAttacks() { if (executor) executor.Cancel(); }
         void Start() { Initialize(); if(!Current)Equip(InitialStaff, false); }
         void Initialize()
@@ -77,6 +84,7 @@ namespace LittleLich.Reworked
             EquippedSlot = slot;
             ApplyEquippedWeapon();
             Changed?.Invoke();
+            owner.Session.Tutorial?.WeaponSelected();
             return true;
         }
 
@@ -162,20 +170,23 @@ namespace LittleLich.Reworked
         }
         public bool Cast()
         {
-            if(Current && Current.Secondary)return UseAttack(Current.Secondary,ref nextSpell);
+            if(Current && Current.Secondary){bool used=UseAttack(Current.Secondary,ref nextSpell);if(used)owner.Session.Tutorial?.AttackPerformed(true);return used;}
             if (!Current || !Current.Spell || Time.time < nextSpell || !owner.Session.CanAct) return false;
             var spell = Current.Spell;
             if (!owner.Vitals.SpendMana(spell.ManaCost)) { owner.Session.ShowNotice("notice.mana"); return false; }
-            nextSpell = Time.time + spell.Cooldown;
+            nextSpell = Time.time + spell.Cooldown*owner.Session.Run.WeaponCooldown;
             CombatProjectile.Launch(owner, owner.Facing, spell.Speed, spell.Damage * owner.Progression.Modifiers.Damage, spell.Radius, spell.HealAllies, spell.Sprite, spell.Animator, spell.ImpactEffect);
+            owner.Session.Tutorial?.AttackPerformed(true);
             return true;
         }
         public void Melee()
         {
-            if(Current && Current.Primary){UseAttack(Current.Primary,ref nextMelee);return;}
+            if(Current && Current.Primary){if(UseAttack(Current.Primary,ref nextMelee))owner.Session.Tutorial?.AttackPerformed(false);return;}
             if (!Current || Time.time < nextMelee || !owner.Session.CanAct) return;
-            nextMelee = Time.time + Current.MeleeCooldown;
+            nextMelee = Time.time + Current.MeleeCooldown*owner.Session.Run.WeaponCooldown;
+            owner.Session.Tutorial?.AttackPerformed(false);
             owner.Swing();
+            owner.Session.Rooms?.Current.Environment?.Melee(owner,transform.position,owner.Facing,Current.MeleeRange,Current.MeleeDamage*owner.Progression.Modifiers.Damage);
             UnitActor nearest=null;float distance=Current.MeleeRange;
             Vector2 center=(Vector2)transform.position+owner.Facing*.3f;
             owner.Session.Effects.Attack(center, owner.Facing, Color.cyan, false);
@@ -190,7 +201,7 @@ namespace LittleLich.Reworked
             Initialize();
             if(!owner.Session || !owner.Session.CanAct || !owner.Vitals.Alive || Time.time<nextUse || !executor.CanExecute(attack))return false;
             if(!owner.Vitals.SpendMana(attack.Cost(owner.Vitals))){owner.Session.ShowNotice("notice.mana");return false;}
-            nextUse=Time.time+attack.Cooldown;executor.Execute(attack);return true;
+            nextUse=Time.time+attack.Cooldown*owner.Session.Run.WeaponCooldown;executor.Execute(attack);return true;
         }
         void ApplyPassives()
         {

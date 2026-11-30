@@ -9,6 +9,9 @@ namespace LittleLich.Reworked
         float poisonedUntil, poisonDamage, poisonTick;
         float birdUntil, birdTick, birdDamage;
         int birds;
+        float markedUntil;
+        public bool Marked => Time.time < markedUntil;
+        public void Mark(float seconds) => markedUntil=Time.time+seconds;
         UnitActor birdSource;
         readonly SpriteRenderer[] birdVisuals = new SpriteRenderer[3];
         public float SpeedMultiplier => Time.time < slowedUntil ? slowFactor : 1;
@@ -17,7 +20,7 @@ namespace LittleLich.Reworked
         public bool Poisoned => Time.time < poisonedUntil;
         public void Clear()
         {
-            slowedUntil=brokenUntil=poisonedUntil=birdUntil=0;birds=0;
+            slowedUntil=brokenUntil=poisonedUntil=birdUntil=markedUntil=0;birds=0;
             foreach(var visual in birdVisuals)if(visual)visual.enabled=false;
         }
         public void Initialize(UnitActor owner) { actor = owner; }
@@ -33,8 +36,8 @@ namespace LittleLich.Reworked
         void Update()
         {
             if (!actor || !actor.Session.CanAct || !actor.Vitals.Alive) return;
-            while (poisonSource && poisonTick <= poisonedUntil && Time.time >= poisonTick) { poisonTick += 1; WeaponCombatRules.Deal(poisonSource, actor, poisonDamage, 0, false); }
-            while (birdSource && birdTick <= birdUntil && Time.time >= birdTick) { birdTick += 1; WeaponCombatRules.Deal(birdSource, actor, birdDamage * birds, 0, false); }
+            while (poisonSource && poisonTick <= poisonedUntil && Time.time >= poisonTick) { poisonTick += 1; WeaponCombatRules.Deal(poisonSource, actor, poisonDamage, 0, false, periodic: true); }
+            while (birdSource && birdTick <= birdUntil && Time.time >= birdTick) { birdTick += 1; WeaponCombatRules.Deal(birdSource, actor, birdDamage * birds, 0, false, periodic: true); }
             for(int i=0;i<3;i++)if(birdVisuals[i]){birdVisuals[i].enabled=i<BirdStacks;float angle=Time.time*3+i*Mathf.PI*2/3;birdVisuals[i].transform.localPosition=new Vector3(Mathf.Cos(angle)*.5f,.5f+Mathf.Sin(angle)*.25f);}
         }
     }
