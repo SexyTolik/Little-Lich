@@ -1,0 +1,15 @@
+AbandonedCemetery: user-authored visual reference, accepted 2026-12-01
+Editor version: 6000.3.9f1
+Play Mode: false; player build: false
+Open prefab stage: Assets/GameAssets/Reworked/Rooms/Concepts/AbandonedCemetery.prefab
+Tilemap: 01 Ground base; cells=562; bounds=Position: (-12, -10, 0), Size: (24, 24, 1); scale=(1.00, 1.00, 1.00)
+Tilemap: 02 Terrain and water; cells=100; bounds=Position: (-5, -9, 0), Size: (10, 22, 1); scale=(1.00, 1.00, 1.00)
+Tilemap: 03 Paths and paving; cells=16; bounds=Position: (-2, 0, 0), Size: (4, 4, 1); scale=(1.00, 1.00, 1.00)
+Tilemap: 04 Walls and buildings; cells=230; bounds=Position: (-13, -12, 0), Size: (26, 29, 1); scale=(1.00, 1.00, 1.00)
+Tilemap: 05 Objects and planting; cells=33; bounds=Position: (-10, -9, 0), Size: (21, 21, 1); scale=(1.00, 1.00, 1.00)
+Tilemap: 06 Foreground; cells=0; bounds=Position: (0, 0, 0), Size: (0, 0, 1); scale=(1.00, 1.00, 1.00)
+Tilemap: 07 OffGrid; cells=1; bounds=Position: (-1, 0, 0), Size: (1, 2, 1); scale=(1.00, 1.00, 1.00)
+Texture: Assets/GameAssets/Reworked/GFX/Sprites/Environment/AbandonedCemetery/Cemetery.png; filter=Point; mipmaps=False; compression=Uncompressed
+Texture: Assets/GameAssets/Reworked/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png; filter=Point; mipmaps=False; compression=Compressed
+Placed tiles=942; missing tile sprites=0
+Prefab GUID=b1b8fae39a9a3c249ae41686307015f8

@@ -1,0 +1,6 @@
+PASS 00_CemFlame: 3 distinct frames, binary alpha; original first frame and fixed brazier base preserved
+PASS 01_CfBadWheat: 3 distinct frames, binary alpha; original first frame and fixed root pixels preserved
+PASS 02_CfWheat: 3 distinct frames, binary alpha; original first frame and fixed root pixels preserved
+PASS 03_DtBrazier: 3 distinct frames, binary alpha; original first frame and fixed brazier base preserved
+PASS 04_NecAmberBrazier: 3 distinct frames, binary alpha; original first frame and fixed brazier base preserved
+PASS 05_SwReeds: 3 distinct frames, binary alpha; original first frame and fixed root pixels preserved

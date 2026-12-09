@@ -1,0 +1,55 @@
+Screen 1920x1080; graphics Direct3D11
+GameView properties backingScale,minScale,maxScale,zoomAreaScale,selectedSizeIndex,currentSizeGroupType,currentGameViewSize,targetRenderSize,gameMouseScale,viewMouseScale,targetSize,minSize,maxSize
+Pipeline: Built-in
+Quality AA 0, camera MSAA False, HDR False, dynamic False, ortho 6,75
+Pond (-5.50, -3.00, 0.00) size (6.75, 5.75)
+Map 01 Ground base mode Individual material Sprites-Default keyword 
+  sprite SwGrassA rect (x:960.00, y:336.00, width:16.00, height:16.00) ppu 16 texture 01_tILESET_NEcro_and_deco filter Point matrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+Map 02 Mud and islands mode Individual material Sprites-Default keyword 
+  sprite SwEarth512_384 rect (x:512.00, y:448.00, width:16.00, height:16.00) ppu 16 texture 01_tILESET_NEcro_and_deco filter Point matrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+Map 03 Paths mode Individual material Sprites-Default keyword 
+Map 04 Walls mode Individual material Sprites-Default keyword 
+  sprite 01_tILESET_NEcro_and_deco_850 rect (x:16.00, y:272.00, width:16.00, height:16.00) ppu 16 texture 01_tILESET_NEcro_and_deco filter Point matrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+Map 05 Swamp objects mode Individual material Sprites-Default keyword 
+  sprite CemBush rect (x:33.00, y:10.00, width:30.00, height:19.00) ppu 16 texture Cemetery filter Point matrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+Map 06 Foreground mode Individual material Sprites-Default keyword 
+Map 03 Water and banks mode Individual material Sprites-Default keyword 
+  sprite SwBank512_256 rect (x:512.00, y:576.00, width:16.00, height:16.00) ppu 16 texture 01_tILESET_NEcro_and_deco filter Point matrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+Map 03 Water ripples mode Individual material Sprites-Default keyword 
+  sprite SwRipple rect (x:103.00, y:12.00, width:17.00, height:10.00) ppu 16 texture Swamp filter Point matrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+Map 03 Lily pads mode Individual material Sprites-Default keyword 
+  sprite SwFlowerLily rect (x:36.00, y:73.00, width:21.00, height:13.00) ppu 16 texture Swamp filter Point matrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+Native 801x601 variant 0: gaps 413; bad frames 2/30; ortho 6,75
+Native 801x601 variant 4: gaps 33105; bad frames 29/30; ortho 6,75
+Native 1280x720 variant 0: gaps 0; bad frames 0/30; ortho 6,75
+Native 1280x720 variant 4: gaps 0; bad frames 0/30; ortho 6,75
+Native 523x523 variant 0: gaps 597; bad frames 3/30; ortho 6,75
+Native 523x523 variant 4: gaps 29780; bad frames 30/30; ortho 6,75

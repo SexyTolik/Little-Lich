@@ -17,6 +17,7 @@ namespace LittleLich.Reworked
             WeaponVfx.Apply(graphics, WeaponVfx.ProjectileKey(definition.Kind));
             go.transform.right = heading;
             go.transform.SetParent(owner.Session.Effects.Root, true);
+            RoomVisualSorting.Assign(graphics,owner.Session,RoomVisualSorting.World);
             owner.Session.Effects.Attack(go.transform.position, projectile.direction, definition.Tint, true);
             return projectile;
         }

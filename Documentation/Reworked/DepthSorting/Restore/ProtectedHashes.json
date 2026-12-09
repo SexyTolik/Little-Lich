@@ -1,0 +1,94 @@
+[
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AbandonedCemetery.prefab",
+    "Hash": "98D9B43E26995DDF8A5B3763573A59053E37E1AE659A6243E6B710673FC3669D"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AbandonedFortress.prefab",
+    "Hash": "20733A2F219655A72B2DE60EC7FAD2CFB2F953AF139B1A8FF4C5D8639FB066A2"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AncientNecropolis.prefab",
+    "Hash": "24014AB98237E9919385E4A48712AAF1B33BC049EF66F23CD964FF479AAC49BF"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\CorruptedFields.prefab",
+    "Hash": "229A24F34F5058DAE9045CE8D3A6AE4B22FEED525D67FF1558B041FBB9326527"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\CursedSwamp.prefab",
+    "Hash": "46113CD88C49EEB1EA0DAF69C02EDD3B8815AFAA3D203CE63C36C072027030ED"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\DefiledTemple.prefab",
+    "Hash": "B4CDA9BDE6653C5D31A3242CB678DE8DF5716122141C22136E134E5A050CA89E"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\DesecratedCemetery.prefab",
+    "Hash": "DDB0523F8398E864C7E30419822012A666B76605043F8735608173D718A1D587"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\InfectedFields.prefab",
+    "Hash": "C5E156A5A533861792E2B243BEF96F6435D34A90C39FE8FAFF2E04369BAD435F"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\OldQuarry.prefab",
+    "Hash": "7F8C128CD10740AB135534A65836060178105C957F78EB6D11C551101B4FF3B6"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\OvergrownRuins.prefab",
+    "Hash": "A641E0FC3812A61D2FC079B7C342D6F69F49D7014F437E64DAEEAE89EA9D3DB2"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\RitualCircle.prefab",
+    "Hash": "1D36E63DC1444C5D85B2A37D4D0156FD72B958ABA560E9CA04E11825DF979EC0"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\RuinedManor.prefab",
+    "Hash": "80D3087C4EA90FE02BA40F12C57B3DE323D8D2DF4B05F9D57AFC7A4730FD3ED9"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\SanctuaryRuins.prefab",
+    "Hash": "7E8E4A774FB44080418C5E0D3C15276948C7F8D85673EE48156594444C894EF3"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMapTemplate.unity",
+    "Hash": "28CEECA1BE162C95134E7A27EC715DB77DD8E524586E31CBF86BE449C99F4550"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\DebugScene.unity",
+    "Hash": "B38DBBDDE1B1BBBFF200ADD013DB4715D8A141DC0CD60F9DCA1F6AB6C32EC3DD"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\GlobalMap.unity",
+    "Hash": "89CBD219B30E28F386415260F926C40FD914F48D0AA3DCD44DEC345191BCDB22"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\InfinityArena.unity",
+    "Hash": "0AFD1EC2AE332B8D2F8154782D47E4AE79A9789371D839AC16CBECE946E165E7"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Menu.unity",
+    "Hash": "CCD89C077289826945852F830C0D34289461677A560DA5DB40BE54FA404F6A68"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\ReworkedArena.unity",
+    "Hash": "382C49D2E97FDE094789A80DBD6927306F917B39C47FC85F77ADC66603AF10D3"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\ReworkedMenu.unity",
+    "Hash": "CA973D7BB577D357F856E2193E83FF036A48A87B91C8576591A4A2D7F1A41065"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\TestBattleLevel.unity",
+    "Hash": "D8767BFCE098B810735AB73579959462774CBE0E04BD290B560DDE49E1CE8392"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Editor\\GameTestLab.unity",
+    "Hash": "2C61F51441753A9947A7807DE5EBA0C104355B741F4111C4CD97213492DCEF79"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Editor\\WeaponLab.unity",
+    "Hash": "EE5F08AC1226ADD9938AC3273BE01F6127B7A5DB7D6E38DADA9DEE38978A38E7"
+  }
+]

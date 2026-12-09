@@ -74,7 +74,7 @@ namespace LittleLich.Reworked.Editor
             var heavy=Staff("Ossuary","Костяной посох",staffSprite,greater,12,7);
             var fast=Staff("Whisper","Посох шёпота",staffSprite,swift,9,4);
             // Reuse authored staff sprites when present, without recoloring the source art.
-            var weapons=AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/GFX/Sprites/Weaphons/weapon_lol(0.05).png").OfType<Sprite>().ToArray();
+            var weapons=AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/Reworked/GFX/Sprites/Weapons/weapon_lol(0.05).png").OfType<Sprite>().ToArray();
             if(weapons.Length>1) {heavy.Sprite=weapons.FirstOrDefault(x=>x.rect.x==32&&x.rect.y==144)??staffSprite;fast.Sprite=weapons.FirstOrDefault(x=>x.rect.x==48&&x.rect.y==144)??staffSprite;}
             equipment.InitialStaff=starter;session.ShopStaffs=new[]{fast,heavy};
             session.ArrowSprite=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/GameAssets/Prefabs/Projectiles/SimpleArrow.prefab").GetComponent<SpriteRenderer>().sprite;
@@ -193,7 +193,7 @@ namespace LittleLich.Reworked.Editor
         static TileBase Surface(string id,Vector2 pixel)
         {
             var tile=Asset<Tile>(Root+"/Units/"+id+".asset");
-            tile.sprite=AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/GFX/Sprites/Tiles/TileAndMore(0.7).png").OfType<Sprite>().First(x=>x.rect.x==pixel.x&&x.rect.y==pixel.y);
+            tile.sprite=AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/Reworked/GFX/Sprites/Tiles/TileAndMore(0.7).png").OfType<Sprite>().First(x=>x.rect.x==pixel.x&&x.rect.y==pixel.y);
             tile.colliderType=UnityEngine.Tilemaps.Tile.ColliderType.None;EditorUtility.SetDirty(tile);return tile;
         }
         static void Obstacle(string name,Vector2 point,Vector2 size) {var go=new GameObject(name,typeof(BoxCollider2D));go.transform.position=point;var col=go.GetComponent<BoxCollider2D>();col.size=size;obstacles.Add(col);}

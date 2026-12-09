@@ -1,0 +1,22 @@
+Static Unity Editor asset checks (Edit Mode only).
+PASS spectral: 24x24, 8 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 63277f4b1e0ca764db1ee073c50c2943, fileID 21300000; WorldSize 0,8, Lifetime 0,2
+PASS poison: 24x24, 7 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 9554b6c7dac3f9446b809c51df76704e, fileID 21300000; WorldSize 0,7, Lifetime 0,2
+PASS cursed: 24x24, 8 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 9afe133b12ffe764cb6a9730b6cedd96, fileID 21300000; WorldSize 1, Lifetime 0,2
+PASS slash: 32x32, 8 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 1e6f94b91eac6604bac30b3f8705061c, fileID 21300000; WorldSize 0,9, Lifetime 0,16
+PASS bird: 24x24, 8 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 3b1d016207d481842927b239c72d30c2, fileID 21300000; WorldSize 0,7, Lifetime 0,2
+PASS scarab: 24x24, 10 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 8843e90b29ed19a46b3951c3fbbca5a8, fileID 21300000; WorldSize 0,65, Lifetime 0,2
+PASS obsidian: 24x20, 6 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 9ca21338ddf22b646935ff8274b88df2, fileID 21300000; WorldSize 0,8, Lifetime 0,2
+PASS spike: 24x32, 7 colors, binary alpha, Point, no mipmaps, uncompressed; GUID e3f96fcb7c8745e4ba6917a10c45c34e, fileID 21300000; WorldSize 1,1, Lifetime 0,5
+PASS pipe: 24x12, 7 colors, binary alpha, Point, no mipmaps, uncompressed; GUID c6c2c51d011d1ec4490c6292a6c54259, fileID 21300000; WorldSize 0,9, Lifetime 0,2
+PASS rune: 48x48, 5 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 0553cdf5813c81d44afb95fc62806f57, fileID 21300000; WorldSize 2, Lifetime 6
+PASS impact: 24x24, 8 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 11b3b3bf7ee1dd045a4e8885ccdc46a5, fileID 21300000; WorldSize 0,65, Lifetime 0,18
+PASS shockwave: 64x64, 6 colors, binary alpha, Point, no mipmaps, uncompressed; GUID e3ae8e6ffb619ad46a6ea0a02814d7af, fileID 21300000; WorldSize 4, Lifetime 0,48
+PASS healing: 24x24, 9 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 2e519686d3db4cb4483728500af9ddb2, fileID 21300000; WorldSize 0,85, Lifetime 0,5
+PASS enemy-fireball: 24x20, 7 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 67f95946cf3a82942835ec223f52474b, fileID 21300000; WorldSize 0,85, Lifetime 0,3
+PASS enemy-arrow: 24x12, 8 colors, binary alpha, Point, no mipmaps, uncompressed; GUID f84545d5b87051945a6b9cc4ae3bd712, fileID 21300000; WorldSize 0,85, Lifetime 0,2
+PASS enemy-claw: 32x24, 7 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 1e92a0edaf964a84181dd3bec37a4d21, fileID 21300000; WorldSize 1,1, Lifetime 0,16
+PASS enemy-charge: 16x24, 6 colors, binary alpha, Point, no mipmaps, uncompressed; GUID 635d6d332516f5441a1541b698d5fec4, fileID 21300000; WorldSize 0,65, Lifetime 0,3
+17/17 sprite references valid. Saved EnginePreview.png using a temporary preview scene with SpriteRenderers only.
+No Play Mode, gameplay tests, scenes saved or player builds.
+SHA256: 130 protected room/palette/presentation/combat/weapon/library files unchanged.
+17/17 original texture GUIDs preserved, compared against pre-edit meta backups.

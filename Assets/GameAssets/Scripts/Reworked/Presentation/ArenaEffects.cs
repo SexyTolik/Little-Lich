@@ -44,7 +44,8 @@ namespace LittleLich.Reworked
             Vector2 point = target.transform.position;
             Vector2 away = source ? (point - (Vector2)source.transform.position).normalized : -target.Facing;
             if (away == Vector2.zero) away = Vector2.right;
-            target.AnimateSprite(away, heavy || killed ? -.27f : -.16f, .48f, heavy || killed ? .16f : .10f);
+            target.ReactToDamage(settings);
+            target.AnimateSprite(away, heavy || killed ? -.27f : -.16f, 0, heavy || killed ? .16f : .10f);
 
             Color color = armor ? new Color(.84f, .9f, 1) : new Color(1, .56f, .24f);
             Emit(point + Vector2.up * .15f, color, heavy || killed ? 11 : 5, away * 2, 3, .24f, .095f);

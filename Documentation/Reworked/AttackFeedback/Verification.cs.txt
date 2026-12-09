@@ -1,0 +1,147 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class AttackFeedbackVerification
+    {
+        static AttackFeedbackVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/attack-feedback-verify.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(request);SessionState.SetBool("VerifyAttackFeedback",true);
+            SessionState.SetString("AttackProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.LogEntries").GetMethod("Clear",BindingFlags.Public|BindingFlags.Static).Invoke(null,null);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("VerifyAttackFeedback",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary tile seam verification").AddComponent<AttackFeedbackVerificationRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("VerifyAttackFeedback",false);
+                File.AppendAllText("Documentation/Reworked/AttackFeedback/Verification.txt","\nProfile unchanged after Play Mode: "+(SessionState.GetString("AttackProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","")));
+            }
+        }
+    }
+    public sealed class AttackFeedbackVerificationRunner:MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool value,string message){checks++;if(!value)throw new Exception("FAILED: "+message);report.AppendLine("PASS "+message);}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/AttackFeedback/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+
+
+
+
+        Color Flash(UnitActor actor){var block=new MaterialPropertyBlock();actor.Graphics.GetPropertyBlock(block);return block.GetColor("_HitFlash");}
+        bool White(Color c)=>c.a>.9f&&c.r>.9f&&c.g>.9f&&c.b>.9f;
+        bool Red(Color c)=>c.a>.9f&&c.r>.9f&&c.g<.3f&&c.b<.3f;
+        void Screenshot(string name){var image=ScreenCapture.CaptureScreenshotAsTexture();File.WriteAllBytes("Documentation/Reworked/AttackFeedback/"+name+".png",image.EncodeToPNG());Destroy(image);}
+        IEnumerator Run()
+        {
+            GameTestLab lab=null;for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"lab ready");var session=lab.Session;var player=session.Player;var originalBalance=session.Balance;
+            session.Balance=Instantiate(originalBalance);var settings=session.Feedback;
+            settings.HeavyHitStopFrames=settings.FinisherHitStopFrames=0;settings.ParticleAmount=0;settings.SoundVolume=0;settings.DamageNumbers=false;
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;yield return null;
+            player.GetComponent<ArenaPlayerInput>().enabled=false;lab.GodMode=false;player.Vitals.Invulnerable=false;lab.InfiniteMana=true;player.Vitals.UnlimitedMana=true;
+            lab.SetFreezeAI(true);player.Body.simulated=false;lab.GetComponent<GameTestLabHud>().SetVisible(false);
+            var actors=new List<UnitActor>{player};
+            foreach(var definition in lab.Enemies.Concat(lab.Minions))
+            {
+                var actor=session.Spawn(definition,new Vector2(3,-7),lab.Enemies.Contains(definition)?Allegiance.Enemy:Allegiance.Minion);
+                actor.GetComponent<UnitBrain>().enabled=false;actor.Body.simulated=false;actors.Add(actor);
+            }
+            yield return null;
+            for(int index=0;index<actors.Count;index++)
+            {
+                var actor=actors[index];var other=actors[(index+1)%actors.Count];float speed=actor.Animator?actor.Animator.speed:1;float health=actor.Vitals.Health;
+                actor.Vitals.Damage(.25f,actor==player?null:player,false);
+                Check(actor.Vitals.Health<health,"actual damage "+actor.name);Check(actor.IsStaggered,"local stagger starts "+actor.name);
+                Check(White(Flash(actor)),"white flash starts immediately "+actor.name);
+                Check(Flash(other).a==0,"flash isolated from other units "+actor.name);
+                if(actor.Animator)Check(actor.Animator.speed==0,"animation held during stagger "+actor.name);
+                bool red=false,restored=false,repeated=false;float began=Time.unscaledTime;
+                for(int frame=0;frame<120;frame++)
+                {
+                    yield return new WaitForEndOfFrame();var color=Flash(actor);
+                    if(index==0&&frame==0)Screenshot("Hit-white");
+                    if(Red(color)&&!red){red=true;if(index==0)Screenshot("Hit-red");}
+                    if(index==1&&red&&!repeated){actor.Vitals.Damage(.25f,player,false);Check(Red(Flash(actor)),"overlapping hit does not restart white flashing");repeated=true;}
+                    if(color.a==0){restored=true;break;}
+                }
+                report.AppendLine($"Pulse {actor.name}: white -> red -> normal in {Time.unscaledTime-began:0.000}s");
+                Check(red&&restored,"single white-red pulse completes "+actor.name);
+                yield return new WaitForSeconds(.12f);
+                Check(!actor.IsStaggered,"stagger ends "+actor.name);if(actor.Animator)Check(Mathf.Abs(actor.Animator.speed-speed)<.001f,"animation speed restored "+actor.name);
+            }
+            var heroHealth=player.Vitals.Health;player.Vitals.Invulnerable=true;player.Vitals.Damage(10);Check(player.Vitals.Health==heroHealth&&!player.IsStaggered&&Flash(player).a==0,"blocked damage has no stagger or flash");player.Vitals.Invulnerable=false;
+            player.Vitals.Damage(0);Check(!player.IsStaggered&&Flash(player).a==0,"zero damage has no reaction");
+            player.Vitals.Damage(.25f);session.TogglePause();yield return new WaitForSecondsRealtime(.2f);
+            Check(player.IsStaggered&&White(Flash(player)),"pause preserves the reaction");session.TogglePause();yield return new WaitForSeconds(.3f);
+            Check(!player.IsStaggered&&Flash(player).a==0,"reaction finishes after unpause");
+            player.Vitals.Damage(.25f);player.Revive();Check(!player.IsStaggered&&Flash(player).a==0&&player.Animator.speed>0,"revive clears reaction state");
+            var corpse=actors.Last();corpse.Vitals.Damage(.25f,player);corpse.Vitals.Kill();yield return new WaitForSeconds(.25f);
+            Check(!corpse.IsStaggered&&Flash(corpse).a==0&&corpse.Animator.speed>0,"death does not leave frozen animator or tint");
+            foreach(var actor in actors.Skip(1)){session.Unregister(actor);Destroy(actor.gameObject);}yield return null;
+            player.Body.simulated=true;player.ManualMovement=false;player.transform.position=new Vector3(0,-6.5f);player.Body.position=player.transform.position;Physics2D.SyncTransforms();player.Move(Vector2.right);yield return new WaitForFixedUpdate();
+            player.Vitals.Damage(.25f);player.Move(Vector2.right);Vector2 start=player.Body.position;
+            yield return new WaitForFixedUpdate();yield return new WaitForFixedUpdate();
+            Check(Vector2.Distance(start,player.Body.position)<.04f,"physics input movement stopped during stagger");
+            Check(!lab.Equipment.Cast(),"casting denied during stagger");float mana=player.Vitals.Mana;lab.Equipment.Melee();Check(player.Vitals.Mana==mana,"primary attack denied without spending mana during stagger");
+            yield return new WaitForSeconds(.2f);player.Move(Vector2.right);yield return new WaitForFixedUpdate();yield return new WaitForFixedUpdate();
+            Check(player.Body.linearVelocity.x>1,"movement resumes after stagger");player.Move(Vector2.zero);player.Body.linearVelocity=Vector2.zero;player.Body.simulated=false;
+            lab.SetFreezeAI(false);
+            var enemy=session.Spawn(lab.Enemies[0],(Vector2)player.transform.position+Vector2.right*.6f,Allegiance.Enemy);enemy.Body.simulated=false;
+            for(int i=0;i<120&&!enemy.AttackMotion.Active;i++)yield return null;
+            Check(enemy.AttackMotion.Active,"AI began an attack");enemy.Vitals.Damage(.25f,player);float before=player.Vitals.Health;
+            Check(enemy.IsStaggered&&!enemy.AttackMotion.Active,"AI attack interrupted by damage");yield return new WaitForSeconds(.22f);
+            Check(player.Vitals.Health==before,"interrupted AI strike does not land later");session.Unregister(enemy);Destroy(enemy.gameObject);yield return new WaitForSeconds(.2f);
+            int melee=0;
+            foreach(var staff in lab.Weapons)
+            {
+                if(!staff.Primary||!(staff.Primary.Kind==WeaponAttackKind.Strike||staff.Primary.Kind==WeaponAttackKind.Sweep||staff.Primary.Kind==WeaponAttackKind.LifeStealThrust))continue;
+                lab.Equip(staff);lab.ResetCooldowns();player.Aim(Vector2.right);lab.Equipment.Melee();
+                var slash=session.Effects.Root.GetComponentsInChildren<SpriteRenderer>().First(x=>x.name=="VFX slash");
+                float maximum=Mathf.Max(slash.bounds.size.x,slash.bounds.size.y);float limit=staff.Primary.Kind==WeaponAttackKind.Sweep?settings.PlayerSweepSize:settings.PlayerSlashSize;
+                report.AppendLine($"SLASH {staff.name}: max dimension {maximum:0.000}, old initial size {staff.Primary.Range*1.35f:0.000}, damage range {staff.Primary.Range}");
+                Check(maximum<=limit+.01f,"compact melee effect "+staff.name);
+                yield return new WaitForEndOfFrame();if(melee==0)Screenshot("Player-slash");
+                yield return new WaitForSeconds(.13f);Check(!slash.gameObject.activeSelf,"short slash returned to pool "+staff.name);melee++;
+            }
+            Check(melee>0,"melee weapon catalog exercised");
+            var orbit=lab.Weapons.SelectMany(x=>new[]{x.Primary,x.Secondary}).First(x=>x&&x.Kind==WeaponAttackKind.OrbitSword);
+            player.GetComponent<WeaponAttackExecutor>().Execute(orbit);yield return null;
+            Check(session.Effects.Root.Find("Orbiting sword"),"player sustained attack active");player.Vitals.Damage(.25f);yield return null;
+            Check(!session.Effects.Root.Find("Orbiting sword"),"player sustained attack cancelled by stagger");yield return new WaitForSeconds(.2f);
+            session.Balance=originalBalance;lab.GetComponent<GameTestLabHud>().SetVisible(true);
+            Check(errors.Count==0,"no new runtime errors");
+        }
+    }
+}

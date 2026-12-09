@@ -1,0 +1,73 @@
+PASS main menu available
+PASS production ritual defaults
+PASS temple removed from normal pool
+PASS all five lessons use dedicated crypt
+PASS ritual button enabled with funds
+PASS paid ritual launches
+PASS entry debited once
+PASS ritual loads temple and skips tutorial
+PASS first ritual suppresses souls
+PASS endless enemies spawned
+PASS even arbitrary enemy rewards cannot yield souls first time
+PASS failed first ritual cannot bank souls or refund entry
+PASS retry charges another 100 and stays in ritual mode
+PASS time accumulates inside circle
+PASS leaving circle pauses rather than resets progress
+PASS pause freezes timer
+PASS crowned empowered knight arrives
+PASS guardian wears crown
+PASS guardian protected from instant conversion and annihilation
+PASS guardian navigates and lands a real attack
+PASS first victory persists ascension achievement
+PASS core stats boosted immediately
+PASS regeneration and violet glow granted
+PASS reward cannot stack
+PASS damage flash clears and five violet halo layers remain
+PASS credits follow celebration
+PASS first victory returns without earning any souls
+PASS repeat ritual launches
+PASS repeat entry charged and rewards enabled
+PASS permanent stats applied on later run exactly once
+PASS ascended player earns ritual souls
+PASS repeat earnings banked once
+PASS insufficient funds cannot launch or charge
+PASS tutorial lesson 0
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS player physically walks through crypt
+PASS tilemap wall physically blocks player
+PASS closed tutorial threshold blocks navigation
+PASS lesson opens passage 0
+PASS tutorial lesson 1
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS actual summoning completes lesson 1
+PASS lesson opens passage 1
+PASS tutorial lesson 2
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS lesson opens passage 2
+PASS tutorial lesson 3
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS actual summoning completes lesson 3
+PASS lesson opens passage 3
+PASS tutorial lesson 4
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS lesson opens passage 4
+PASS walking into daylight returns to menu
+PASS tutorial replay preserves achievement, stats, souls and loadout
+PASS ordinary run still starts a normal wave
+PASS ordinary run excludes ritual temple and keeps permanent ascension stats
+PASS full-duration control ritual starts
+PASS control run uses production timer and spawn settings
+PASS guardian appears after the full sixty seconds
+PASS live AI wave reaches but never exceeds twelve ordinary enemies
+Production control duration: 60,00819 game seconds; peak ordinary enemies: 12
+PASS no runtime errors
+SUCCESS 67 checks
+Runtime errors: 0
+
+Original profile unchanged: True
+Accepted room prefab SHA-256: 13 checked, 0 changed.

@@ -1,0 +1,16 @@
+01 Ground base: Ground / 0 / Individual
+02 Garden paths: Ground / 30 / Individual
+03 Court base: Ground / 50 / Individual
+04 Manor and perimeter: World / 0 / Individual
+05 Garden objects: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Fountain court paving: Ground / 51 / Individual
+03 Fountain basin: Ground / 55 / Individual
+03 Water plants: Ground / 56 / Individual
+03 Statue foundation: Ground / 57 / Individual
+03 Garden bed -9 3: Ground / 40 / Individual
+03 Garden bed 5 3: Ground / 40 / Individual
+03 Garden bed -9 -6: Ground / 40 / Individual
+03 Garden bed 5 -6: Ground / 40 / Individual
+Tile composition hash unchanged: 4FFB57C0C647C50988593FBF033BBB9173B8DD695CA46B975901AE2BE334A2B0
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

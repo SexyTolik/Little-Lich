@@ -20,6 +20,26 @@ namespace LittleLich.Reworked
                     foreach (var obstacle in Obstacles) if (obstacle && obstacle.enabled && Inside(obstacle,World(i))) { blocked[i] = true; break; }
         }
         static bool Inside(BoxCollider2D box, Vector2 p) { var bounds = box.bounds; bounds.Expand(.4f); return bounds.Contains(new Vector3(p.x,p.y,bounds.center.z)); }
+        public Vector2 FormationPosition(Vector2 preferred,Vector2 arrival,IReadOnlyList<Vector2> occupied)
+        {
+            bool Available(Vector2 point)
+            {
+                foreach(var obstacle in Obstacles)
+                {
+                    if(!obstacle||!obstacle.enabled||!obstacle.gameObject.activeInHierarchy)continue;
+                    var bounds=obstacle.bounds;bounds.Expand(.5f);if(bounds.Contains(new Vector3(point.x,point.y,bounds.center.z)))return false;
+                }
+                foreach(var other in occupied)if((point-other).sqrMagnitude<.55f*.55f)return false;
+                return ClearShot(arrival,point);
+            }
+            if(Available(preferred))return preferred;
+            for(float radius=.5f;radius<=4;radius+=.5f)for(int i=0;i<32;i++)
+            {
+                float angle=i*Mathf.PI/16;var point=preferred+new Vector2(Mathf.Cos(angle),Mathf.Sin(angle))*radius;
+                if(Available(point))return point;
+            }
+            return arrival;
+        }
         public Vector2 Direction(Vector2 from, Vector2 to)
         {
             if (ClearShot(from, to)) return (to - from).normalized;

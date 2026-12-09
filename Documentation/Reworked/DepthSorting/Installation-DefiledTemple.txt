@@ -1,0 +1,10 @@
+01 Ground base: Ground / 0 / Individual
+02 Earth approach: Ground / 30 / Individual
+03 Court base: Ground / 50 / Individual
+04 Walls and gate: World / 0 / Individual
+05 Temple objects: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Ritual court paving: Ground / 51 / Individual
+03 Crimson ritual marking: Ground / 52 / Individual
+Tile composition hash unchanged: D1572952CF8702A20CEFC99518E438B59FC2B32C43560CE4C2F4CE627CDBD495
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 635d6d332516f5441a1541b698d5fec4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2329720289430716013
+    second: EnemyCharge_0
+  - first:
+      213: -8933308592147782064
+    second: EnemyCharge_1
+  - first:
+      213: -987599751091560137
+    second: EnemyCharge_2
+  - first:
+      213: -8475822308154451683
+    second: EnemyCharge_3
+  - first:
+      213: -7580930758608572008
+    second: EnemyCharge_4
+  - first:
+      213: 6822496382725696789
+    second: EnemyCharge_5
+  - first:
+      213: -7041359746192194896
+    second: EnemyCharge_6
+  - first:
+      213: 7789441808596650581
+    second: EnemyCharge_7
+  - first:
+      213: -9058368078769012104
+    second: EnemyCharge_8
+  - first:
+      213: -2222599335643677255
+    second: EnemyCharge_9
+  - first:
+      213: 2530615527325696953
+    second: EnemyCharge_10
+  - first:
+      213: -4041790780011254841
+    second: EnemyCharge_11
+  - first:
+      213: 447853118866027482
+    second: EnemyCharge_12
+  - first:
+      213: -7002666174152805584
+    second: EnemyCharge_13
+  - first:
+      213: -5475461160832254613
+    second: EnemyCharge_14
+  - first:
+      213: 5683127647068582594
+    second: EnemyCharge_15
+  - first:
+      213: 4611632056396518943
+    second: EnemyCharge_16
+  - first:
+      213: -981727062935531488
+    second: EnemyCharge_17
+  - first:
+      213: 526424963868978838
+    second: EnemyCharge_18
+  - first:
+      213: 3277978353662735979
+    second: EnemyCharge_19
+  - first:
+      213: -4228710079844130804
+    second: EnemyCharge_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 128
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyCharge_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1235
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391467a7dbb2bafd0800000000000000
+      internalID: -2329720289430716013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_1
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1188
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05626188a23860480800000000000000
+      internalID: -8933308592147782064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_2
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1197
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7316ce742475b42f0800000000000000
+      internalID: -987599751091560137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_3
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1199
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d195f1f7484df5a80800000000000000
+      internalID: -8475822308154451683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_4
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1204
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891bd4af3af1bc690800000000000000
+      internalID: -7580930758608572008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_5
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1112
+        width: 74
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51da0cd10506eae50800000000000000
+      internalID: 6822496382725696789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_6
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1179
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2ca781e90184e90800000000000000
+      internalID: -7041359746192194896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_7
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1173
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55acafffd08a91c60800000000000000
+      internalID: 7789441808596650581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_8
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1189
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8724c34c9363a4280800000000000000
+      internalID: -9058368078769012104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_9
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1189
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd70f81eadb721e0800000000000000
+      internalID: -2222599335643677255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 738
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b306511a6d8e1320800000000000000
+      internalID: 2530615527325696953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_11
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 933
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbeafc23bca8e7c0800000000000000
+      internalID: -4041790780011254841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_12
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 682
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad37f8de908173600800000000000000
+      internalID: 447853118866027482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_13
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 649
+        width: 118
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0337af0673881de90800000000000000
+      internalID: -7002666174152805584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_14
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 763
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d352f95114304b0800000000000000
+      internalID: -5475461160832254613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_15
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 955
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c279b80c768ede40800000000000000
+      internalID: 5683127647068582594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_16
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 624
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16915cfbeecfff30800000000000000
+      internalID: 4611632056396518943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_17
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 532
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020175b00743062f0800000000000000
+      internalID: -981727062935531488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_18
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 306
+        width: 86
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eee4c27bc3e4700800000000000000
+      internalID: 526424963868978838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_19
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 183
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66bc77f1f7bd7d20800000000000000
+      internalID: 3277978353662735979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyCharge_20
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 35
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00e6c8469a9055c0800000000000000
+      internalID: -4228710079844130804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnemyCharge_0: -2329720289430716013
+      EnemyCharge_1: -8933308592147782064
+      EnemyCharge_10: 2530615527325696953
+      EnemyCharge_11: -4041790780011254841
+      EnemyCharge_12: 447853118866027482
+      EnemyCharge_13: -7002666174152805584
+      EnemyCharge_14: -5475461160832254613
+      EnemyCharge_15: 5683127647068582594
+      EnemyCharge_16: 4611632056396518943
+      EnemyCharge_17: -981727062935531488
+      EnemyCharge_18: 526424963868978838
+      EnemyCharge_19: 3277978353662735979
+      EnemyCharge_2: -987599751091560137
+      EnemyCharge_20: -4228710079844130804
+      EnemyCharge_3: -8475822308154451683
+      EnemyCharge_4: -7580930758608572008
+      EnemyCharge_5: 6822496382725696789
+      EnemyCharge_6: -7041359746192194896
+      EnemyCharge_7: 7789441808596650581
+      EnemyCharge_8: -9058368078769012104
+      EnemyCharge_9: -2222599335643677255
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

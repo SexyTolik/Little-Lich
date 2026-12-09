@@ -1,0 +1,4 @@
+Tilemap visual hash unchanged: C12F42E6D5EADAE54D325C3F00266A4C28297CF12B1D1CDBA4FCF9B86D67FE27
+Arena local bounds: (x:-12.00, y:-9.00, width:24.00, height:23.00)
+Sprite: (x:9.85, y:12.71, width:43.79, height:41.65); texture 64x64; alpha multiplier .55
+Speed: 2; diameter: 4; damage/s: 3

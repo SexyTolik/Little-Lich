@@ -1,0 +1,15 @@
+AbandonedCemetery: BoxCollider2D 62; changed blocks 0
+AbandonedFortress: BoxCollider2D 115; changed blocks 0
+AncientNecropolis: BoxCollider2D 61; changed blocks 0
+CorruptedFields: BoxCollider2D 21; changed blocks 0
+CursedSwamp: BoxCollider2D 14; changed blocks 0
+DefiledTemple: BoxCollider2D 48; changed blocks 0
+DesecratedCemetery: BoxCollider2D 64; changed blocks 0
+InfectedFields: BoxCollider2D 81; changed blocks 0
+OldQuarry: BoxCollider2D 129; changed blocks 0
+OvergrownRuins: BoxCollider2D 86; changed blocks 0
+RitualCircle: BoxCollider2D 69; changed blocks 0
+RuinedManor: BoxCollider2D 66; changed blocks 0
+SanctuaryRuins: BoxCollider2D 19; changed blocks 0
+Total unchanged colliders: 835
+Changed scenes: 0

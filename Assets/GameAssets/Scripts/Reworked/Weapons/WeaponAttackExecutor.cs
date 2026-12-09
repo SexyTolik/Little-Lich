@@ -79,7 +79,7 @@ namespace LittleLich.Reworked
         {
             owner.Session.Rooms?.Current.Environment?.Melee(owner,transform.position,owner.Facing,attack.Range,Damage(attack));
             owner.Session.Effects.Attack((Vector2)transform.position + owner.Facing * .5f, owner.Facing, attack.Tint, false);
-            WeaponVfx.Burst(owner.Session.Effects.Root,"slash",(Vector2)transform.position+owner.Facing*(attack.Range*.45f),attack.Range*1.35f,Color.Lerp(attack.Tint,Color.white,.65f),owner.Facing,growth:1.15f);
+            WeaponVfx.PlayerSlash(owner,attack.Range,attack.Tint,area);
             var targets=EnemiesInRange(attack.Range).Where(x=>owner.Session.Navigation.ClearShot(transform.position,x.transform.position)&&Vector2.Dot(owner.Facing,((Vector2)(x.transform.position-transform.position)).normalized)>=0).OrderBy(x=>(x.transform.position-transform.position).sqrMagnitude);
             foreach(var target in targets){WeaponCombatRules.Deal(owner,target,Damage(attack),attack.LifeSteal, melee: true);target.KnockBack(owner.Facing*2);if(!area)break;}
         }
@@ -126,6 +126,7 @@ namespace LittleLich.Reworked
             owner.Session.Effects.Attack(transform.position, owner.Facing, attack.Tint, false);
             var blade=new GameObject("Orbiting sword",typeof(SpriteRenderer));var renderer=blade.GetComponent<SpriteRenderer>();renderer.sprite=owner.GetComponent<StaffEquipment>().Current.Sprite;renderer.sortingOrder=450;
             blade.transform.SetParent(owner.Session.Effects.Root,true);
+            RoomVisualSorting.Assign(renderer,owner.Session,RoomVisualSorting.World);
             orbitVisual=blade;float finish=Time.time+attack.Duration, nextTrail=0,nextPropHit=0;
             var nextHit=new Dictionary<UnitActor,float>();
             while(Time.time<finish&&owner.Vitals.Alive)
@@ -169,6 +170,7 @@ namespace LittleLich.Reworked
             var sprite = go.GetComponent<SpriteRenderer>();
             sprite.sprite = WeaponVfx.PixelSprite("spike");
             sprite.sortingOrder = 450;
+            RoomVisualSorting.Assign(sprite,owner.Session,RoomVisualSorting.World);
             if(!WeaponVfx.Apply(sprite,"spike"))go.transform.localScale = Vector3.one * 2;
             owner.Session.Effects.Crumble(go, .5f, new Color(.67f, .49f, .82f));
         }

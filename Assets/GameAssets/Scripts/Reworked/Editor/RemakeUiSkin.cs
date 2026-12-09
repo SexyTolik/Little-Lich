@@ -7,7 +7,7 @@ namespace LittleLich.Reworked.Editor
 {
     internal static class RemakeUiSkin
     {
-        internal const string Art = ReworkArenaBuilder.Root + "/UI/Art";
+        internal const string Art = ReworkArenaBuilder.Root + "/GFX/Sprites/UI/Interface";
         const string FontPath = ReworkArenaBuilder.Root + "/Fonts/";
         static readonly string[] Frames = { "Panel", "Card", "Button", "Primary", "Equipped", "Selected", "Defeat", "BarTrack" };
 

@@ -1,0 +1,97 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace LittleLich.Reworked
+{
+    // A short, stationary impression of the hit area, rasterised at the environment's 16 PPU.
+    // The bright slash stays by the weapon; this faint outer trail communicates its reach.
+    public sealed class PlayerMeleeTrail : MonoBehaviour
+    {
+        const float Pixel=1f/16;
+        static readonly int ColorId=Shader.PropertyToID("_Color");
+        readonly List<Vector3> vertices=new(4096);
+        readonly List<Color32> colors=new(4096);
+        readonly List<int> triangles=new(6144);
+        readonly List<Bounds> blockers=new();
+        MaterialPropertyBlock properties;
+        WeaponVfxPool pool;
+        Mesh mesh;
+        MeshRenderer graphics;
+        float age,lifetime;
+
+        public void Initialize(WeaponVfxPool owner,Material material)
+        {
+            pool=owner;properties=new MaterialPropertyBlock();mesh=new Mesh{name="Pixel melee reach"};mesh.MarkDynamic();
+            GetComponent<MeshFilter>().sharedMesh=mesh;
+            graphics=GetComponent<MeshRenderer>();graphics.sharedMaterial=material;
+        }
+
+        public void Show(ArenaSession session,Vector2 origin,Vector2 facing,float range,float angle,Color tint,bool sweep)
+        {
+            age=0;lifetime=Mathf.Max(.01f,session.Feedback.PlayerSlashSeconds);
+            transform.SetPositionAndRotation(origin,Quaternion.identity);transform.localScale=Vector3.one;
+            graphics.sortingLayerID=0;graphics.sortingOrder=499;
+            RoomVisualSorting.Assign(graphics,session,RoomVisualSorting.Feedback,499);
+            properties.SetColor(ColorId,Color.white);graphics.SetPropertyBlock(properties);
+            vertices.Clear();colors.Clear();triangles.Clear();blockers.Clear();mesh.Clear();
+            facing=facing.sqrMagnitude>.001f?facing.normalized:Vector2.down;
+            float cosine=angle>=360?-1:Mathf.Cos(angle*.5f*Mathf.Deg2Rad);
+            // Match ArenaNavigation.ClearShot, including its clearance around solid walls.
+            // Cull distant bounds once, rather than querying every room collider for every pixel.
+            if(session.Navigation)
+            {
+                foreach(var obstacle in session.Navigation.Obstacles)
+                {
+                    if(!obstacle||!obstacle.enabled)continue;
+                    var bounds=obstacle.bounds;bounds.Expand(.4f);
+                    if(bounds.SqrDistance(origin)<=range*range)blockers.Add(bounds);
+                }
+                var gate=session.Navigation.Gate;
+                if(gate&&gate.enabled&&gate.bounds.SqrDistance(origin)<=range*range)blockers.Add(gate.bounds);
+            }
+            float feather=Mathf.Min(.32f,range*.3f);
+            var edge=Color.Lerp(tint,Color.white,.7f);
+            float opacity=Mathf.Clamp01(session.Feedback.PlayerRangeOpacity)*(sweep?1.1f:1);
+            int minX=Mathf.FloorToInt((origin.x-range)/Pixel),maxX=Mathf.CeilToInt((origin.x+range)/Pixel);
+            int minY=Mathf.FloorToInt((origin.y-range)/Pixel),maxY=Mathf.CeilToInt((origin.y+range)/Pixel);
+            for(int y=minY;y<maxY;y++)for(int x=minX;x<maxX;x++)
+            {
+                var point=new Vector2((x+.5f)*Pixel,(y+.5f)*Pixel);
+                var delta=point-origin;float distance=delta.magnitude,inset=range-distance;
+                if(distance<=0||inset<0||inset>feather)continue;
+                float forward=Vector2.Dot(facing,delta/distance);
+                if(forward<cosine-.00001f)continue;
+                var ray=new Ray(origin,delta/distance);bool blocked=false;
+                foreach(var bounds in blockers)
+                    if(bounds.IntersectRay(ray,out float hit)&&hit<distance){blocked=true;break;}
+                if(blocked)continue;
+                // One bright pixel at the true boundary, with a very faint inward brush stroke.
+                float alpha=inset<=Pixel?opacity:opacity*.24f*Mathf.Pow(1-inset/feather,2);
+                alpha*=Mathf.Lerp(.45f,1,Mathf.Sqrt(Mathf.Max(0,forward)));
+                if(alpha<.008f)continue;
+                var color=new Color(edge.r,edge.g,edge.b,alpha);
+                AddPixel(new Vector2(x*Pixel,y*Pixel)-origin,color);
+            }
+            mesh.SetVertices(vertices);mesh.SetColors(colors);mesh.SetTriangles(triangles,0);
+            mesh.RecalculateBounds();
+        }
+
+        void AddPixel(Vector2 corner,Color32 color)
+        {
+            int index=vertices.Count;
+            vertices.Add(corner);vertices.Add(corner+Vector2.right*Pixel);
+            vertices.Add(corner+Vector2.one*Pixel);vertices.Add(corner+Vector2.up*Pixel);
+            for(int i=0;i<4;i++)colors.Add(color);
+            triangles.Add(index);triangles.Add(index+1);triangles.Add(index+2);
+            triangles.Add(index);triangles.Add(index+2);triangles.Add(index+3);
+        }
+
+        void Update()
+        {
+            age+=Time.deltaTime;if(age>=lifetime){pool.Release(this);return;}
+            float t=age/lifetime;
+            properties.SetColor(ColorId,new Color(1,1,1,1-t*t));graphics.SetPropertyBlock(properties);
+        }
+        void OnDestroy(){if(mesh)Destroy(mesh);}
+    }
+}

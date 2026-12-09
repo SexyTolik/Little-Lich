@@ -1,0 +1,244 @@
+PASS test scene initialized
+PASS three assigned sprite frames
+PASS three distinct sprites
+PASS matching sprite rect 0
+PASS matching pivot 0
+PASS pixel art importer settings 0
+PASS matching runtime pixel density 0
+PASS matching sprite rect 1
+PASS matching pivot 1
+PASS pixel art importer settings 1
+PASS matching runtime pixel density 1
+PASS matching sprite rect 2
+PASS matching pivot 2
+PASS pixel art importer settings 2
+PASS matching runtime pixel density 2
+PASS hidden outside wave
+PASS first animation frame on wave start
+PASS assigned animation sprite at frame 0
+PASS stable visual diameter at frame 0
+PASS assigned animation sprite at frame 1
+PASS stable visual diameter at frame 1
+PASS ordered frame progression
+PASS assigned animation sprite at frame 2
+PASS stable visual diameter at frame 2
+PASS assigned animation sprite at frame 3
+PASS stable visual diameter at frame 3
+PASS assigned animation sprite at frame 4
+PASS stable visual diameter at frame 4
+PASS assigned animation sprite at frame 5
+PASS stable visual diameter at frame 5
+PASS assigned animation sprite at frame 6
+PASS stable visual diameter at frame 6
+PASS assigned animation sprite at frame 7
+PASS stable visual diameter at frame 7
+PASS assigned animation sprite at frame 8
+PASS stable visual diameter at frame 8
+PASS ordered frame progression
+PASS assigned animation sprite at frame 9
+PASS stable visual diameter at frame 9
+PASS assigned animation sprite at frame 10
+PASS stable visual diameter at frame 10
+PASS assigned animation sprite at frame 11
+PASS stable visual diameter at frame 11
+PASS assigned animation sprite at frame 12
+PASS stable visual diameter at frame 12
+PASS assigned animation sprite at frame 13
+PASS stable visual diameter at frame 13
+PASS assigned animation sprite at frame 14
+PASS stable visual diameter at frame 14
+PASS assigned animation sprite at frame 15
+PASS stable visual diameter at frame 15
+PASS assigned animation sprite at frame 16
+PASS stable visual diameter at frame 16
+PASS ordered frame progression
+PASS assigned animation sprite at frame 17
+PASS stable visual diameter at frame 17
+PASS assigned animation sprite at frame 18
+PASS stable visual diameter at frame 18
+PASS assigned animation sprite at frame 19
+PASS stable visual diameter at frame 19
+PASS assigned animation sprite at frame 20
+PASS stable visual diameter at frame 20
+PASS assigned animation sprite at frame 21
+PASS stable visual diameter at frame 21
+PASS assigned animation sprite at frame 22
+PASS stable visual diameter at frame 22
+PASS assigned animation sprite at frame 23
+PASS stable visual diameter at frame 23
+PASS assigned animation sprite at frame 24
+PASS stable visual diameter at frame 24
+PASS ordered frame progression
+PASS assigned animation sprite at frame 25
+PASS stable visual diameter at frame 25
+PASS assigned animation sprite at frame 26
+PASS stable visual diameter at frame 26
+PASS assigned animation sprite at frame 27
+PASS stable visual diameter at frame 27
+PASS assigned animation sprite at frame 28
+PASS stable visual diameter at frame 28
+PASS assigned animation sprite at frame 29
+PASS stable visual diameter at frame 29
+PASS assigned animation sprite at frame 30
+PASS stable visual diameter at frame 30
+PASS assigned animation sprite at frame 31
+PASS stable visual diameter at frame 31
+PASS ordered frame progression
+PASS assigned animation sprite at frame 32
+PASS stable visual diameter at frame 32
+PASS assigned animation sprite at frame 33
+PASS stable visual diameter at frame 33
+PASS assigned animation sprite at frame 34
+PASS stable visual diameter at frame 34
+PASS assigned animation sprite at frame 35
+PASS stable visual diameter at frame 35
+PASS assigned animation sprite at frame 36
+PASS stable visual diameter at frame 36
+PASS assigned animation sprite at frame 37
+PASS stable visual diameter at frame 37
+PASS ordered frame progression
+PASS assigned animation sprite at frame 38
+PASS stable visual diameter at frame 38
+PASS assigned animation sprite at frame 39
+PASS stable visual diameter at frame 39
+PASS assigned animation sprite at frame 40
+PASS stable visual diameter at frame 40
+PASS ordered frame progression
+PASS assigned animation sprite at frame 41
+PASS stable visual diameter at frame 41
+PASS assigned animation sprite at frame 42
+PASS stable visual diameter at frame 42
+PASS ordered frame progression
+PASS assigned animation sprite at frame 43
+PASS stable visual diameter at frame 43
+PASS assigned animation sprite at frame 44
+PASS stable visual diameter at frame 44
+PASS assigned animation sprite at frame 45
+PASS stable visual diameter at frame 45
+PASS assigned animation sprite at frame 46
+PASS stable visual diameter at frame 46
+PASS ordered frame progression
+PASS assigned animation sprite at frame 47
+PASS stable visual diameter at frame 47
+PASS assigned animation sprite at frame 48
+PASS stable visual diameter at frame 48
+PASS assigned animation sprite at frame 49
+PASS stable visual diameter at frame 49
+PASS assigned animation sprite at frame 50
+PASS stable visual diameter at frame 50
+PASS assigned animation sprite at frame 51
+PASS stable visual diameter at frame 51
+PASS assigned animation sprite at frame 52
+PASS stable visual diameter at frame 52
+PASS ordered frame progression
+PASS assigned animation sprite at frame 53
+PASS stable visual diameter at frame 53
+PASS assigned animation sprite at frame 54
+PASS stable visual diameter at frame 54
+PASS assigned animation sprite at frame 55
+PASS stable visual diameter at frame 55
+PASS assigned animation sprite at frame 56
+PASS stable visual diameter at frame 56
+PASS ordered frame progression
+PASS assigned animation sprite at frame 57
+PASS stable visual diameter at frame 57
+PASS assigned animation sprite at frame 58
+PASS stable visual diameter at frame 58
+PASS assigned animation sprite at frame 59
+PASS stable visual diameter at frame 59
+PASS assigned animation sprite at frame 60
+PASS stable visual diameter at frame 60
+PASS ordered frame progression
+PASS assigned animation sprite at frame 61
+PASS stable visual diameter at frame 61
+PASS assigned animation sprite at frame 62
+PASS stable visual diameter at frame 62
+PASS assigned animation sprite at frame 63
+PASS stable visual diameter at frame 63
+PASS assigned animation sprite at frame 64
+PASS stable visual diameter at frame 64
+PASS assigned animation sprite at frame 65
+PASS stable visual diameter at frame 65
+PASS assigned animation sprite at frame 66
+PASS stable visual diameter at frame 66
+PASS assigned animation sprite at frame 67
+PASS stable visual diameter at frame 67
+PASS assigned animation sprite at frame 68
+PASS stable visual diameter at frame 68
+PASS ordered frame progression
+PASS assigned animation sprite at frame 69
+PASS stable visual diameter at frame 69
+PASS assigned animation sprite at frame 70
+PASS stable visual diameter at frame 70
+PASS assigned animation sprite at frame 71
+PASS stable visual diameter at frame 71
+PASS assigned animation sprite at frame 72
+PASS stable visual diameter at frame 72
+PASS assigned animation sprite at frame 73
+PASS stable visual diameter at frame 73
+PASS assigned animation sprite at frame 74
+PASS stable visual diameter at frame 74
+PASS assigned animation sprite at frame 75
+PASS stable visual diameter at frame 75
+PASS ordered frame progression
+PASS assigned animation sprite at frame 76
+PASS stable visual diameter at frame 76
+PASS assigned animation sprite at frame 77
+PASS stable visual diameter at frame 77
+PASS ordered frame progression
+PASS assigned animation sprite at frame 78
+PASS stable visual diameter at frame 78
+PASS assigned animation sprite at frame 79
+PASS stable visual diameter at frame 79
+PASS assigned animation sprite at frame 80
+PASS stable visual diameter at frame 80
+PASS assigned animation sprite at frame 81
+PASS stable visual diameter at frame 81
+PASS assigned animation sprite at frame 82
+PASS stable visual diameter at frame 82
+PASS assigned animation sprite at frame 83
+PASS stable visual diameter at frame 83
+PASS ordered frame progression
+PASS assigned animation sprite at frame 84
+PASS stable visual diameter at frame 84
+PASS assigned animation sprite at frame 85
+PASS stable visual diameter at frame 85
+PASS assigned animation sprite at frame 86
+PASS stable visual diameter at frame 86
+PASS assigned animation sprite at frame 87
+PASS stable visual diameter at frame 87
+PASS assigned animation sprite at frame 88
+PASS stable visual diameter at frame 88
+PASS assigned animation sprite at frame 89
+PASS stable visual diameter at frame 89
+PASS assigned animation sprite at frame 90
+PASS stable visual diameter at frame 90
+PASS assigned animation sprite at frame 91
+PASS stable visual diameter at frame 91
+PASS assigned animation sprite at frame 92
+PASS stable visual diameter at frame 92
+PASS assigned animation sprite at frame 93
+PASS stable visual diameter at frame 93
+PASS assigned animation sprite at frame 94
+PASS stable visual diameter at frame 94
+PASS ordered frame progression
+PASS assigned animation sprite at frame 95
+PASS stable visual diameter at frame 95
+PASS assigned animation sprite at frame 96
+PASS stable visual diameter at frame 96
+PASS assigned animation sprite at frame 97
+PASS stable visual diameter at frame 97
+PASS assigned animation sprite at frame 98
+PASS stable visual diameter at frame 98
+PASS assigned animation sprite at frame 99
+PASS stable visual diameter at frame 99
+PASS all three frames loop
+PASS pause freezes sprite and movement
+PASS cloud hidden when wave stops
+PASS animation resets on next wave
+PASS pooled cloud starts from frame zero
+PASS no runtime errors
+SUCCESS: 240 checks
+Runtime errors: 0
+
+Profile unchanged after exit: True

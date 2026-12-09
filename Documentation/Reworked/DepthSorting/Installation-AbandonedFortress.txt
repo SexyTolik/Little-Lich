@@ -1,0 +1,8 @@
+01 Ground base: Ground / 0 / Individual
+02 Terrain and water: Ground / 30 / Individual
+03 Paths and paving: Ground / 50 / Individual
+04 Walls and buildings: World / 0 / Individual
+05 Objects and planting: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+Tile composition hash unchanged: 7C17ACD3D7546D4471BEBF5D3DD3983EB7F1100036976E4F3B62BE4E244E0CBF
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

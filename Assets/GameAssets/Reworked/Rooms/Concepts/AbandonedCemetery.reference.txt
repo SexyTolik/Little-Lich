@@ -1,0 +1,4 @@
+Accepted user-authored visual reference: AbandonedCemetery.
+Do not regenerate this prefab, its palette, or reset its tile colors/transforms.
+Reference: Documentation/Reworked/RoomVisuals/AcceptedReference/README.md
+Further manual editing remains supported.

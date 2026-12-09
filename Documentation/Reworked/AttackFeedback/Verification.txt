@@ -1,0 +1,180 @@
+PASS lab ready
+PASS actual damage Player
+PASS local stagger starts Player
+PASS white flash starts immediately Player
+PASS flash isolated from other units Player
+PASS animation held during stagger Player
+Pulse Player: white -> red -> normal in 0,519s
+PASS single white-red pulse completes Player
+PASS stagger ends Player
+PASS animation speed restored Player
+PASS actual damage VillagerData(Clone)
+PASS local stagger starts VillagerData(Clone)
+PASS white flash starts immediately VillagerData(Clone)
+PASS flash isolated from other units VillagerData(Clone)
+PASS animation held during stagger VillagerData(Clone)
+PASS overlapping hit does not restart white flashing
+Pulse VillagerData(Clone): white -> red -> normal in 0,135s
+PASS single white-red pulse completes VillagerData(Clone)
+PASS stagger ends VillagerData(Clone)
+PASS animation speed restored VillagerData(Clone)
+PASS actual damage MinerData(Clone)
+PASS local stagger starts MinerData(Clone)
+PASS white flash starts immediately MinerData(Clone)
+PASS flash isolated from other units MinerData(Clone)
+PASS animation held during stagger MinerData(Clone)
+Pulse MinerData(Clone): white -> red -> normal in 0,135s
+PASS single white-red pulse completes MinerData(Clone)
+PASS stagger ends MinerData(Clone)
+PASS animation speed restored MinerData(Clone)
+PASS actual damage ArcherData(Clone)
+PASS local stagger starts ArcherData(Clone)
+PASS white flash starts immediately ArcherData(Clone)
+PASS flash isolated from other units ArcherData(Clone)
+PASS animation held during stagger ArcherData(Clone)
+Pulse ArcherData(Clone): white -> red -> normal in 0,129s
+PASS single white-red pulse completes ArcherData(Clone)
+PASS stagger ends ArcherData(Clone)
+PASS animation speed restored ArcherData(Clone)
+PASS actual damage KnightData(Clone)
+PASS local stagger starts KnightData(Clone)
+PASS white flash starts immediately KnightData(Clone)
+PASS flash isolated from other units KnightData(Clone)
+PASS animation held during stagger KnightData(Clone)
+Pulse KnightData(Clone): white -> red -> normal in 0,142s
+PASS single white-red pulse completes KnightData(Clone)
+PASS stagger ends KnightData(Clone)
+PASS animation speed restored KnightData(Clone)
+PASS actual damage Brigadier(Clone)
+PASS local stagger starts Brigadier(Clone)
+PASS white flash starts immediately Brigadier(Clone)
+PASS flash isolated from other units Brigadier(Clone)
+PASS animation held during stagger Brigadier(Clone)
+Pulse Brigadier(Clone): white -> red -> normal in 0,140s
+PASS single white-red pulse completes Brigadier(Clone)
+PASS stagger ends Brigadier(Clone)
+PASS animation speed restored Brigadier(Clone)
+PASS actual damage MageBlu(Clone)
+PASS local stagger starts MageBlu(Clone)
+PASS white flash starts immediately MageBlu(Clone)
+PASS flash isolated from other units MageBlu(Clone)
+PASS animation held during stagger MageBlu(Clone)
+Pulse MageBlu(Clone): white -> red -> normal in 0,134s
+PASS single white-red pulse completes MageBlu(Clone)
+PASS stagger ends MageBlu(Clone)
+PASS animation speed restored MageBlu(Clone)
+PASS actual damage CoolArcher(Clone)
+PASS local stagger starts CoolArcher(Clone)
+PASS white flash starts immediately CoolArcher(Clone)
+PASS flash isolated from other units CoolArcher(Clone)
+PASS animation held during stagger CoolArcher(Clone)
+Pulse CoolArcher(Clone): white -> red -> normal in 0,127s
+PASS single white-red pulse completes CoolArcher(Clone)
+PASS stagger ends CoolArcher(Clone)
+PASS animation speed restored CoolArcher(Clone)
+PASS actual damage MageRed(Clone)
+PASS local stagger starts MageRed(Clone)
+PASS white flash starts immediately MageRed(Clone)
+PASS flash isolated from other units MageRed(Clone)
+PASS animation held during stagger MageRed(Clone)
+Pulse MageRed(Clone): white -> red -> normal in 0,130s
+PASS single white-red pulse completes MageRed(Clone)
+PASS stagger ends MageRed(Clone)
+PASS animation speed restored MageRed(Clone)
+PASS actual damage ZombieData(Clone)
+PASS local stagger starts ZombieData(Clone)
+PASS white flash starts immediately ZombieData(Clone)
+PASS flash isolated from other units ZombieData(Clone)
+PASS animation held during stagger ZombieData(Clone)
+Pulse ZombieData(Clone): white -> red -> normal in 0,127s
+PASS single white-red pulse completes ZombieData(Clone)
+PASS stagger ends ZombieData(Clone)
+PASS animation speed restored ZombieData(Clone)
+PASS actual damage SceletonData(Clone)
+PASS local stagger starts SceletonData(Clone)
+PASS white flash starts immediately SceletonData(Clone)
+PASS flash isolated from other units SceletonData(Clone)
+PASS animation held during stagger SceletonData(Clone)
+Pulse SceletonData(Clone): white -> red -> normal in 0,136s
+PASS single white-red pulse completes SceletonData(Clone)
+PASS stagger ends SceletonData(Clone)
+PASS animation speed restored SceletonData(Clone)
+PASS actual damage GhoulData(Clone)
+PASS local stagger starts GhoulData(Clone)
+PASS white flash starts immediately GhoulData(Clone)
+PASS flash isolated from other units GhoulData(Clone)
+PASS animation held during stagger GhoulData(Clone)
+Pulse GhoulData(Clone): white -> red -> normal in 0,129s
+PASS single white-red pulse completes GhoulData(Clone)
+PASS stagger ends GhoulData(Clone)
+PASS animation speed restored GhoulData(Clone)
+PASS actual damage Boomer(Clone)
+PASS local stagger starts Boomer(Clone)
+PASS white flash starts immediately Boomer(Clone)
+PASS flash isolated from other units Boomer(Clone)
+PASS animation held during stagger Boomer(Clone)
+Pulse Boomer(Clone): white -> red -> normal in 0,130s
+PASS single white-red pulse completes Boomer(Clone)
+PASS stagger ends Boomer(Clone)
+PASS animation speed restored Boomer(Clone)
+PASS actual damage CoolerSceleton(Clone)
+PASS local stagger starts CoolerSceleton(Clone)
+PASS white flash starts immediately CoolerSceleton(Clone)
+PASS flash isolated from other units CoolerSceleton(Clone)
+PASS animation held during stagger CoolerSceleton(Clone)
+Pulse CoolerSceleton(Clone): white -> red -> normal in 0,136s
+PASS single white-red pulse completes CoolerSceleton(Clone)
+PASS stagger ends CoolerSceleton(Clone)
+PASS animation speed restored CoolerSceleton(Clone)
+PASS actual damage T700(Clone)
+PASS local stagger starts T700(Clone)
+PASS white flash starts immediately T700(Clone)
+PASS flash isolated from other units T700(Clone)
+PASS animation held during stagger T700(Clone)
+Pulse T700(Clone): white -> red -> normal in 0,132s
+PASS single white-red pulse completes T700(Clone)
+PASS stagger ends T700(Clone)
+PASS animation speed restored T700(Clone)
+PASS blocked damage has no stagger or flash
+PASS zero damage has no reaction
+PASS pause preserves the reaction
+PASS reaction finishes after unpause
+PASS revive clears reaction state
+PASS death does not leave frozen animator or tint
+PASS physics input movement stopped during stagger
+PASS casting denied during stagger
+PASS primary attack denied without spending mana during stagger
+PASS movement resumes after stagger
+PASS AI began an attack
+PASS AI attack interrupted by damage
+PASS interrupted AI strike does not land later
+SLASH ArthurSword: max dimension 0,800, old initial size 2,700, damage range 2
+PASS compact melee effect ArthurSword
+PASS short slash returned to pool ArthurSword
+SLASH BloodDagger: max dimension 1,050, old initial size 2,700, damage range 2
+PASS compact melee effect BloodDagger
+PASS short slash returned to pool BloodDagger
+SLASH CrystalShard: max dimension 0,800, old initial size 2,700, damage range 2
+PASS compact melee effect CrystalShard
+PASS short slash returned to pool CrystalShard
+SLASH MetalStaff: max dimension 0,800, old initial size 2,700, damage range 2
+PASS compact melee effect MetalStaff
+PASS short slash returned to pool MetalStaff
+SLASH RuneSword: max dimension 0,800, old initial size 2,700, damage range 2
+PASS compact melee effect RuneSword
+PASS short slash returned to pool RuneSword
+SLASH ScaryStaff: max dimension 0,800, old initial size 2,700, damage range 2
+PASS compact melee effect ScaryStaff
+PASS short slash returned to pool ScaryStaff
+SLASH StoneSword: max dimension 0,800, old initial size 2,700, damage range 2
+PASS compact melee effect StoneSword
+PASS short slash returned to pool StoneSword
+PASS melee weapon catalog exercised
+PASS player sustained attack active
+PASS player sustained attack cancelled by stagger
+PASS no new runtime errors
+SUCCESS: 153 checks
+Runtime errors: 0
+
+Profile unchanged after Play Mode: True
+Protected prefab/scene SHA-256: 23 checked, 0 changed.

@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags:
   - Enemy
   - Joystick
@@ -43,6 +43,23 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Ground
+    uniqueID: 121730080
+    locked: 0
+  - name: GroundDetails
+    uniqueID: 1145524933
+    locked: 0
+  - name: World
+    uniqueID: 2289016244
+    locked: 0
+  - name: Foreground
+    uniqueID: 1339461284
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Feedback
+    uniqueID: 3815379508
+    locked: 0
+  m_RenderingLayers:
+  - Default

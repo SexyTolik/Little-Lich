@@ -1,0 +1,1271 @@
+PASS lab ready
+PASS inside edge hit ArthurSword direction 0
+PASS outside radius and rear safe ArthurSword direction 0
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 0: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 0: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 0: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses ArthurSword direction 0
+PASS stroke returns to pool
+PASS inside edge hit ArthurSword direction 1
+PASS outside radius and rear safe ArthurSword direction 1
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 1: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 1: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 1: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses ArthurSword direction 1
+PASS stroke returns to pool
+PASS inside edge hit ArthurSword direction 2
+PASS outside radius and rear safe ArthurSword direction 2
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 2: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 2: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 2: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses ArthurSword direction 2
+PASS stroke returns to pool
+PASS inside edge hit ArthurSword direction 3
+PASS outside radius and rear safe ArthurSword direction 3
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 3: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 3: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 3: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses ArthurSword direction 3
+PASS stroke returns to pool
+PASS inside edge hit ArthurSword direction 4
+PASS outside radius and rear safe ArthurSword direction 4
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 4: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 4: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 4: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses ArthurSword direction 4
+PASS stroke returns to pool
+PASS inside edge hit ArthurSword direction 5
+PASS outside radius and rear safe ArthurSword direction 5
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 5: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 5: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 5: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses ArthurSword direction 5
+PASS stroke returns to pool
+PASS inside edge hit ArthurSword direction 6
+PASS outside radius and rear safe ArthurSword direction 6
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 6: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 6: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 6: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses ArthurSword direction 6
+PASS stroke returns to pool
+PASS inside edge hit ArthurSword direction 7
+PASS outside radius and rear safe ArthurSword direction 7
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 7: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 7: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ArthurSword, direction 7: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses ArthurSword direction 7
+PASS stroke returns to pool
+PASS inside edge hit BloodDagger direction 0
+PASS outside radius and rear safe BloodDagger direction 0
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 0: Melee brush stroke 0, 288 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 0: Melee brush stroke 1, 452 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 0: Melee brush stroke 2, 387 pixels
+PASS three distinct animated poses BloodDagger direction 0
+PASS stroke returns to pool
+PASS inside edge hit BloodDagger direction 1
+PASS outside radius and rear safe BloodDagger direction 1
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 1: Melee brush stroke 0, 290 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 1: Melee brush stroke 1, 449 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 1: Melee brush stroke 2, 389 pixels
+PASS three distinct animated poses BloodDagger direction 1
+PASS stroke returns to pool
+PASS inside edge hit BloodDagger direction 2
+PASS outside radius and rear safe BloodDagger direction 2
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 2: Melee brush stroke 0, 288 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 2: Melee brush stroke 1, 452 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 2: Melee brush stroke 2, 387 pixels
+PASS three distinct animated poses BloodDagger direction 2
+PASS stroke returns to pool
+PASS inside edge hit BloodDagger direction 3
+PASS outside radius and rear safe BloodDagger direction 3
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 3: Melee brush stroke 0, 290 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 3: Melee brush stroke 1, 449 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 3: Melee brush stroke 2, 389 pixels
+PASS three distinct animated poses BloodDagger direction 3
+PASS stroke returns to pool
+PASS inside edge hit BloodDagger direction 4
+PASS outside radius and rear safe BloodDagger direction 4
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 4: Melee brush stroke 0, 288 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 4: Melee brush stroke 1, 452 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 4: Melee brush stroke 2, 387 pixels
+PASS three distinct animated poses BloodDagger direction 4
+PASS stroke returns to pool
+PASS inside edge hit BloodDagger direction 5
+PASS outside radius and rear safe BloodDagger direction 5
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 5: Melee brush stroke 0, 290 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 5: Melee brush stroke 1, 449 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 5: Melee brush stroke 2, 389 pixels
+PASS three distinct animated poses BloodDagger direction 5
+PASS stroke returns to pool
+PASS inside edge hit BloodDagger direction 6
+PASS outside radius and rear safe BloodDagger direction 6
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 6: Melee brush stroke 0, 288 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 6: Melee brush stroke 1, 452 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 6: Melee brush stroke 2, 387 pixels
+PASS three distinct animated poses BloodDagger direction 6
+PASS stroke returns to pool
+PASS inside edge hit BloodDagger direction 7
+PASS outside radius and rear safe BloodDagger direction 7
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 7: Melee brush stroke 0, 290 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 7: Melee brush stroke 1, 449 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE BloodDagger, direction 7: Melee brush stroke 2, 389 pixels
+PASS three distinct animated poses BloodDagger direction 7
+PASS stroke returns to pool
+PASS inside edge hit CrystalShard direction 0
+PASS outside radius and rear safe CrystalShard direction 0
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 0: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 0: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 0: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses CrystalShard direction 0
+PASS stroke returns to pool
+PASS inside edge hit CrystalShard direction 1
+PASS outside radius and rear safe CrystalShard direction 1
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 1: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 1: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 1: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses CrystalShard direction 1
+PASS stroke returns to pool
+PASS inside edge hit CrystalShard direction 2
+PASS outside radius and rear safe CrystalShard direction 2
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 2: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 2: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 2: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses CrystalShard direction 2
+PASS stroke returns to pool
+PASS inside edge hit CrystalShard direction 3
+PASS outside radius and rear safe CrystalShard direction 3
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 3: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 3: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 3: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses CrystalShard direction 3
+PASS stroke returns to pool
+PASS inside edge hit CrystalShard direction 4
+PASS outside radius and rear safe CrystalShard direction 4
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 4: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 4: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 4: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses CrystalShard direction 4
+PASS stroke returns to pool
+PASS inside edge hit CrystalShard direction 5
+PASS outside radius and rear safe CrystalShard direction 5
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 5: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 5: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 5: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses CrystalShard direction 5
+PASS stroke returns to pool
+PASS inside edge hit CrystalShard direction 6
+PASS outside radius and rear safe CrystalShard direction 6
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 6: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 6: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 6: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses CrystalShard direction 6
+PASS stroke returns to pool
+PASS inside edge hit CrystalShard direction 7
+PASS outside radius and rear safe CrystalShard direction 7
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 7: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 7: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE CrystalShard, direction 7: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses CrystalShard direction 7
+PASS stroke returns to pool
+PASS inside edge hit MetalStaff direction 0
+PASS outside radius and rear safe MetalStaff direction 0
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 0: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 0: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 0: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses MetalStaff direction 0
+PASS stroke returns to pool
+PASS inside edge hit MetalStaff direction 1
+PASS outside radius and rear safe MetalStaff direction 1
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 1: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 1: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 1: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses MetalStaff direction 1
+PASS stroke returns to pool
+PASS inside edge hit MetalStaff direction 2
+PASS outside radius and rear safe MetalStaff direction 2
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 2: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 2: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 2: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses MetalStaff direction 2
+PASS stroke returns to pool
+PASS inside edge hit MetalStaff direction 3
+PASS outside radius and rear safe MetalStaff direction 3
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 3: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 3: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 3: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses MetalStaff direction 3
+PASS stroke returns to pool
+PASS inside edge hit MetalStaff direction 4
+PASS outside radius and rear safe MetalStaff direction 4
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 4: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 4: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 4: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses MetalStaff direction 4
+PASS stroke returns to pool
+PASS inside edge hit MetalStaff direction 5
+PASS outside radius and rear safe MetalStaff direction 5
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 5: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 5: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 5: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses MetalStaff direction 5
+PASS stroke returns to pool
+PASS inside edge hit MetalStaff direction 6
+PASS outside radius and rear safe MetalStaff direction 6
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 6: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 6: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 6: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses MetalStaff direction 6
+PASS stroke returns to pool
+PASS inside edge hit MetalStaff direction 7
+PASS outside radius and rear safe MetalStaff direction 7
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 7: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 7: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE MetalStaff, direction 7: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses MetalStaff direction 7
+PASS stroke returns to pool
+PASS inside edge hit RuneSword direction 0
+PASS outside radius and rear safe RuneSword direction 0
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 0: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 0: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 0: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses RuneSword direction 0
+PASS stroke returns to pool
+PASS inside edge hit RuneSword direction 1
+PASS outside radius and rear safe RuneSword direction 1
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 1: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 1: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 1: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses RuneSword direction 1
+PASS stroke returns to pool
+PASS inside edge hit RuneSword direction 2
+PASS outside radius and rear safe RuneSword direction 2
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 2: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 2: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 2: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses RuneSword direction 2
+PASS stroke returns to pool
+PASS inside edge hit RuneSword direction 3
+PASS outside radius and rear safe RuneSword direction 3
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 3: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 3: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 3: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses RuneSword direction 3
+PASS stroke returns to pool
+PASS inside edge hit RuneSword direction 4
+PASS outside radius and rear safe RuneSword direction 4
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 4: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 4: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 4: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses RuneSword direction 4
+PASS stroke returns to pool
+PASS inside edge hit RuneSword direction 5
+PASS outside radius and rear safe RuneSword direction 5
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 5: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 5: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 5: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses RuneSword direction 5
+PASS stroke returns to pool
+PASS inside edge hit RuneSword direction 6
+PASS outside radius and rear safe RuneSword direction 6
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 6: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 6: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 6: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses RuneSword direction 6
+PASS stroke returns to pool
+PASS inside edge hit RuneSword direction 7
+PASS outside radius and rear safe RuneSword direction 7
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 7: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 7: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE RuneSword, direction 7: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses RuneSword direction 7
+PASS stroke returns to pool
+PASS inside edge hit ScaryStaff direction 0
+PASS outside radius and rear safe ScaryStaff direction 0
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 0: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 0: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 0: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses ScaryStaff direction 0
+PASS stroke returns to pool
+PASS inside edge hit ScaryStaff direction 1
+PASS outside radius and rear safe ScaryStaff direction 1
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 1: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 1: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 1: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses ScaryStaff direction 1
+PASS stroke returns to pool
+PASS inside edge hit ScaryStaff direction 2
+PASS outside radius and rear safe ScaryStaff direction 2
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 2: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 2: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 2: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses ScaryStaff direction 2
+PASS stroke returns to pool
+PASS inside edge hit ScaryStaff direction 3
+PASS outside radius and rear safe ScaryStaff direction 3
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 3: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 3: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 3: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses ScaryStaff direction 3
+PASS stroke returns to pool
+PASS inside edge hit ScaryStaff direction 4
+PASS outside radius and rear safe ScaryStaff direction 4
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 4: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 4: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 4: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses ScaryStaff direction 4
+PASS stroke returns to pool
+PASS inside edge hit ScaryStaff direction 5
+PASS outside radius and rear safe ScaryStaff direction 5
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 5: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 5: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 5: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses ScaryStaff direction 5
+PASS stroke returns to pool
+PASS inside edge hit ScaryStaff direction 6
+PASS outside radius and rear safe ScaryStaff direction 6
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 6: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 6: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 6: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses ScaryStaff direction 6
+PASS stroke returns to pool
+PASS inside edge hit ScaryStaff direction 7
+PASS outside radius and rear safe ScaryStaff direction 7
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 7: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 7: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE ScaryStaff, direction 7: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses ScaryStaff direction 7
+PASS stroke returns to pool
+PASS inside edge hit StoneSword direction 0
+PASS outside radius and rear safe StoneSword direction 0
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 0: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 0: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 0: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses StoneSword direction 0
+PASS stroke returns to pool
+PASS inside edge hit StoneSword direction 1
+PASS outside radius and rear safe StoneSword direction 1
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 1: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 1: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 1: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses StoneSword direction 1
+PASS stroke returns to pool
+PASS inside edge hit StoneSword direction 2
+PASS outside radius and rear safe StoneSword direction 2
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 2: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 2: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 2: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses StoneSword direction 2
+PASS stroke returns to pool
+PASS inside edge hit StoneSword direction 3
+PASS outside radius and rear safe StoneSword direction 3
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 3: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 3: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 3: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses StoneSword direction 3
+PASS stroke returns to pool
+PASS inside edge hit StoneSword direction 4
+PASS outside radius and rear safe StoneSword direction 4
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 4: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 4: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 4: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses StoneSword direction 4
+PASS stroke returns to pool
+PASS inside edge hit StoneSword direction 5
+PASS outside radius and rear safe StoneSword direction 5
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 5: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 5: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 5: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses StoneSword direction 5
+PASS stroke returns to pool
+PASS inside edge hit StoneSword direction 6
+PASS outside radius and rear safe StoneSword direction 6
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 6: Melee brush stroke 0, 243 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 6: Melee brush stroke 1, 379 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 6: Melee brush stroke 2, 326 pixels
+PASS three distinct animated poses StoneSword direction 6
+PASS stroke returns to pool
+PASS inside edge hit StoneSword direction 7
+PASS outside radius and rear safe StoneSword direction 7
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 7: Melee brush stroke 0, 251 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 7: Melee brush stroke 1, 372 pixels
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+POSE StoneSword, direction 7: Melee brush stroke 2, 325 pixels
+PASS three distinct animated poses StoneSword direction 7
+PASS stroke returns to pool
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+PASS stroke stays at hit origin while player moves
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+PASS stroke stays at hit origin while player moves
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+PASS stroke stays at hit origin while player moves
+PASS visible painted stroke
+PASS painted leading edge reaches attack radius
+PASS stroke has ink, shade, body and light
+PASS correct effect sorting
+PASS stroke stays at hit origin while player moves
+PASS pause freezes pose and fade
+PASS three cached mesh resources
+PASS pooled stroke reused 0
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 1
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 2
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 3
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 4
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 5
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 6
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 7
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 8
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS pooled stroke reused 9
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS cached mesh reused
+PASS room cleanup removes cached and active strokes
+PASS all painted pixels clipped by obstruction
+PASS all painted pixels clipped by obstruction
+PASS all painted pixels clipped by obstruction
+PASS all three poses respect obstruction
+PASS stroke works after loading AbandonedCemetery
+PASS stroke works after loading AbandonedFortress
+PASS stroke works after loading AncientNecropolis
+PASS stroke works after loading CorruptedFields
+PASS stroke works after loading CursedSwamp
+PASS stroke works after loading DefiledTemple
+PASS stroke works after loading DesecratedCemetery
+PASS stroke works after loading InfectedFields
+PASS stroke works after loading OldQuarry
+PASS stroke works after loading OvergrownRuins
+PASS stroke works after loading RitualCircle
+PASS stroke works after loading RuinedManor
+PASS stroke works after loading SanctuaryRuins
+PASS no new runtime errors
+SUCCESS: 1098 checks
+Runtime errors: 0
+
+Profile unchanged after Play Mode: True
+Protected room/scene/weapon assets SHA-256: 71 checked, 0 changed.

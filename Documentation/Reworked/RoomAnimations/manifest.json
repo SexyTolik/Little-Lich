@@ -1,0 +1,134 @@
+{
+    "Entries": [
+        {
+            "Key": "00_CemFlame",
+            "Kind": "Fire",
+            "Texture": "Assets/GameAssets/Reworked/GFX/Sprites/Environment/AbandonedCemetery/Cemetery.png",
+            "Rect": {
+                "serializedVersion": "2",
+                "x": 8.0,
+                "y": 9.0,
+                "width": 17.0,
+                "height": 28.0
+            },
+            "Pivot": {
+                "x": 8.5,
+                "y": 0.0
+            },
+            "Ppu": 16.0,
+            "Tiles": [
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/CemFlame_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/DcFlame_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/FortBrazier_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/NecFlame_1x1.asset"
+            ]
+        },
+        {
+            "Key": "01_CfBadWheat",
+            "Kind": "Wheat",
+            "Texture": "Assets/GameAssets/Reworked/GFX/Sprites/Environment/CorruptedFields/Fields.png",
+            "Rect": {
+                "serializedVersion": "2",
+                "x": 67.0,
+                "y": 68.0,
+                "width": 20.0,
+                "height": 29.0
+            },
+            "Pivot": {
+                "x": 10.0,
+                "y": 0.0
+            },
+            "Ppu": 16.0,
+            "Tiles": [
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/CfBadWheat_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/IfBadWheat_1x1.asset"
+            ]
+        },
+        {
+            "Key": "02_CfWheat",
+            "Kind": "Wheat",
+            "Texture": "Assets/GameAssets/Reworked/GFX/Sprites/Environment/CorruptedFields/Fields.png",
+            "Rect": {
+                "serializedVersion": "2",
+                "x": 11.0,
+                "y": 68.0,
+                "width": 18.0,
+                "height": 31.0
+            },
+            "Pivot": {
+                "x": 9.0,
+                "y": 0.0
+            },
+            "Ppu": 16.0,
+            "Tiles": [
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/CfWheat_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/IfWheat_1x1.asset"
+            ]
+        },
+        {
+            "Key": "03_DtBrazier",
+            "Kind": "Fire",
+            "Texture": "Assets/GameAssets/Reworked/GFX/Sprites/Environment/DefiledTemple/Temple.png",
+            "Rect": {
+                "serializedVersion": "2",
+                "x": 9.0,
+                "y": 13.0,
+                "width": 13.0,
+                "height": 27.0
+            },
+            "Pivot": {
+                "x": 6.5,
+                "y": 0.0
+            },
+            "Ppu": 16.0,
+            "Tiles": [
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/DtBrazier_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/RcBrazier_1x1.asset"
+            ]
+        },
+        {
+            "Key": "04_NecAmberBrazier",
+            "Kind": "Fire",
+            "Texture": "Assets/GameAssets/Reworked/GFX/Sprites/Environment/AncientNecropolis/Necropolis.png",
+            "Rect": {
+                "serializedVersion": "2",
+                "x": 88.0,
+                "y": 15.0,
+                "width": 15.0,
+                "height": 25.0
+            },
+            "Pivot": {
+                "x": 7.5,
+                "y": 0.0
+            },
+            "Ppu": 16.0,
+            "Tiles": [
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/DtAmber_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/NecAmberBrazier_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/RmTorch_1x1.asset"
+            ]
+        },
+        {
+            "Key": "05_SwReeds",
+            "Kind": "Reeds",
+            "Texture": "Assets/GameAssets/Reworked/GFX/Sprites/Environment/CursedSwamp/Swamp.png",
+            "Rect": {
+                "serializedVersion": "2",
+                "x": 5.0,
+                "y": 72.0,
+                "width": 23.0,
+                "height": 34.0
+            },
+            "Pivot": {
+                "x": 11.5,
+                "y": 0.0
+            },
+            "Ppu": 16.0,
+            "Tiles": [
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/RmReeds_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/SrReeds_1x1.asset",
+                "Assets/GameAssets/Reworked/Tileset/RoomTiles/SwReeds_1x1.asset"
+            ]
+        }
+    ]
+}

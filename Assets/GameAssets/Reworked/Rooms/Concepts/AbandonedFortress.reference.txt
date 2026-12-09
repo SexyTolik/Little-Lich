@@ -1,0 +1,3 @@
+User manually refined AbandonedFortress and moved on to AncientNecropolis on 2026-12-01.
+Preserve this final user-authored room and its palette during automatic authoring.
+The primary art reference remains AbandonedCemetery.

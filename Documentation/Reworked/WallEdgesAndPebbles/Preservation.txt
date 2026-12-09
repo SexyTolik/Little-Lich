@@ -1,0 +1,15 @@
+AbandonedCemetery: removed 8; changed remaining colliders 0
+AbandonedFortress: removed 27; changed remaining colliders 0
+AncientNecropolis: removed 6; changed remaining colliders 0
+CorruptedFields: removed 0; changed remaining colliders 0
+CursedSwamp: removed 0; changed remaining colliders 0
+DefiledTemple: removed 6; changed remaining colliders 0
+DesecratedCemetery: removed 6; changed remaining colliders 0
+InfectedFields: removed 0; changed remaining colliders 0
+OldQuarry: removed 25; changed remaining colliders 0
+OvergrownRuins: removed 13; changed remaining colliders 0
+RitualCircle: removed 12; changed remaining colliders 0
+RuinedManor: removed 0; changed remaining colliders 0
+SanctuaryRuins: removed 0; changed remaining colliders 0
+Total removed 103; changed remaining 0
+Changed scenes: 0

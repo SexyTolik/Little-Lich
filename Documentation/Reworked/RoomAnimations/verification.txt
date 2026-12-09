@@ -1,0 +1,227 @@
+RESULT PASS checks=213 errors=0
+PASS AbandonedCemetery | three imported frames: CemFlame_1x1
+PASS AbandonedCemetery | three imported frames: CemFlame_1x1
+PASS AbandonedCemetery | three imported frames: CemFlame_1x1
+PASS AbandonedCemetery | three imported frames: CemFlame_1x1
+PASS AbandonedCemetery | three imported frames: CemFlame_1x1
+PASS AbandonedCemetery | three imported frames: CemFlame_1x1
+PASS AbandonedCemetery | three imported frames: CemFlame_1x1
+PASS AbandonedCemetery | three imported frames: CemFlame_1x1
+PASS AbandonedCemetery | engine played frames 0,1,2: CemFlame_1x1 (-1,0,1,2)
+PASS AbandonedCemetery | animation pauses with game time
+ROOM AbandonedCemetery animated tile types=1
+PASS AbandonedFortress | three imported frames: FortBrazier_1x1
+PASS AbandonedFortress | three imported frames: FortBrazier_1x1
+PASS AbandonedFortress | three imported frames: FortBrazier_1x1
+PASS AbandonedFortress | three imported frames: FortBrazier_1x1
+PASS AbandonedFortress | engine played frames 0,1,2: FortBrazier_1x1 (1,2,0)
+PASS AbandonedFortress | animation pauses with game time
+ROOM AbandonedFortress animated tile types=1
+PASS AncientNecropolis | three imported frames: NecFlame_1x1
+PASS AncientNecropolis | three imported frames: NecFlame_1x1
+PASS AncientNecropolis | three imported frames: NecAmberBrazier_1x1
+PASS AncientNecropolis | three imported frames: NecAmberBrazier_1x1
+PASS AncientNecropolis | three imported frames: NecFlame_1x1
+PASS AncientNecropolis | three imported frames: NecFlame_1x1
+PASS AncientNecropolis | three imported frames: NecAmberBrazier_1x1
+PASS AncientNecropolis | three imported frames: NecAmberBrazier_1x1
+PASS AncientNecropolis | engine played frames 0,1,2: NecFlame_1x1 (0,1,2)
+PASS AncientNecropolis | engine played frames 0,1,2: NecAmberBrazier_1x1 (0,1,2)
+PASS AncientNecropolis | animation pauses with game time
+ROOM AncientNecropolis animated tile types=2
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfBadWheat_1x1
+PASS CorruptedFields | three imported frames: CfBadWheat_1x1
+PASS CorruptedFields | three imported frames: CfBadWheat_1x1
+PASS CorruptedFields | three imported frames: CfBadWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfBadWheat_1x1
+PASS CorruptedFields | three imported frames: CfBadWheat_1x1
+PASS CorruptedFields | three imported frames: CfBadWheat_1x1
+PASS CorruptedFields | three imported frames: CfBadWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | three imported frames: CfWheat_1x1
+PASS CorruptedFields | engine played frames 0,1,2: CfWheat_1x1 (0,1,2)
+PASS CorruptedFields | engine played frames 0,1,2: CfBadWheat_1x1 (0,1,2)
+PASS CorruptedFields | animation pauses with game time
+ROOM CorruptedFields animated tile types=2
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | three imported frames: SwReeds_1x1
+PASS CursedSwamp | engine played frames 0,1,2: SwReeds_1x1 (0,1,2)
+PASS CursedSwamp | animation pauses with game time
+ROOM CursedSwamp animated tile types=1
+PASS DefiledTemple | three imported frames: DtBrazier_1x1
+PASS DefiledTemple | three imported frames: DtBrazier_1x1
+PASS DefiledTemple | three imported frames: DtBrazier_1x1
+PASS DefiledTemple | three imported frames: DtBrazier_1x1
+PASS DefiledTemple | three imported frames: DtAmber_1x1
+PASS DefiledTemple | three imported frames: DtAmber_1x1
+PASS DefiledTemple | engine played frames 0,1,2: DtBrazier_1x1 (0,1,2)
+PASS DefiledTemple | engine played frames 0,1,2: DtAmber_1x1 (0,1,2)
+PASS DefiledTemple | animation pauses with game time
+ROOM DefiledTemple animated tile types=2
+PASS DesecratedCemetery | three imported frames: DcFlame_1x1
+PASS DesecratedCemetery | three imported frames: DcFlame_1x1
+PASS DesecratedCemetery | engine played frames 0,1,2: DcFlame_1x1 (0,1,2)
+PASS DesecratedCemetery | animation pauses with game time
+ROOM DesecratedCemetery animated tile types=1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | three imported frames: IfBadWheat_1x1
+PASS InfectedFields | engine played frames 0,1,2: IfBadWheat_1x1 (0,1,2)
+PASS InfectedFields | engine played frames 0,1,2: IfWheat_1x1 (0,1,2)
+PASS InfectedFields | animation pauses with game time
+ROOM InfectedFields animated tile types=2
+PASS OldQuarry | animation pauses with game time
+ROOM OldQuarry animated tile types=0
+PASS OvergrownRuins | animation pauses with game time
+ROOM OvergrownRuins animated tile types=0
+PASS RitualCircle | three imported frames: RcBrazier_1x1
+PASS RitualCircle | three imported frames: RcBrazier_1x1
+PASS RitualCircle | three imported frames: RcBrazier_1x1
+PASS RitualCircle | three imported frames: RcBrazier_1x1
+PASS RitualCircle | engine played frames 0,1,2: RcBrazier_1x1 (0,1,2)
+PASS RitualCircle | animation pauses with game time
+ROOM RitualCircle animated tile types=1
+PASS RuinedManor | three imported frames: RmTorch_1x1
+PASS RuinedManor | three imported frames: RmTorch_1x1
+PASS RuinedManor | three imported frames: RmTorch_1x1
+PASS RuinedManor | three imported frames: RmReeds_1x1
+PASS RuinedManor | three imported frames: RmTorch_1x1
+PASS RuinedManor | engine played frames 0,1,2: RmTorch_1x1 (0,1,2)
+PASS RuinedManor | engine played frames 0,1,2: RmReeds_1x1 (0,1,2)
+PASS RuinedManor | animation pauses with game time
+ROOM RuinedManor animated tile types=2
+PASS SanctuaryRuins | three imported frames: SrReeds_1x1
+PASS SanctuaryRuins | three imported frames: SrReeds_1x1
+PASS SanctuaryRuins | three imported frames: SrReeds_1x1
+PASS SanctuaryRuins | three imported frames: SrReeds_1x1
+PASS SanctuaryRuins | three imported frames: SrReeds_1x1
+PASS SanctuaryRuins | three imported frames: SrReeds_1x1
+PASS SanctuaryRuins | three imported frames: SrReeds_1x1
+PASS SanctuaryRuins | three imported frames: SrReeds_1x1
+PASS SanctuaryRuins | engine played frames 0,1,2: SrReeds_1x1 (0,1,2)
+PASS SanctuaryRuins | animation pauses with game time
+ROOM SanctuaryRuins animated tile types=1
+PASS Summary | all six visual variants animated in rooms
+PASS Summary | no runtime errors

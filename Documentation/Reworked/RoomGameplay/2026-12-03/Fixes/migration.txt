@@ -1,0 +1,13 @@
+AbandonedCemetery: visual hash unchanged 701CA425EBC0C544A983E3F72A838DBE19AEFDD500525494861C2A4CBB529DD9; obstacles=62 breakables=0 water=0 cover=0
+AbandonedFortress: visual hash unchanged 4557A59FD255CF15BE3CB046B777B1351C4BFDEC53561871E9A91083488C24D4; obstacles=115 breakables=4 water=0 cover=0
+AncientNecropolis: visual hash unchanged A6220C0BB81A2D60FD302DBDE5FE8846EB3025582F7A8CF90A86287E26B56B28; obstacles=61 breakables=0 water=0 cover=0
+CorruptedFields: visual hash unchanged 24F9F200AB2F77571B7D753444309DADB21BD11162CC13BDBBBC0603963BF40A; obstacles=21 breakables=1 water=0 cover=64
+CursedSwamp: visual hash unchanged E968EED059C1C86070DE0CD63EC114C730298FBA0DB1600E48F569652AD19609; obstacles=14 breakables=0 water=4 cover=0
+DefiledTemple: visual hash unchanged A7007239C1467B7231D2D951B35DC6F936743BAAD2BE3D591334F96F5A4B9366; obstacles=48 breakables=0 water=0 cover=0
+DesecratedCemetery: visual hash unchanged 968A03AB7B21C56769C0CE6C544C6E91EC35A0FBEA869B1047A0CBC8A4BD7054; obstacles=64 breakables=0 water=0 cover=0
+InfectedFields: visual hash unchanged 72B7E242C0B1617F62B0E61210F7BA608B5AE62BF7E9F40755363E13CBF4A318; obstacles=81 breakables=2 water=0 cover=57
+OldQuarry: visual hash unchanged 1F5419E76ED26D8B4D7C557BDA0F64F0EF506319750A0F586C1A416CDC05E50C; obstacles=129 breakables=0 water=0 cover=0
+OvergrownRuins: visual hash unchanged 4A62D7D13825A2859C0CDD866B209BA6E4E6D4943FC3D817565ABCC0F1FFA00C; obstacles=86 breakables=2 water=0 cover=3
+RitualCircle: visual hash unchanged DCC5A2946B43BEC41B4715DC573F8400BC45DA57DF81AB5F1187E17DAA06E75B; obstacles=69 breakables=0 water=0 cover=0
+RuinedManor: visual hash unchanged D7C862BFF39195569CBCA3E4037C2186AC5CE29A266B4A3FAD5D93C77B209758; obstacles=66 breakables=0 water=0 cover=0
+SanctuaryRuins: visual hash unchanged A1EA6F8437FC3A197050BE6389D013AFE711E03EF0F73E419A0907CA55A981BF; obstacles=19 breakables=4 water=4 cover=0

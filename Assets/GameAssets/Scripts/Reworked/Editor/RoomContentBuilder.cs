@@ -116,9 +116,9 @@ namespace LittleLich.Reworked.Editor
 
         static void AddBoundaries(Transform parent, bool forest)
         {
-            var source = AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png")
+            var source = AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/Reworked/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png")
                 .OfType<Sprite>().ToArray();
-            var texture = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png");
+            var texture = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/Reworked/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png");
             if (forest)
             {
                 // Use the authored 3 x 4 tile tree from the lower-left decoration block.

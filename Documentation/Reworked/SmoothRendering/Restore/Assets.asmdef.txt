@@ -1,0 +1,26 @@
+{
+    "name": "Assets",
+    "rootNamespace": "",
+    "references": [
+        "AstarPathfindingProject",
+        "Logger",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "PrimeTween.Runtime",
+        "Unity.2D.PixelPerfect"
+    ],
+    "includePlatforms": [
+        "Android",
+        "Editor",
+        "WebGL",
+        "WindowsStandalone64"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

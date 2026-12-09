@@ -1,0 +1,12 @@
+01 Ground base: Ground / 0 / Individual
+02 Earth clearings: Ground / 30 / Individual
+03 Paths: Ground / 50 / Individual
+04 Walls and arches: World / 0 / Individual
+05 Ruin objects and growth: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Moss and forest floor: Ground / 40 / Individual
+Detail OrBush -6 5: World / 0 / Individual
+Detail OrBush 8 4: World / 0 / Individual
+Detail OrBush -2 -6: World / 0 / Individual
+Tile composition hash unchanged: 44639836AD5376F113A6B09494147893CB444E5853265CEBE6C5028482203C77
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

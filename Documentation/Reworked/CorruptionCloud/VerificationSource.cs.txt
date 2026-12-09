@@ -1,0 +1,136 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using System.Text;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class CorruptionCloudProbe
+    {
+        static CorruptionCloudProbe(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/corruption-cloud-probe.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(request);SessionState.SetBool("CloudProbe",true);
+            SessionState.SetString("CloudProfile",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("CloudProbe",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Cloud verification").AddComponent<CorruptionCloudProbeRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("CloudProbe",false);
+                File.AppendAllText("Documentation/Reworked/CorruptionCloud/Verification.txt","\nProfile unchanged after exit: "+(SessionState.GetString("CloudProfile","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","")));
+            }
+        }
+    }
+    public sealed class CorruptionCloudProbeRunner : MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool value,string label){checks++;if(!value)throw new Exception("FAILED: "+label);report.AppendLine("PASS "+label);}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                bool more=false;object next=null;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/CorruptionCloud/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+        IEnumerator Run()
+        {
+            GameTestLab lab=null;for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"test scene ready");var session=lab.Session;lab.SetFreezeAI(true);
+            int index=Array.FindIndex(lab.Rooms,x=>x.name=="CorruptedFields");Check(index>=0,"room in game catalog");lab.SelectRoom(index);yield return null;
+            var environment=session.Rooms.Current.Environment;var cloud=environment.Cloud;
+            Check(cloud&&cloud.Graphics&&cloud.Graphics.sprite,"cloud component and sprite references");
+            Check(!cloud.Active&&!cloud.Graphics.enabled,"hidden before wave");Check(!environment.Objective&&!environment.BlocksExit,"crystal no longer blocks room completion");
+            Check(!environment.Corruption,"old expanding circle removed");
+            Check(cloud.Graphics.color.a>0&&cloud.Graphics.color.a<1,"cloud renderer translucent");
+            Check(cloud.Graphics.sprite.texture.filterMode==FilterMode.Point&&cloud.Graphics.sprite.texture.width==64,"64 pixel point-filtered sprite");
+            var original=environment.Balance;var settings=Instantiate(original);environment.Balance=settings;cloud.Initialize(session,settings);
+            settings.CorruptionDamagePerSecond=0;lab.StartWave(1);
+            Check(cloud.Active&&cloud.Graphics.enabled,"cloud appears during actual wave spawning");
+            Check(Vector2.Distance(cloud.transform.localPosition,cloud.ArenaBounds.center)<.001f,"starts at arena center immediately");
+            Check(Mathf.Abs(cloud.Direction.magnitude-1)<.001f,"random initial direction normalized");
+            var start=(Vector2)cloud.transform.localPosition;var direction=cloud.Direction;float at=Time.time;
+            yield return new WaitForSeconds(.5f);
+            Check(Mathf.Abs(Vector2.Distance(start,cloud.transform.localPosition)-(Time.time-at)*settings.CorruptionCloudSpeed)<.2f,"movement follows speed setting");
+            Check(Vector2.Dot(((Vector2)cloud.transform.localPosition-start).normalized,direction)>.99f,"initial straight trajectory");
+            settings.CorruptionCloudSpeed=18;lab.SimulationSpeed=4;
+            int previousBounces=cloud.BounceCount;Vector2 previousDirection=cloud.Direction;
+            for(int frame=0;frame<240;frame++)
+            {
+                yield return null;var point=(Vector2)cloud.transform.localPosition;float radius=cloud.Diameter*.5f;
+                Check(point.x>=cloud.ArenaBounds.xMin+radius-.001f&&point.x<=cloud.ArenaBounds.xMax-radius+.001f&&point.y>=cloud.ArenaBounds.yMin+radius-.001f&&point.y<=cloud.ArenaBounds.yMax-radius+.001f,"cloud inside wall bounds frame "+frame);
+                if(cloud.BounceCount>previousBounces){Check(Vector2.Distance(previousDirection,cloud.Direction)>.001f,"random new direction at bounce "+cloud.BounceCount);previousDirection=cloud.Direction;previousBounces=cloud.BounceCount;}
+            }
+            Check(cloud.BounceCount>=4,"multiple wall rebounds without escaping");
+            lab.SimulationSpeed=1;Time.timeScale=1;settings.CorruptionCloudDiameter=6;yield return null;
+            Check(Mathf.Abs(cloud.Diameter-6)<.001f&&Mathf.Abs(cloud.Graphics.bounds.size.x-6)<.02f,"diameter changes visual and footprint");
+            settings.CorruptionCloudDiameter=1000;yield return null;
+            Check(cloud.Diameter<Mathf.Min(cloud.ArenaBounds.width,cloud.ArenaBounds.height),"oversized clouds clamped inside arena");
+            settings.CorruptionCloudDiameter=4;lab.StopCombat();yield return null;
+            Check(!cloud.Active&&!cloud.Graphics.enabled,"wave stop hides cloud");
+            lab.StartWave(2);Check(cloud.Active&&Vector2.Distance(cloud.transform.localPosition,cloud.ArenaBounds.center)<.001f,"next wave restarts at center");
+            Check(Vector2.Distance(direction,cloud.Direction)>.001f,"next wave chooses a new direction");
+            lab.StopCombat();yield return null;
+            settings.CorruptionCloudSpeed=0;settings.CorruptionDamagePerSecond=8;lab.GodMode=false;yield return null;
+            var enemy=lab.Spawn(lab.Enemies[0],Allegiance.Enemy,cloud.ArenaBounds.center)[0];
+            var minion=lab.Spawn(lab.Minions[0],Allegiance.Minion,cloud.ArenaBounds.center)[0];
+            var outside=lab.Spawn(lab.Enemies[0],Allegiance.Enemy,cloud.ArenaBounds.center+Vector2.right*5)[0];
+            var targets=new[]{session.Player,enemy,minion,outside};
+            foreach(var target in targets){target.Body.simulated=false;target.ManualMovement=true;target.Vitals.Initialize(1000,100);}
+            var input=session.Player.GetComponent<ArenaPlayerInput>();input.enabled=false;
+            foreach(var target in targets)target.transform.position=cloud.transform.position;
+            outside.transform.position=cloud.transform.position+Vector3.right*5;
+            at=Time.time;yield return new WaitForSeconds(1.1f);float expected=(Time.time-at)*8;
+            foreach(var target in targets.Take(3))Check(Mathf.Abs((1000-target.Vitals.Health)-expected)<1.5f,"configured damage/s to "+target.Team);
+            Check(outside.Vitals.Health==1000,"no damage outside cloud");
+            Check(Vector2.Distance(cloud.transform.localPosition,cloud.ArenaBounds.center)<.001f,"zero speed produces stationary cloud");
+            var pausedPosition=cloud.transform.position;float pausedHealth=enemy.Vitals.Health;session.TogglePause();yield return new WaitForSecondsRealtime(.5f);
+            Check(cloud.transform.position==pausedPosition&&enemy.Vitals.Health==pausedHealth,"pause freezes cloud and damage");session.TogglePause();
+            settings.CorruptionDamagePerSecond=0;float health=enemy.Vitals.Health;yield return new WaitForSeconds(.4f);
+            Check(enemy.Vitals.Health==health,"zero damage setting respected");
+            lab.GodMode=true;settings.CorruptionDamagePerSecond=8;yield return null;float godHealth=session.Player.Vitals.Health;yield return new WaitForSeconds(.4f);
+            Check(session.Player.Vitals.Health==godHealth,"lab invulnerability respected");
+            foreach(var target in targets.Where(x=>x.Team==Allegiance.Enemy))target.Vitals.Kill();yield return null;
+            Check(session.Phase==ArenaPhase.Intermission&&!cloud.Active,"enemy clear completes room and removes cloud");
+            Check(session.Rooms.Portal.gameObject.activeSelf,"exit available without destroying crystal");
+            lab.StartWave(1);yield return null;lab.TestDefeat();yield return null;
+            Check(!cloud.Active&&!cloud.Graphics.enabled,"defeat removes cloud");lab.Refill();lab.GodMode=true;
+            environment.Balance=original;cloud.Initialize(session,original);Destroy(settings);
+            lab.SelectRoom(0);yield return null;Check(!cloud.Active,"leaving room disables cloud");
+            lab.SelectRoom(index);yield return null;Check(session.Rooms.Current.Environment.Cloud==cloud,"pooled room reuses cloud");
+            lab.StartWave(1);Check(cloud.Active&&Vector2.Distance(cloud.transform.localPosition,cloud.ArenaBounds.center)<.001f,"pooled cloud restarts without stale state");
+            Check(session.Rooms.Current.GetComponentsInChildren<RoomCorruptionCloud>(true).Length==1,"one cloud per room");
+            lab.StopCombat();lab.ClearUnits(Allegiance.Minion);foreach(var target in targets)if(target){target.Body.simulated=true;target.ManualMovement=false;}
+            input.enabled=true;lab.GodMode=true;lab.StartWave(1);yield return new WaitForSeconds(.8f);
+            var camera=Camera.main;var follow=camera.GetComponent<ArenaCamera>();follow.enabled=false;lab.GetComponent<GameTestLabHud>().SetVisible(false);
+            var oldRect=camera.rect;camera.rect=new Rect(0,0,1,1);camera.transform.position=new Vector3(cloud.ArenaBounds.center.x,cloud.ArenaBounds.center.y,-10);camera.orthographicSize=13.5f;
+            Capture(camera,"Preview.png");camera.transform.position=cloud.transform.position+Vector3.back*10;camera.orthographicSize=4;Capture(camera,"Preview-Detail.png");
+            camera.rect=oldRect;Check(errors.Count==0,"no runtime errors");
+        }
+        static void Capture(Camera camera,string name)
+        {
+            var render=new RenderTexture(900,900,24);camera.targetTexture=render;camera.Render();RenderTexture.active=render;
+            var image=new Texture2D(900,900,TextureFormat.RGB24,false);image.ReadPixels(new Rect(0,0,900,900),0,0);image.Apply();File.WriteAllBytes("Documentation/Reworked/CorruptionCloud/"+name,image.EncodeToPNG());
+            camera.targetTexture=null;RenderTexture.active=null;Destroy(image);Destroy(render);
+        }
+    }
+}

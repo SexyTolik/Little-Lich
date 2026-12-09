@@ -41,7 +41,7 @@ namespace LittleLich.Reworked
         Vector2 Position => actor.Body.position;
         float Damage => Definition.Damage * actor.Progression.Modifiers.Damage * actor.WaveDamage;
 
-        void Start()
+        void Awake()
         {
             actor = GetComponent<UnitActor>();
             bodyCollider = GetComponent<Collider2D>();
@@ -58,6 +58,7 @@ namespace LittleLich.Reworked
             }
 
             if (lungeRemaining > 0) return;
+            if(actor.IsStaggered){actor.Move(Vector2.zero);return;}
             RememberTarget();
             if(propTarget)
             {
@@ -465,7 +466,7 @@ namespace LittleLich.Reworked
 
         void FixedUpdate()
         {
-            if (lungeRemaining <= 0 || !actor || !actor.Vitals.Alive || !actor.Session.CanAct) return;
+            if (lungeRemaining <= 0 || !actor || !actor.Vitals.Alive || !actor.Session.CanAct || actor.IsStaggered) return;
 
             float step = Mathf.Min(lungeRemaining, Mathf.Max(.1f, Definition.AbilitySpeed) * Time.fixedDeltaTime);
             Vector2 start = Position;
@@ -548,6 +549,12 @@ namespace LittleLich.Reworked
             target = null;
             searchUntil=0;
             nextThink = 0;
+        }
+
+        public void InterruptForStagger()
+        {
+            // Reuse the existing cancellation path, including restoring lunge collisions.
+            ResetAbility();direction=Vector2.zero;nextThink=0;
         }
 
         void ClearChargeMarker()

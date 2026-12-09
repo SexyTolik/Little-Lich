@@ -1,0 +1,547 @@
+PASS lab ready
+PASS built-in PixelPerfectCamera present
+PASS offscreen pixel rendering enabled
+PASS camera AA HDR dynamic resolution disabled
+PASS native Game View size (801, 601)
+PASS no water gaps CursedSwamp (801, 601) frame 0
+PASS no water gaps CursedSwamp (801, 601) frame 1
+PASS no water gaps CursedSwamp (801, 601) frame 2
+PASS no water gaps CursedSwamp (801, 601) frame 3
+PASS no water gaps CursedSwamp (801, 601) frame 4
+PASS no water gaps CursedSwamp (801, 601) frame 5
+PASS no water gaps CursedSwamp (801, 601) frame 6
+PASS no water gaps CursedSwamp (801, 601) frame 7
+PASS no water gaps CursedSwamp (801, 601) frame 8
+PASS no water gaps CursedSwamp (801, 601) frame 9
+PASS no water gaps CursedSwamp (801, 601) frame 10
+PASS no water gaps CursedSwamp (801, 601) frame 11
+PASS no water gaps CursedSwamp (801, 601) frame 12
+PASS no water gaps CursedSwamp (801, 601) frame 13
+PASS no water gaps CursedSwamp (801, 601) frame 14
+PASS no water gaps CursedSwamp (801, 601) frame 15
+PASS no water gaps CursedSwamp (801, 601) frame 16
+PASS no water gaps CursedSwamp (801, 601) frame 17
+PASS no water gaps CursedSwamp (801, 601) frame 18
+PASS no water gaps CursedSwamp (801, 601) frame 19
+PASS no water gaps CursedSwamp (801, 601) frame 20
+PASS no water gaps CursedSwamp (801, 601) frame 21
+PASS no water gaps CursedSwamp (801, 601) frame 22
+PASS no water gaps CursedSwamp (801, 601) frame 23
+PASS no water gaps CursedSwamp (801, 601) frame 24
+PASS no water gaps CursedSwamp (801, 601) frame 25
+PASS no water gaps CursedSwamp (801, 601) frame 26
+PASS no water gaps CursedSwamp (801, 601) frame 27
+PASS no water gaps CursedSwamp (801, 601) frame 28
+PASS no water gaps CursedSwamp (801, 601) frame 29
+PASS no water gaps CursedSwamp (801, 601) frame 30
+PASS no water gaps CursedSwamp (801, 601) frame 31
+PASS no water gaps CursedSwamp (801, 601) frame 32
+PASS no water gaps CursedSwamp (801, 601) frame 33
+PASS no water gaps CursedSwamp (801, 601) frame 34
+PASS no water gaps CursedSwamp (801, 601) frame 35
+PASS no water gaps CursedSwamp (801, 601) frame 36
+PASS no water gaps CursedSwamp (801, 601) frame 37
+PASS no water gaps CursedSwamp (801, 601) frame 38
+PASS no water gaps CursedSwamp (801, 601) frame 39
+PASS no water gaps CursedSwamp (801, 601) frame 40
+PASS no water gaps CursedSwamp (801, 601) frame 41
+PASS no water gaps CursedSwamp (801, 601) frame 42
+PASS no water gaps CursedSwamp (801, 601) frame 43
+PASS no water gaps CursedSwamp (801, 601) frame 44
+PASS no water gaps CursedSwamp (801, 601) frame 45
+PASS no water gaps CursedSwamp (801, 601) frame 46
+PASS no water gaps CursedSwamp (801, 601) frame 47
+PASS no water gaps CursedSwamp (801, 601) frame 48
+PASS no water gaps CursedSwamp (801, 601) frame 49
+PASS no water gaps CursedSwamp (801, 601) frame 50
+PASS no water gaps CursedSwamp (801, 601) frame 51
+PASS no water gaps CursedSwamp (801, 601) frame 52
+PASS no water gaps CursedSwamp (801, 601) frame 53
+PASS no water gaps CursedSwamp (801, 601) frame 54
+PASS no water gaps CursedSwamp (801, 601) frame 55
+PASS no water gaps CursedSwamp (801, 601) frame 56
+PASS no water gaps CursedSwamp (801, 601) frame 57
+PASS no water gaps CursedSwamp (801, 601) frame 58
+PASS no water gaps CursedSwamp (801, 601) frame 59
+Water pixel samples CursedSwamp (801, 601): 0/2922480 gaps; ortho 6,25; pixel ratio 3
+PASS no water gaps SanctuaryRuins (801, 601) frame 0
+PASS no water gaps SanctuaryRuins (801, 601) frame 1
+PASS no water gaps SanctuaryRuins (801, 601) frame 2
+PASS no water gaps SanctuaryRuins (801, 601) frame 3
+PASS no water gaps SanctuaryRuins (801, 601) frame 4
+PASS no water gaps SanctuaryRuins (801, 601) frame 5
+PASS no water gaps SanctuaryRuins (801, 601) frame 6
+PASS no water gaps SanctuaryRuins (801, 601) frame 7
+PASS no water gaps SanctuaryRuins (801, 601) frame 8
+PASS no water gaps SanctuaryRuins (801, 601) frame 9
+PASS no water gaps SanctuaryRuins (801, 601) frame 10
+PASS no water gaps SanctuaryRuins (801, 601) frame 11
+PASS no water gaps SanctuaryRuins (801, 601) frame 12
+PASS no water gaps SanctuaryRuins (801, 601) frame 13
+PASS no water gaps SanctuaryRuins (801, 601) frame 14
+PASS no water gaps SanctuaryRuins (801, 601) frame 15
+PASS no water gaps SanctuaryRuins (801, 601) frame 16
+PASS no water gaps SanctuaryRuins (801, 601) frame 17
+PASS no water gaps SanctuaryRuins (801, 601) frame 18
+PASS no water gaps SanctuaryRuins (801, 601) frame 19
+PASS no water gaps SanctuaryRuins (801, 601) frame 20
+PASS no water gaps SanctuaryRuins (801, 601) frame 21
+PASS no water gaps SanctuaryRuins (801, 601) frame 22
+PASS no water gaps SanctuaryRuins (801, 601) frame 23
+PASS no water gaps SanctuaryRuins (801, 601) frame 24
+PASS no water gaps SanctuaryRuins (801, 601) frame 25
+PASS no water gaps SanctuaryRuins (801, 601) frame 26
+PASS no water gaps SanctuaryRuins (801, 601) frame 27
+PASS no water gaps SanctuaryRuins (801, 601) frame 28
+PASS no water gaps SanctuaryRuins (801, 601) frame 29
+PASS no water gaps SanctuaryRuins (801, 601) frame 30
+PASS no water gaps SanctuaryRuins (801, 601) frame 31
+PASS no water gaps SanctuaryRuins (801, 601) frame 32
+PASS no water gaps SanctuaryRuins (801, 601) frame 33
+PASS no water gaps SanctuaryRuins (801, 601) frame 34
+PASS no water gaps SanctuaryRuins (801, 601) frame 35
+PASS no water gaps SanctuaryRuins (801, 601) frame 36
+PASS no water gaps SanctuaryRuins (801, 601) frame 37
+PASS no water gaps SanctuaryRuins (801, 601) frame 38
+PASS no water gaps SanctuaryRuins (801, 601) frame 39
+PASS no water gaps SanctuaryRuins (801, 601) frame 40
+PASS no water gaps SanctuaryRuins (801, 601) frame 41
+PASS no water gaps SanctuaryRuins (801, 601) frame 42
+PASS no water gaps SanctuaryRuins (801, 601) frame 43
+PASS no water gaps SanctuaryRuins (801, 601) frame 44
+PASS no water gaps SanctuaryRuins (801, 601) frame 45
+PASS no water gaps SanctuaryRuins (801, 601) frame 46
+PASS no water gaps SanctuaryRuins (801, 601) frame 47
+PASS no water gaps SanctuaryRuins (801, 601) frame 48
+PASS no water gaps SanctuaryRuins (801, 601) frame 49
+PASS no water gaps SanctuaryRuins (801, 601) frame 50
+PASS no water gaps SanctuaryRuins (801, 601) frame 51
+PASS no water gaps SanctuaryRuins (801, 601) frame 52
+PASS no water gaps SanctuaryRuins (801, 601) frame 53
+PASS no water gaps SanctuaryRuins (801, 601) frame 54
+PASS no water gaps SanctuaryRuins (801, 601) frame 55
+PASS no water gaps SanctuaryRuins (801, 601) frame 56
+PASS no water gaps SanctuaryRuins (801, 601) frame 57
+PASS no water gaps SanctuaryRuins (801, 601) frame 58
+PASS no water gaps SanctuaryRuins (801, 601) frame 59
+Water pixel samples SanctuaryRuins (801, 601): 0/2352240 gaps; ortho 6,25; pixel ratio 3
+PASS player centred beside lab panel (801, 601)
+PASS player vertically centred (801, 601)
+Render rect (x:0.00, y:0.00, width:1.00, height:1.00); play area (x:0.00, y:0.00, width:0.68, height:1.00)
+PASS full pixel render with reserved play area (801, 601)
+PASS F1 restores centred full play area (801, 601)
+PASS native Game View size (1280, 720)
+PASS no water gaps CursedSwamp (1280, 720) frame 0
+PASS no water gaps CursedSwamp (1280, 720) frame 1
+PASS no water gaps CursedSwamp (1280, 720) frame 2
+PASS no water gaps CursedSwamp (1280, 720) frame 3
+PASS no water gaps CursedSwamp (1280, 720) frame 4
+PASS no water gaps CursedSwamp (1280, 720) frame 5
+PASS no water gaps CursedSwamp (1280, 720) frame 6
+PASS no water gaps CursedSwamp (1280, 720) frame 7
+PASS no water gaps CursedSwamp (1280, 720) frame 8
+PASS no water gaps CursedSwamp (1280, 720) frame 9
+PASS no water gaps CursedSwamp (1280, 720) frame 10
+PASS no water gaps CursedSwamp (1280, 720) frame 11
+PASS no water gaps CursedSwamp (1280, 720) frame 12
+PASS no water gaps CursedSwamp (1280, 720) frame 13
+PASS no water gaps CursedSwamp (1280, 720) frame 14
+PASS no water gaps CursedSwamp (1280, 720) frame 15
+PASS no water gaps CursedSwamp (1280, 720) frame 16
+PASS no water gaps CursedSwamp (1280, 720) frame 17
+PASS no water gaps CursedSwamp (1280, 720) frame 18
+PASS no water gaps CursedSwamp (1280, 720) frame 19
+PASS no water gaps CursedSwamp (1280, 720) frame 20
+PASS no water gaps CursedSwamp (1280, 720) frame 21
+PASS no water gaps CursedSwamp (1280, 720) frame 22
+PASS no water gaps CursedSwamp (1280, 720) frame 23
+PASS no water gaps CursedSwamp (1280, 720) frame 24
+PASS no water gaps CursedSwamp (1280, 720) frame 25
+PASS no water gaps CursedSwamp (1280, 720) frame 26
+PASS no water gaps CursedSwamp (1280, 720) frame 27
+PASS no water gaps CursedSwamp (1280, 720) frame 28
+PASS no water gaps CursedSwamp (1280, 720) frame 29
+PASS no water gaps CursedSwamp (1280, 720) frame 30
+PASS no water gaps CursedSwamp (1280, 720) frame 31
+PASS no water gaps CursedSwamp (1280, 720) frame 32
+PASS no water gaps CursedSwamp (1280, 720) frame 33
+PASS no water gaps CursedSwamp (1280, 720) frame 34
+PASS no water gaps CursedSwamp (1280, 720) frame 35
+PASS no water gaps CursedSwamp (1280, 720) frame 36
+PASS no water gaps CursedSwamp (1280, 720) frame 37
+PASS no water gaps CursedSwamp (1280, 720) frame 38
+PASS no water gaps CursedSwamp (1280, 720) frame 39
+PASS no water gaps CursedSwamp (1280, 720) frame 40
+PASS no water gaps CursedSwamp (1280, 720) frame 41
+PASS no water gaps CursedSwamp (1280, 720) frame 42
+PASS no water gaps CursedSwamp (1280, 720) frame 43
+PASS no water gaps CursedSwamp (1280, 720) frame 44
+PASS no water gaps CursedSwamp (1280, 720) frame 45
+PASS no water gaps CursedSwamp (1280, 720) frame 46
+PASS no water gaps CursedSwamp (1280, 720) frame 47
+PASS no water gaps CursedSwamp (1280, 720) frame 48
+PASS no water gaps CursedSwamp (1280, 720) frame 49
+PASS no water gaps CursedSwamp (1280, 720) frame 50
+PASS no water gaps CursedSwamp (1280, 720) frame 51
+PASS no water gaps CursedSwamp (1280, 720) frame 52
+PASS no water gaps CursedSwamp (1280, 720) frame 53
+PASS no water gaps CursedSwamp (1280, 720) frame 54
+PASS no water gaps CursedSwamp (1280, 720) frame 55
+PASS no water gaps CursedSwamp (1280, 720) frame 56
+PASS no water gaps CursedSwamp (1280, 720) frame 57
+PASS no water gaps CursedSwamp (1280, 720) frame 58
+PASS no water gaps CursedSwamp (1280, 720) frame 59
+Water pixel samples CursedSwamp (1280, 720): 0/2922480 gaps; ortho 7,5; pixel ratio 3
+PASS no water gaps SanctuaryRuins (1280, 720) frame 0
+PASS no water gaps SanctuaryRuins (1280, 720) frame 1
+PASS no water gaps SanctuaryRuins (1280, 720) frame 2
+PASS no water gaps SanctuaryRuins (1280, 720) frame 3
+PASS no water gaps SanctuaryRuins (1280, 720) frame 4
+PASS no water gaps SanctuaryRuins (1280, 720) frame 5
+PASS no water gaps SanctuaryRuins (1280, 720) frame 6
+PASS no water gaps SanctuaryRuins (1280, 720) frame 7
+PASS no water gaps SanctuaryRuins (1280, 720) frame 8
+PASS no water gaps SanctuaryRuins (1280, 720) frame 9
+PASS no water gaps SanctuaryRuins (1280, 720) frame 10
+PASS no water gaps SanctuaryRuins (1280, 720) frame 11
+PASS no water gaps SanctuaryRuins (1280, 720) frame 12
+PASS no water gaps SanctuaryRuins (1280, 720) frame 13
+PASS no water gaps SanctuaryRuins (1280, 720) frame 14
+PASS no water gaps SanctuaryRuins (1280, 720) frame 15
+PASS no water gaps SanctuaryRuins (1280, 720) frame 16
+PASS no water gaps SanctuaryRuins (1280, 720) frame 17
+PASS no water gaps SanctuaryRuins (1280, 720) frame 18
+PASS no water gaps SanctuaryRuins (1280, 720) frame 19
+PASS no water gaps SanctuaryRuins (1280, 720) frame 20
+PASS no water gaps SanctuaryRuins (1280, 720) frame 21
+PASS no water gaps SanctuaryRuins (1280, 720) frame 22
+PASS no water gaps SanctuaryRuins (1280, 720) frame 23
+PASS no water gaps SanctuaryRuins (1280, 720) frame 24
+PASS no water gaps SanctuaryRuins (1280, 720) frame 25
+PASS no water gaps SanctuaryRuins (1280, 720) frame 26
+PASS no water gaps SanctuaryRuins (1280, 720) frame 27
+PASS no water gaps SanctuaryRuins (1280, 720) frame 28
+PASS no water gaps SanctuaryRuins (1280, 720) frame 29
+PASS no water gaps SanctuaryRuins (1280, 720) frame 30
+PASS no water gaps SanctuaryRuins (1280, 720) frame 31
+PASS no water gaps SanctuaryRuins (1280, 720) frame 32
+PASS no water gaps SanctuaryRuins (1280, 720) frame 33
+PASS no water gaps SanctuaryRuins (1280, 720) frame 34
+PASS no water gaps SanctuaryRuins (1280, 720) frame 35
+PASS no water gaps SanctuaryRuins (1280, 720) frame 36
+PASS no water gaps SanctuaryRuins (1280, 720) frame 37
+PASS no water gaps SanctuaryRuins (1280, 720) frame 38
+PASS no water gaps SanctuaryRuins (1280, 720) frame 39
+PASS no water gaps SanctuaryRuins (1280, 720) frame 40
+PASS no water gaps SanctuaryRuins (1280, 720) frame 41
+PASS no water gaps SanctuaryRuins (1280, 720) frame 42
+PASS no water gaps SanctuaryRuins (1280, 720) frame 43
+PASS no water gaps SanctuaryRuins (1280, 720) frame 44
+PASS no water gaps SanctuaryRuins (1280, 720) frame 45
+PASS no water gaps SanctuaryRuins (1280, 720) frame 46
+PASS no water gaps SanctuaryRuins (1280, 720) frame 47
+PASS no water gaps SanctuaryRuins (1280, 720) frame 48
+PASS no water gaps SanctuaryRuins (1280, 720) frame 49
+PASS no water gaps SanctuaryRuins (1280, 720) frame 50
+PASS no water gaps SanctuaryRuins (1280, 720) frame 51
+PASS no water gaps SanctuaryRuins (1280, 720) frame 52
+PASS no water gaps SanctuaryRuins (1280, 720) frame 53
+PASS no water gaps SanctuaryRuins (1280, 720) frame 54
+PASS no water gaps SanctuaryRuins (1280, 720) frame 55
+PASS no water gaps SanctuaryRuins (1280, 720) frame 56
+PASS no water gaps SanctuaryRuins (1280, 720) frame 57
+PASS no water gaps SanctuaryRuins (1280, 720) frame 58
+PASS no water gaps SanctuaryRuins (1280, 720) frame 59
+Water pixel samples SanctuaryRuins (1280, 720): 0/2352240 gaps; ortho 7,5; pixel ratio 3
+PASS player centred beside lab panel (1280, 720)
+PASS player vertically centred (1280, 720)
+Render rect (x:0.00, y:0.00, width:1.00, height:1.00); play area (x:0.00, y:0.00, width:0.72, height:1.00)
+PASS full pixel render with reserved play area (1280, 720)
+PASS F1 restores centred full play area (1280, 720)
+PASS native Game View size (523, 523)
+PASS no water gaps CursedSwamp (523, 523) frame 0
+PASS no water gaps CursedSwamp (523, 523) frame 1
+PASS no water gaps CursedSwamp (523, 523) frame 2
+PASS no water gaps CursedSwamp (523, 523) frame 3
+PASS no water gaps CursedSwamp (523, 523) frame 4
+PASS no water gaps CursedSwamp (523, 523) frame 5
+PASS no water gaps CursedSwamp (523, 523) frame 6
+PASS no water gaps CursedSwamp (523, 523) frame 7
+PASS no water gaps CursedSwamp (523, 523) frame 8
+PASS no water gaps CursedSwamp (523, 523) frame 9
+PASS no water gaps CursedSwamp (523, 523) frame 10
+PASS no water gaps CursedSwamp (523, 523) frame 11
+PASS no water gaps CursedSwamp (523, 523) frame 12
+PASS no water gaps CursedSwamp (523, 523) frame 13
+PASS no water gaps CursedSwamp (523, 523) frame 14
+PASS no water gaps CursedSwamp (523, 523) frame 15
+PASS no water gaps CursedSwamp (523, 523) frame 16
+PASS no water gaps CursedSwamp (523, 523) frame 17
+PASS no water gaps CursedSwamp (523, 523) frame 18
+PASS no water gaps CursedSwamp (523, 523) frame 19
+PASS no water gaps CursedSwamp (523, 523) frame 20
+PASS no water gaps CursedSwamp (523, 523) frame 21
+PASS no water gaps CursedSwamp (523, 523) frame 22
+PASS no water gaps CursedSwamp (523, 523) frame 23
+PASS no water gaps CursedSwamp (523, 523) frame 24
+PASS no water gaps CursedSwamp (523, 523) frame 25
+PASS no water gaps CursedSwamp (523, 523) frame 26
+PASS no water gaps CursedSwamp (523, 523) frame 27
+PASS no water gaps CursedSwamp (523, 523) frame 28
+PASS no water gaps CursedSwamp (523, 523) frame 29
+PASS no water gaps CursedSwamp (523, 523) frame 30
+PASS no water gaps CursedSwamp (523, 523) frame 31
+PASS no water gaps CursedSwamp (523, 523) frame 32
+PASS no water gaps CursedSwamp (523, 523) frame 33
+PASS no water gaps CursedSwamp (523, 523) frame 34
+PASS no water gaps CursedSwamp (523, 523) frame 35
+PASS no water gaps CursedSwamp (523, 523) frame 36
+PASS no water gaps CursedSwamp (523, 523) frame 37
+PASS no water gaps CursedSwamp (523, 523) frame 38
+PASS no water gaps CursedSwamp (523, 523) frame 39
+PASS no water gaps CursedSwamp (523, 523) frame 40
+PASS no water gaps CursedSwamp (523, 523) frame 41
+PASS no water gaps CursedSwamp (523, 523) frame 42
+PASS no water gaps CursedSwamp (523, 523) frame 43
+PASS no water gaps CursedSwamp (523, 523) frame 44
+PASS no water gaps CursedSwamp (523, 523) frame 45
+PASS no water gaps CursedSwamp (523, 523) frame 46
+PASS no water gaps CursedSwamp (523, 523) frame 47
+PASS no water gaps CursedSwamp (523, 523) frame 48
+PASS no water gaps CursedSwamp (523, 523) frame 49
+PASS no water gaps CursedSwamp (523, 523) frame 50
+PASS no water gaps CursedSwamp (523, 523) frame 51
+PASS no water gaps CursedSwamp (523, 523) frame 52
+PASS no water gaps CursedSwamp (523, 523) frame 53
+PASS no water gaps CursedSwamp (523, 523) frame 54
+PASS no water gaps CursedSwamp (523, 523) frame 55
+PASS no water gaps CursedSwamp (523, 523) frame 56
+PASS no water gaps CursedSwamp (523, 523) frame 57
+PASS no water gaps CursedSwamp (523, 523) frame 58
+PASS no water gaps CursedSwamp (523, 523) frame 59
+Water pixel samples CursedSwamp (523, 523): 0/1298880 gaps; ortho 8,125; pixel ratio 2
+PASS no water gaps SanctuaryRuins (523, 523) frame 0
+PASS no water gaps SanctuaryRuins (523, 523) frame 1
+PASS no water gaps SanctuaryRuins (523, 523) frame 2
+PASS no water gaps SanctuaryRuins (523, 523) frame 3
+PASS no water gaps SanctuaryRuins (523, 523) frame 4
+PASS no water gaps SanctuaryRuins (523, 523) frame 5
+PASS no water gaps SanctuaryRuins (523, 523) frame 6
+PASS no water gaps SanctuaryRuins (523, 523) frame 7
+PASS no water gaps SanctuaryRuins (523, 523) frame 8
+PASS no water gaps SanctuaryRuins (523, 523) frame 9
+PASS no water gaps SanctuaryRuins (523, 523) frame 10
+PASS no water gaps SanctuaryRuins (523, 523) frame 11
+PASS no water gaps SanctuaryRuins (523, 523) frame 12
+PASS no water gaps SanctuaryRuins (523, 523) frame 13
+PASS no water gaps SanctuaryRuins (523, 523) frame 14
+PASS no water gaps SanctuaryRuins (523, 523) frame 15
+PASS no water gaps SanctuaryRuins (523, 523) frame 16
+PASS no water gaps SanctuaryRuins (523, 523) frame 17
+PASS no water gaps SanctuaryRuins (523, 523) frame 18
+PASS no water gaps SanctuaryRuins (523, 523) frame 19
+PASS no water gaps SanctuaryRuins (523, 523) frame 20
+PASS no water gaps SanctuaryRuins (523, 523) frame 21
+PASS no water gaps SanctuaryRuins (523, 523) frame 22
+PASS no water gaps SanctuaryRuins (523, 523) frame 23
+PASS no water gaps SanctuaryRuins (523, 523) frame 24
+PASS no water gaps SanctuaryRuins (523, 523) frame 25
+PASS no water gaps SanctuaryRuins (523, 523) frame 26
+PASS no water gaps SanctuaryRuins (523, 523) frame 27
+PASS no water gaps SanctuaryRuins (523, 523) frame 28
+PASS no water gaps SanctuaryRuins (523, 523) frame 29
+PASS no water gaps SanctuaryRuins (523, 523) frame 30
+PASS no water gaps SanctuaryRuins (523, 523) frame 31
+PASS no water gaps SanctuaryRuins (523, 523) frame 32
+PASS no water gaps SanctuaryRuins (523, 523) frame 33
+PASS no water gaps SanctuaryRuins (523, 523) frame 34
+PASS no water gaps SanctuaryRuins (523, 523) frame 35
+PASS no water gaps SanctuaryRuins (523, 523) frame 36
+PASS no water gaps SanctuaryRuins (523, 523) frame 37
+PASS no water gaps SanctuaryRuins (523, 523) frame 38
+PASS no water gaps SanctuaryRuins (523, 523) frame 39
+PASS no water gaps SanctuaryRuins (523, 523) frame 40
+PASS no water gaps SanctuaryRuins (523, 523) frame 41
+PASS no water gaps SanctuaryRuins (523, 523) frame 42
+PASS no water gaps SanctuaryRuins (523, 523) frame 43
+PASS no water gaps SanctuaryRuins (523, 523) frame 44
+PASS no water gaps SanctuaryRuins (523, 523) frame 45
+PASS no water gaps SanctuaryRuins (523, 523) frame 46
+PASS no water gaps SanctuaryRuins (523, 523) frame 47
+PASS no water gaps SanctuaryRuins (523, 523) frame 48
+PASS no water gaps SanctuaryRuins (523, 523) frame 49
+PASS no water gaps SanctuaryRuins (523, 523) frame 50
+PASS no water gaps SanctuaryRuins (523, 523) frame 51
+PASS no water gaps SanctuaryRuins (523, 523) frame 52
+PASS no water gaps SanctuaryRuins (523, 523) frame 53
+PASS no water gaps SanctuaryRuins (523, 523) frame 54
+PASS no water gaps SanctuaryRuins (523, 523) frame 55
+PASS no water gaps SanctuaryRuins (523, 523) frame 56
+PASS no water gaps SanctuaryRuins (523, 523) frame 57
+PASS no water gaps SanctuaryRuins (523, 523) frame 58
+PASS no water gaps SanctuaryRuins (523, 523) frame 59
+Water pixel samples SanctuaryRuins (523, 523): 0/1045440 gaps; ortho 8,125; pixel ratio 2
+PASS player centred beside lab panel (523, 523)
+PASS player vertically centred (523, 523)
+Render rect (x:0.00, y:0.00, width:0.99, height:0.99); play area (x:0.00, y:0.00, width:0.63, height:1.00)
+PASS full pixel render with reserved play area (523, 523)
+PASS F1 restores centred full play area (523, 523)
+PASS native Game View size (1920, 1080)
+PASS no water gaps CursedSwamp (1920, 1080) frame 0
+PASS no water gaps CursedSwamp (1920, 1080) frame 1
+PASS no water gaps CursedSwamp (1920, 1080) frame 2
+PASS no water gaps CursedSwamp (1920, 1080) frame 3
+PASS no water gaps CursedSwamp (1920, 1080) frame 4
+PASS no water gaps CursedSwamp (1920, 1080) frame 5
+PASS no water gaps CursedSwamp (1920, 1080) frame 6
+PASS no water gaps CursedSwamp (1920, 1080) frame 7
+PASS no water gaps CursedSwamp (1920, 1080) frame 8
+PASS no water gaps CursedSwamp (1920, 1080) frame 9
+PASS no water gaps CursedSwamp (1920, 1080) frame 10
+PASS no water gaps CursedSwamp (1920, 1080) frame 11
+PASS no water gaps CursedSwamp (1920, 1080) frame 12
+PASS no water gaps CursedSwamp (1920, 1080) frame 13
+PASS no water gaps CursedSwamp (1920, 1080) frame 14
+PASS no water gaps CursedSwamp (1920, 1080) frame 15
+PASS no water gaps CursedSwamp (1920, 1080) frame 16
+PASS no water gaps CursedSwamp (1920, 1080) frame 17
+PASS no water gaps CursedSwamp (1920, 1080) frame 18
+PASS no water gaps CursedSwamp (1920, 1080) frame 19
+PASS no water gaps CursedSwamp (1920, 1080) frame 20
+PASS no water gaps CursedSwamp (1920, 1080) frame 21
+PASS no water gaps CursedSwamp (1920, 1080) frame 22
+PASS no water gaps CursedSwamp (1920, 1080) frame 23
+PASS no water gaps CursedSwamp (1920, 1080) frame 24
+PASS no water gaps CursedSwamp (1920, 1080) frame 25
+PASS no water gaps CursedSwamp (1920, 1080) frame 26
+PASS no water gaps CursedSwamp (1920, 1080) frame 27
+PASS no water gaps CursedSwamp (1920, 1080) frame 28
+PASS no water gaps CursedSwamp (1920, 1080) frame 29
+PASS no water gaps CursedSwamp (1920, 1080) frame 30
+PASS no water gaps CursedSwamp (1920, 1080) frame 31
+PASS no water gaps CursedSwamp (1920, 1080) frame 32
+PASS no water gaps CursedSwamp (1920, 1080) frame 33
+PASS no water gaps CursedSwamp (1920, 1080) frame 34
+PASS no water gaps CursedSwamp (1920, 1080) frame 35
+PASS no water gaps CursedSwamp (1920, 1080) frame 36
+PASS no water gaps CursedSwamp (1920, 1080) frame 37
+PASS no water gaps CursedSwamp (1920, 1080) frame 38
+PASS no water gaps CursedSwamp (1920, 1080) frame 39
+PASS no water gaps CursedSwamp (1920, 1080) frame 40
+PASS no water gaps CursedSwamp (1920, 1080) frame 41
+PASS no water gaps CursedSwamp (1920, 1080) frame 42
+PASS no water gaps CursedSwamp (1920, 1080) frame 43
+PASS no water gaps CursedSwamp (1920, 1080) frame 44
+PASS no water gaps CursedSwamp (1920, 1080) frame 45
+PASS no water gaps CursedSwamp (1920, 1080) frame 46
+PASS no water gaps CursedSwamp (1920, 1080) frame 47
+PASS no water gaps CursedSwamp (1920, 1080) frame 48
+PASS no water gaps CursedSwamp (1920, 1080) frame 49
+PASS no water gaps CursedSwamp (1920, 1080) frame 50
+PASS no water gaps CursedSwamp (1920, 1080) frame 51
+PASS no water gaps CursedSwamp (1920, 1080) frame 52
+PASS no water gaps CursedSwamp (1920, 1080) frame 53
+PASS no water gaps CursedSwamp (1920, 1080) frame 54
+PASS no water gaps CursedSwamp (1920, 1080) frame 55
+PASS no water gaps CursedSwamp (1920, 1080) frame 56
+PASS no water gaps CursedSwamp (1920, 1080) frame 57
+PASS no water gaps CursedSwamp (1920, 1080) frame 58
+PASS no water gaps CursedSwamp (1920, 1080) frame 59
+Water pixel samples CursedSwamp (1920, 1080): 0/8189725 gaps; ortho 6,75; pixel ratio 5
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 0
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 1
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 2
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 3
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 4
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 5
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 6
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 7
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 8
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 9
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 10
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 11
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 12
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 13
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 14
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 15
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 16
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 17
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 18
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 19
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 20
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 21
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 22
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 23
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 24
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 25
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 26
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 27
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 28
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 29
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 30
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 31
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 32
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 33
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 34
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 35
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 36
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 37
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 38
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 39
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 40
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 41
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 42
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 43
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 44
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 45
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 46
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 47
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 48
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 49
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 50
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 51
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 52
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 53
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 54
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 55
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 56
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 57
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 58
+PASS no water gaps SanctuaryRuins (1920, 1080) frame 59
+Water pixel samples SanctuaryRuins (1920, 1080): 0/6604144 gaps; ortho 6,75; pixel ratio 5
+PASS player centred beside lab panel (1920, 1080)
+PASS player vertically centred (1920, 1080)
+Render rect (x:0.00, y:0.00, width:1.00, height:1.00); play area (x:0.00, y:0.00, width:0.72, height:1.00)
+PASS full pixel render with reserved play area (1920, 1080)
+PASS F1 restores centred full play area (1920, 1080)
+PASS room camera valid AbandonedCemetery
+PASS screen/world aim mapping AbandonedCemetery
+PASS room camera valid AbandonedFortress
+PASS screen/world aim mapping AbandonedFortress
+PASS room camera valid AncientNecropolis
+PASS screen/world aim mapping AncientNecropolis
+PASS room camera valid CorruptedFields
+PASS screen/world aim mapping CorruptedFields
+PASS room camera valid CursedSwamp
+PASS screen/world aim mapping CursedSwamp
+PASS room camera valid DefiledTemple
+PASS screen/world aim mapping DefiledTemple
+PASS room camera valid DesecratedCemetery
+PASS screen/world aim mapping DesecratedCemetery
+PASS room camera valid InfectedFields
+PASS screen/world aim mapping InfectedFields
+PASS room camera valid OldQuarry
+PASS screen/world aim mapping OldQuarry
+PASS room camera valid OvergrownRuins
+PASS screen/world aim mapping OvergrownRuins
+PASS room camera valid RitualCircle
+PASS screen/world aim mapping RitualCircle
+PASS room camera valid RuinedManor
+PASS screen/world aim mapping RuinedManor
+PASS room camera valid SanctuaryRuins
+PASS screen/world aim mapping SanctuaryRuins
+PASS no new runtime errors
+SUCCESS: 531 checks
+Runtime errors: 0
+
+Profile unchanged after Play Mode: True

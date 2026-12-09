@@ -1,0 +1,168 @@
+PASS main menu available
+PASS production ritual defaults
+PASS temple removed from normal pool
+PASS all five lessons use dedicated crypt
+PASS ritual button enabled with funds
+PASS paid ritual launches
+PASS entry debited once
+PASS ritual loads temple and skips tutorial
+PASS first ritual suppresses souls
+PASS endless enemies spawned
+PASS even arbitrary enemy rewards cannot yield souls first time
+PASS time accumulates inside circle
+PASS leaving circle pauses rather than resets progress
+PASS pause freezes timer
+PASS crowned empowered knight arrives
+PASS guardian wears crown
+PASS guardian protected from instant conversion and annihilation
+PASS first victory persists ascension achievement
+PASS core stats boosted immediately
+PASS regeneration and violet glow granted
+PASS reward cannot stack
+PASS credits follow celebration
+PASS first victory returns without earning any souls
+PASS repeat ritual launches
+PASS repeat entry charged and rewards enabled
+PASS permanent stats applied on later run exactly once
+PASS ascended player earns ritual souls
+PASS repeat earnings banked once
+PASS insufficient funds cannot launch or charge
+PASS tutorial lesson 0
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS lesson opens passage 0
+PASS tutorial lesson 1
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS actual summoning completes lesson 1
+PASS lesson opens passage 1
+PASS tutorial lesson 2
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS lesson opens passage 2
+PASS tutorial lesson 3
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS actual summoning completes lesson 3
+PASS lesson opens passage 3
+PASS tutorial lesson 4
+PASS linear crypt threshold initially closed
+PASS crypt walls use TilemapCollider2D
+PASS lesson opens passage 4
+PASS walking into daylight returns to menu
+PASS tutorial replay preserves achievement, stats, souls and loadout
+System.Exception: FAIL no runtime errors
+  at LittleLich.Reworked.Editor.AscensionVerificationRunner.Check (System.Boolean condition, System.String message) [0x00038] in C:\UnityProjects\Little-Lich\Assets\GameAssets\Scripts\Reworked\Editor\AscensionVerification.cs:31 
+  at LittleLich.Reworked.Editor.AscensionVerificationRunner+<Run>d__14.MoveNext () [0x00fe5] in C:\UnityProjects\Little-Lich\Assets\GameAssets\Scripts\Reworked\Editor\AscensionVerification.cs:127 
+  at LittleLich.Reworked.Editor.AscensionVerificationRunner+<Start>d__9.MoveNext () [0x00093] in C:\UnityProjects\Little-Lich\Assets\GameAssets\Scripts\Reworked\Editor\AscensionVerification.cs:56 
+Runtime errors: 2
+Tween's OnComplete callback was ignored. Tween:  - CustomFloat  /  TextMeshProUGUI  /  0,25s.
+
+If you use tween.OnComplete(), Tween.Delay(), or sequence.ChainDelay() only for cosmetic purposes, you can turn off this error by passing 'warnIfTargetDestroyed: false' parameter to the method.
+More info: https://github.com/KyryloKuzyk/PrimeTween/discussions/4
+
+Not recommended: it's also possible to disable this setting globally with 'PrimeTweenConfig.warnIfTargetDestroyed = false', but doing so will silent potential logic errors and might introduce subtle hard-to-debug issues to your project.
+
+Add 'PRIME_TWEEN_SAFETY_CHECKS' to 'Project Settings/Player/Scripting Define Symbols' to see which tween produced this error (works only in Development Builds).
+
+0x00007ff82070235e (Unity) StackWalker::ShowCallstack
+0x00007ff821f36649 (Unity) PlatformStacktrace::GetStacktrace
+0x00007ff821f36ece (Unity) Stacktrace::GetStacktrace
+0x00007ff8206b2dbf (Unity) DebugStringToFile
+0x00007ff82056dac0 (Unity) DebugLogHandler_CUSTOM_Internal_Log
+0x000002ef897eb00d (Mono JIT Code) (wrapper managed-to-native) UnityEngine.DebugLogHandler:Internal_Log_Injected (UnityEngine.LogType,UnityEngine.LogOption,UnityEngine.Bindings.ManagedSpanWrapper&,intptr)
+0x000002ef897eaec3 (Mono JIT Code) UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+0x000002ef897eaadb (Mono JIT Code) UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+0x000002ef897ea821 (Mono JIT Code) UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+0x000002ef897ea70a (Mono JIT Code) UnityEngine.Debug:LogError (object,UnityEngine.Object)
+0x000002ef897ea65b (Mono JIT Code) PrimeTween.Assert:LogErrorWithStackTrace (string,long,object) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/Assert.cs:8)
+0x000002ef897e9b53 (Mono JIT Code) PrimeTween.TweenData:WarnOnCompleteIgnored (bool) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:756)
+0x000002ef897e97c3 (Mono JIT Code) PrimeTween.TweenData:EmergencyStop (bool,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:781)
+0x000002ef897a0a5b (Mono JIT Code) PrimeTween.Utils:SetAnimatedValue (PrimeTween.TweenData&,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/Utils.cs:279)
+0x000002ef897a049b (Mono JIT Code) PrimeTween.TweenData:ReportOnValueChange (PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:520)
+0x000002ef8979cda3 (Mono JIT Code) PrimeTween.TweenData:UpdateAndSetElapsedTimeTotal (single,int&,bool,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:405)
+0x000002ef8979caab (Mono JIT Code) PrimeTween.TweenData:SetElapsedTimeTotal (single,bool,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:235)
+0x000002ef8979c4e3 (Mono JIT Code) PrimeTween.TweenData:UpdateAndCheckIfRunning (single,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:194)
+0x000002ef75465da3 (Mono JIT Code) PrimeTween.PrimeTweenManager:UpdateTweenArray (PrimeTween.TweenArray,single,single) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/PrimeTweenManager.cs:591)
+0x000002ef75463d6b (Mono JIT Code) PrimeTween.PrimeTweenManager:UpdateTweens (PrimeTween._UpdateType,System.Nullable`1<single>,System.Nullable`1<single>) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/PrimeTweenManager.cs:721)
+0x000002ef7547175b (Mono JIT Code) PrimeTween.PrimeTweenManager:Update () (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/PrimeTweenManager.cs:527)
+0x000002ef752762f8 (Mono JIT Code) (wrapper runtime-invoke) object:runtime_invoke_void__this__ (object,intptr,intptr,intptr)
+0x00007ff81f786bfe (mono-2.0-bdwgc) mono_jit_runtime_invoke (at C:/build/output/Unity-Technologies/mono/mono/mini/mini-runtime.c:3445)
+0x00007ff81f6c8984 (mono-2.0-bdwgc) do_runtime_invoke (at C:/build/output/Unity-Technologies/mono/mono/metadata/object.c:3068)
+0x00007ff81f6c8a70 (mono-2.0-bdwgc) mono_runtime_invoke (at C:/build/output/Unity-Technologies/mono/mono/metadata/object.c:3115)
+0x00007ff820f3a054 (Unity) scripting_method_invoke
+0x00007ff820f40f13 (Unity) ScriptingInvocation::Invoke
+0x00007ff820e4bf47 (Unity) MonoBehaviour::CallMethodIfAvailable
+0x00007ff820e4c072 (Unity) MonoBehaviour::CallUpdateMethod
+0x00007ff8209f03bb (Unity) BaseBehaviourManager::CommonUpdate<BehaviourManager>
+0x00007ff8209f724a (Unity) BehaviourManager::Update
+0x00007ff820e06ccf (Unity) `InitPlayerLoopCallbacks'::`2'::UpdateScriptRunBehaviourUpdateRegistrator::Forward
+0x00007ff820de510f (Unity) ExecutePlayerLoop
+0x00007ff820de5285 (Unity) ExecutePlayerLoop
+0x00007ff820dea12f (Unity) PlayerLoop
+0x00007ff82176026a (Unity) EditorPlayerLoop::Execute
+0x00007ff82177734f (Unity) PlayerLoopController::InternalUpdateScene
+0x00007ff82177932f (Unity) PlayerLoopController::UpdateSceneIfNeededFromMainLoop
+0x00007ff8217731ed (Unity) Application::TickTimer
+0x00007ff821555aac (Unity) MainMessageLoop
+0x00007ff82155d542 (Unity) UnityMain
+0x00007ff756842f2a (Unity) __scrt_common_main_seh
+0x00007ff8c64b7374 (KERNEL32) BaseThreadInitThunk
+0x00007ff8c6cdcc91 (ntdll) RtlUserThreadStart
+
+Tween's OnComplete callback was ignored. Tween:  - CustomFloat  /  TextMeshProUGUI  /  0,25s.
+
+If you use tween.OnComplete(), Tween.Delay(), or sequence.ChainDelay() only for cosmetic purposes, you can turn off this error by passing 'warnIfTargetDestroyed: false' parameter to the method.
+More info: https://github.com/KyryloKuzyk/PrimeTween/discussions/4
+
+Not recommended: it's also possible to disable this setting globally with 'PrimeTweenConfig.warnIfTargetDestroyed = false', but doing so will silent potential logic errors and might introduce subtle hard-to-debug issues to your project.
+
+Add 'PRIME_TWEEN_SAFETY_CHECKS' to 'Project Settings/Player/Scripting Define Symbols' to see which tween produced this error (works only in Development Builds).
+
+0x00007ff82070235e (Unity) StackWalker::ShowCallstack
+0x00007ff821f36649 (Unity) PlatformStacktrace::GetStacktrace
+0x00007ff821f36ece (Unity) Stacktrace::GetStacktrace
+0x00007ff8206b2dbf (Unity) DebugStringToFile
+0x00007ff82056dac0 (Unity) DebugLogHandler_CUSTOM_Internal_Log
+0x000002ef897eb00d (Mono JIT Code) (wrapper managed-to-native) UnityEngine.DebugLogHandler:Internal_Log_Injected (UnityEngine.LogType,UnityEngine.LogOption,UnityEngine.Bindings.ManagedSpanWrapper&,intptr)
+0x000002ef897eaec3 (Mono JIT Code) UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+0x000002ef897eaadb (Mono JIT Code) UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+0x000002ef897ea821 (Mono JIT Code) UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+0x000002ef897ea70a (Mono JIT Code) UnityEngine.Debug:LogError (object,UnityEngine.Object)
+0x000002ef897ea65b (Mono JIT Code) PrimeTween.Assert:LogErrorWithStackTrace (string,long,object) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/Assert.cs:8)
+0x000002ef897e9b53 (Mono JIT Code) PrimeTween.TweenData:WarnOnCompleteIgnored (bool) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:756)
+0x000002ef897e97c3 (Mono JIT Code) PrimeTween.TweenData:EmergencyStop (bool,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:781)
+0x000002ef897a0a5b (Mono JIT Code) PrimeTween.Utils:SetAnimatedValue (PrimeTween.TweenData&,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/Utils.cs:279)
+0x000002ef897a049b (Mono JIT Code) PrimeTween.TweenData:ReportOnValueChange (PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:520)
+0x000002ef8979cda3 (Mono JIT Code) PrimeTween.TweenData:UpdateAndSetElapsedTimeTotal (single,int&,bool,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:405)
+0x000002ef8979caab (Mono JIT Code) PrimeTween.TweenData:SetElapsedTimeTotal (single,bool,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:235)
+0x000002ef8979c4e3 (Mono JIT Code) PrimeTween.TweenData:UpdateAndCheckIfRunning (single,PrimeTween.UnmanagedTweenData&) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/TweenData.cs:194)
+0x000002ef75465da3 (Mono JIT Code) PrimeTween.PrimeTweenManager:UpdateTweenArray (PrimeTween.TweenArray,single,single) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/PrimeTweenManager.cs:591)
+0x000002ef75463d6b (Mono JIT Code) PrimeTween.PrimeTweenManager:UpdateTweens (PrimeTween._UpdateType,System.Nullable`1<single>,System.Nullable`1<single>) (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/PrimeTweenManager.cs:721)
+0x000002ef7547175b (Mono JIT Code) PrimeTween.PrimeTweenManager:Update () (at ./Library/PackageCache/com.kyrylokuzyk.primetween@d4fabb15325a/Runtime/Internal/PrimeTweenManager.cs:527)
+0x000002ef752762f8 (Mono JIT Code) (wrapper runtime-invoke) object:runtime_invoke_void__this__ (object,intptr,intptr,intptr)
+0x00007ff81f786bfe (mono-2.0-bdwgc) mono_jit_runtime_invoke (at C:/build/output/Unity-Technologies/mono/mono/mini/mini-runtime.c:3445)
+0x00007ff81f6c8984 (mono-2.0-bdwgc) do_runtime_invoke (at C:/build/output/Unity-Technologies/mono/mono/metadata/object.c:3068)
+0x00007ff81f6c8a70 (mono-2.0-bdwgc) mono_runtime_invoke (at C:/build/output/Unity-Technologies/mono/mono/metadata/object.c:3115)
+0x00007ff820f3a054 (Unity) scripting_method_invoke
+0x00007ff820f40f13 (Unity) ScriptingInvocation::Invoke
+0x00007ff820e4bf47 (Unity) MonoBehaviour::CallMethodIfAvailable
+0x00007ff820e4c072 (Unity) MonoBehaviour::CallUpdateMethod
+0x00007ff8209f03bb (Unity) BaseBehaviourManager::CommonUpdate<BehaviourManager>
+0x00007ff8209f724a (Unity) BehaviourManager::Update
+0x00007ff820e06ccf (Unity) `InitPlayerLoopCallbacks'::`2'::UpdateScriptRunBehaviourUpdateRegistrator::Forward
+0x00007ff820de510f (Unity) ExecutePlayerLoop
+0x00007ff820de5285 (Unity) ExecutePlayerLoop
+0x00007ff820dea12f (Unity) PlayerLoop
+0x00007ff82176026a (Unity) EditorPlayerLoop::Execute
+0x00007ff82177734f (Unity) PlayerLoopController::InternalUpdateScene
+0x00007ff82177932f (Unity) PlayerLoopController::UpdateSceneIfNeededFromMainLoop
+0x00007ff8217731ed (Unity) Application::TickTimer
+0x00007ff821555aac (Unity) MainMessageLoop
+0x00007ff82155d542 (Unity) UnityMain
+0x00007ff756842f2a (Unity) __scrt_common_main_seh
+0x00007ff8c64b7374 (KERNEL32) BaseThreadInitThunk
+0x00007ff8c6cdcc91 (ntdll) RtlUserThreadStart
+
+
+Original profile unchanged: True

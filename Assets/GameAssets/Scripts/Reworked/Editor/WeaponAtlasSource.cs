@@ -7,7 +7,7 @@ namespace LittleLich.Reworked.Editor
 {
     public static class WeaponAtlasSource
     {
-        public const string Path="Assets/GameAssets/GFX/Sprites/Weaphons/MainWeaponAtlas.png";
+        public const string Path="Assets/GameAssets/Reworked/GFX/Sprites/Weapons/MainWeaponAtlas.png";
         public static void Validate()
         {
             var sprites=AssetDatabase.LoadAllAssetsAtPath(Path).OfType<Sprite>().ToArray();

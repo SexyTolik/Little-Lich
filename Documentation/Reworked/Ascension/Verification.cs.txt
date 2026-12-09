@@ -1,0 +1,166 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad] public static class AscensionVerification
+    {
+        static AscensionVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            if(!File.Exists("Temp/ascension-verify.txt")||EditorApplication.isCompiling||EditorApplication.isUpdating||EditorApplication.isPlayingOrWillChangePlaymode)return;
+            File.Delete("Temp/ascension-verify.txt");SessionState.SetBool("AscensionVerification",true);
+            SessionState.SetString("AscensionProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("AscensionVerification",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary ascension verification").AddComponent<AscensionVerificationRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode){SessionState.SetBool("AscensionVerification",false);File.AppendAllText("Documentation/Reworked/Ascension/Verification.txt","\nOriginal profile unchanged: "+(PlayerPrefs.GetString("LittleLich.Reworked.Profile","")==SessionState.GetString("AscensionProfileBefore","")));}
+        }
+    }
+    public sealed class AscensionVerificationRunner:MonoBehaviour
+    {
+        readonly List<string> report=new();readonly List<string> errors=new();readonly List<UnityEngine.Object> copies=new();int checks;
+        bool bossFight,vulnerable,fullMinute;
+        void Check(bool condition,string message){checks++;if(!condition)throw new Exception("FAIL "+message);report.Add("PASS "+message);}
+        void Log(string message,string trace,LogType kind){if(kind==LogType.Error||kind==LogType.Exception||kind==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void Awake(){DontDestroyOnLoad(gameObject);typeof(PlayerProfile).GetMethod("BeginSandbox",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Static).Invoke(null,new object[]{this,new PlayerProfile{Version=PlayerProfile.CurrentVersion,TutorialCompleted=true,Souls=500}});Application.logMessageReceived+=Log;SceneManager.sceneLoaded+=Loaded;}
+        void Loaded(Scene scene,LoadSceneMode mode)
+        {
+            var session=FindFirstObjectByType<ArenaSession>();if(!session||!session.Balance)return;
+            var clone=Instantiate(session.Balance);copies.Add(clone);session.Balance=clone;
+            var config=Instantiate(clone.Ascension);copies.Add(config);clone.Ascension=config;
+            if(!fullMinute){config.RitualSeconds=1;config.CelebrationSeconds=4;config.CreditsSeconds=2;config.SpawnInterval=.1f;config.MaxAlive=3;}
+            clone.Feedback.SoundVolume=0;session.Music=null;
+            clone.Feedback.HeavyHitStopFrames=clone.Feedback.FinisherHitStopFrames=0;
+        }
+        void Update()
+        {
+            var session=FindFirstObjectByType<ArenaSession>();
+            if(!session||session.Player==null||session.Player.Vitals==null)return;
+            session.Player.Vitals.Invulnerable=!vulnerable;session.Player.GetComponent<ArenaPlayerInput>().enabled=false;
+            foreach(var unit in session.Units)if(unit&&unit.GetComponent<UnitBrain>()&&!fullMinute&&!(bossFight&&session.Ritual&&unit==session.Ritual.Boss))unit.GetComponent<UnitBrain>().enabled=false;
+            var overlay=FindFirstObjectByType<TutorialOverlayView>();if(overlay){overlay.PauseForNewInstruction=false;overlay.Acknowledge();}
+        }
+        IEnumerator Start()
+        {
+            yield return null;SceneManager.LoadScene("ReworkedMenu");yield return null;yield return null;
+            var sequence=Run();while(true)
+            {
+                object step=null;bool more=false;Exception failure=null;
+                try{more=sequence.MoveNext();if(more)step=sequence.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.Add(failure.ToString());break;}if(!more){report.Add("SUCCESS "+checks+" checks");break;}yield return step;
+            }
+            report.Add("Runtime errors: "+errors.Count);report.AddRange(errors);File.WriteAllLines("Documentation/Reworked/Ascension/Verification.txt",report);
+            EditorApplication.isPlaying=false;
+        }
+        void Shot(string name)
+        {
+            var image=ScreenCapture.CaptureScreenshotAsTexture();File.WriteAllBytes("Documentation/Reworked/Ascension/"+name+".png",image.EncodeToPNG());Destroy(image);
+        }
+        ArenaSession Session=>FindFirstObjectByType<ArenaSession>();
+        void Place(Vector2 point){var player=Session.Player;player.Body.simulated=false;player.Move(Vector2.zero);player.Body.position=point;player.transform.position=point;Physics2D.SyncTransforms();}
+        IEnumerator Run()
+        {
+            var menu=FindFirstObjectByType<ReworkedMenuNavigation>();Check(menu,"main menu available");
+            var original=menu.Balance;Check(original.Ascension&&original.Ascension.RitualSeconds==60&&original.Ascension.EntrySouls==100,"production ritual defaults");
+            Check(!original.Rooms.Contains(original.Ascension.Temple),"temple removed from normal pool");
+            Check(original.Tutorial.Lessons.Select(x=>x.Room).Distinct().Count()==1&&original.Tutorial.Lessons[0].Room.GetComponent<TutorialCrypt>(),"all five lessons use dedicated crypt");
+            Check(FindFirstObjectByType<AscensionMenuView>().Button.interactable,"ritual button enabled with funds");yield return new WaitForEndOfFrame();Shot("Menu");
+            Check(RunLaunch.BeginRitual(original),"paid ritual launches");Check(PlayerProfile.Load().Souls==400,"entry debited once");
+            yield return null;yield return null;Check(Session.Ritual&&Session.Rooms.Current.name.StartsWith("DefiledTemple"),"ritual loads temple and skips tutorial");
+            var ritual=Session.Ritual;Check(!ritual.CanEarnSouls,"first ritual suppresses souls");
+            yield return new WaitForSeconds(2.2f);Check(Session.Units.Any(x=>x&&x.Team==Allegiance.Enemy),"endless enemies spawned");
+            var foe=Session.Units.First(x=>x&&x.Team==Allegiance.Enemy&&x.Vitals.Alive);foe.SoulReward=500;foe.Vitals.Kill();Check(Session.Wallet.Coins==0,"even arbitrary enemy rewards cannot yield souls first time");
+            Session.Player.Vitals.Invulnerable=false;Session.EndRun();Check(Session.Phase==ArenaPhase.Defeated&&PlayerProfile.Load().Souls==400,"failed first ritual cannot bank souls or refund entry");
+            Session.Restart();yield return null;yield return null;ritual=Session.Ritual;Check(ritual&&PlayerProfile.Load().Souls==300,"retry charges another 100 and stays in ritual mode");
+            float start=ritual.Progress;Place(ritual.Balance.Centre+Vector2.right*ritual.Balance.Radius*.65f);yield return new WaitForSeconds(.3f);Check(ritual.Progress>start,"time accumulates inside circle");
+            Place(new Vector2(0,-7));float held=ritual.Progress;yield return new WaitForSeconds(.25f);Check(Mathf.Abs(ritual.Progress-held)<.02f,"leaving circle pauses rather than resets progress");
+            Place(ritual.Balance.Centre+Vector2.right*ritual.Balance.Radius*.65f);Session.TogglePause();held=ritual.Progress;yield return new WaitForSecondsRealtime(.2f);Check(ritual.Progress==held,"pause freezes timer");Session.TogglePause();
+            yield return new WaitForEndOfFrame();Shot("Ritual");
+            for(int i=0;i<240&&!ritual.Boss;i++)yield return null;
+            Check(ritual.Boss&&ritual.Boss.Vitals.MaxHealth>original.Ascension.Knight.Health,"crowned empowered knight arrives");
+            yield return null;Check(ritual.Boss.GetComponent<AscensionCrown>(),"guardian wears crown");Check(!ritual.Boss.CanBeConverted&&!ritual.Boss.CanBeAnnihilated,"guardian protected from instant conversion and annihilation");
+            ritual.Boss.transform.position=ritual.Balance.Centre+new Vector2(-1.6f,-.5f);ritual.Boss.Body.position=ritual.Boss.transform.position;ritual.Boss.Body.simulated=false;yield return null;
+            float healthBeforeAttack=Session.Player.Vitals.Health;bossFight=vulnerable=true;ritual.Boss.Body.simulated=true;ritual.Boss.GetComponent<UnitBrain>().enabled=true;
+            float deadline=Time.unscaledTime+8;while(Time.unscaledTime<deadline&&Session.Player.Vitals.Health>=healthBeforeAttack)yield return null;
+            Check(Session.Player.Vitals.Health<healthBeforeAttack,"guardian navigates and lands a real attack");bossFight=vulnerable=false;ritual.Boss.GetComponent<UnitBrain>().enabled=false;ritual.Boss.Body.linearVelocity=Vector2.zero;ritual.Boss.Body.simulated=false;
+            yield return new WaitForEndOfFrame();Shot("Guardian");float oldHealth=Session.Player.Vitals.MaxHealth,oldSpeed=Session.Player.Speed,oldDamage=Session.PlayerProgression.Modifiers.Damage;
+            ritual.Boss.Vitals.Kill();Check(ritual.Completed&&PlayerProfile.Load().Ascended,"first victory persists ascension achievement");
+            Check(Mathf.Abs(Session.Player.Vitals.MaxHealth/oldHealth-1.1f)<.01f&&Mathf.Abs(Session.Player.Speed/oldSpeed-1.1f)<.01f&&Mathf.Abs(Session.PlayerProgression.Modifiers.Damage/oldDamage-1.1f)<.01f,"core stats boosted immediately");
+            Check(Session.Player.Vitals.HealthRegen>0&&Session.Player.GetComponent<AscensionGlow>(),"regeneration and violet glow granted");
+            Session.GrantAscension();Check(Mathf.Abs(Session.Player.Vitals.MaxHealth/oldHealth-1.1f)<.01f,"reward cannot stack");
+            var flash=new MaterialPropertyBlock();
+            for(int i=0;i<30;i++){yield return null;Session.Player.Graphics.GetPropertyBlock(flash);if(flash.GetColor("_HitFlash").a==0)break;}
+            Check(flash.GetColor("_HitFlash").a==0&&Session.Player.GetComponentsInChildren<SpriteRenderer>().Count(x=>x.name.StartsWith("Ascended violet glow"))==5,"damage flash clears and five violet halo layers remain");
+            yield return new WaitForEndOfFrame();Shot("Ascended");
+            for(int i=0;i<2000&&!ritual.Credits;i++)yield return null;Check(ritual.Credits,"credits follow celebration");yield return new WaitForEndOfFrame();Shot("Credits");
+            for(int i=0;i<2000&&!FindFirstObjectByType<ReworkedMenuNavigation>();i++)yield return null;
+            Check(FindFirstObjectByType<ReworkedMenuNavigation>()&&PlayerProfile.Load().Souls==300,"first victory returns without earning any souls");yield return null;yield return null;
+            Check(RunLaunch.BeginRitual(original),"repeat ritual launches");yield return null;yield return null;
+            Check(Session.Ritual.CanEarnSouls&&PlayerProfile.Load().Souls==200,"repeat entry charged and rewards enabled");
+            Check(Mathf.Abs(Session.Player.Vitals.MaxHealth/oldHealth-1.1f)<.01f,"permanent stats applied on later run exactly once");
+            var enemy=Session.Spawn(original.Enemies[0].Unit,Session.Player.transform.position,Allegiance.Enemy);enemy.SoulReward=7;enemy.Vitals.Kill();Check(Session.Wallet.Coins==7,"ascended player earns ritual souls");
+            Session.Player.Vitals.Invulnerable=false;Session.Menu();yield return null;yield return null;Check(PlayerProfile.Load().Souls==207,"repeat earnings banked once");
+            var profile=PlayerProfile.Load();profile.Souls=99;profile.Save();Check(!RunLaunch.BeginRitual(original)&&PlayerProfile.Load().Souls==99,"insufficient funds cannot launch or charge");
+            var saved=JsonUtility.ToJson(PlayerProfile.Load());RunLaunch.Replay();yield return null;yield return null;
+            for(int lesson=0;lesson<5;lesson++)
+            {
+                Check(Session.Training&&Session.Tutorial.Room==lesson,"tutorial lesson "+lesson);
+                var crypt=Session.Rooms.Current.GetComponent<TutorialCrypt>();Check(crypt&&crypt.ProgressGate.enabled,"linear crypt threshold initially closed");
+                Check(Session.Rooms.Current.GetComponentInChildren<UnityEngine.Tilemaps.TilemapCollider2D>(),"crypt walls use TilemapCollider2D");
+                if(lesson==0)
+                {
+                    yield return new WaitForEndOfFrame();Shot("Crypt-start");
+                    Session.Player.Body.simulated=true;Session.Player.Move(Vector2.right);yield return new WaitForSeconds(.4f);Check(Session.Player.Body.position.x>.5f,"player physically walks through crypt");
+                    Place(new Vector2(4,-8));Session.Player.Body.simulated=true;Session.Player.Move(Vector2.right);yield return new WaitForSeconds(.7f);Session.Player.Move(Vector2.zero);
+                    Check(Session.Player.Body.position.x<5,"tilemap wall physically blocks player");
+                    Check(!Session.Navigation.ClearShot(new Vector2(0,-5),new Vector2(0,-3)),"closed tutorial threshold blocks navigation");
+                    Place(Session.Tutorial.MoveMarker);Session.Tutorial.AttackPerformed(false);
+                }
+                if(lesson==2)Session.Tutorial.AttackPerformed(true);
+                foreach(var unit in Session.Units.Where(x=>x&&x.Team==Allegiance.Enemy&&x.Vitals.Alive).ToArray())unit.Vitals.Kill();
+                yield return null;
+                if(lesson==1||lesson==3)
+                {
+                    int slot=lesson==1?0:1;var corpse=Session.Units.First(x=>x&&x.Corpse);Place(corpse.transform.position);Session.SetTutorialReading(false);
+                    Check(Session.Summoning.Summon(slot),"actual summoning completes lesson "+lesson);
+                    foreach(var unit in Session.Units.Where(x=>x&&x.Team==Allegiance.Enemy&&x.Vitals.Alive).ToArray())unit.Vitals.Kill();
+                }
+                if(lesson==4){Session.Shadow.Skip();Session.Tutorial.InventoryOpened();Session.Tutorial.WeaponSelected();Session.Tutorial.RewardClaimed();}
+                for(int i=0;i<180&&!Session.Tutorial.ReadyForPortal;i++){Session.SetTutorialReading(false);yield return null;}
+                Check(Session.Tutorial.ReadyForPortal&&!crypt.ProgressGate.enabled,"lesson opens passage "+lesson);
+                if(lesson==4){Place((Vector2)Session.Rooms.Current.PortalPoint.position-Vector2.up);yield return null;yield return new WaitForEndOfFrame();Shot("Crypt-exit");}
+                Place(Session.Rooms.Current.PortalPoint.position);yield return null;yield return null;
+            }
+            for(int i=0;i<240&&!FindFirstObjectByType<ReworkedMenuNavigation>();i++)yield return null;
+            Check(FindFirstObjectByType<ReworkedMenuNavigation>(),"walking into daylight returns to menu");
+            Check(JsonUtility.ToJson(PlayerProfile.Load())==saved,"tutorial replay preserves achievement, stats, souls and loadout");
+            FindFirstObjectByType<ReworkedMenuNavigation>().LaunchArena();yield return null;yield return null;
+            Check(!Session.Ritual&&!Session.Training&&Session.Waves.Wave==1,"ordinary run still starts a normal wave");
+            Check(Session.Rooms.Current.name!="DefiledTemple(Clone)"&&Mathf.Abs(Session.Player.Vitals.MaxHealth/oldHealth-1.1f)<.01f,"ordinary run excludes ritual temple and keeps permanent ascension stats");
+            fullMinute=true;PlayerProfile.Load().Deposit(1);Check(RunLaunch.BeginRitual(original),"full-duration control ritual starts");yield return null;yield return null;
+            var actual=Session.Ritual;Check(actual.Balance.RitualSeconds==60&&actual.Balance.MaxAlive==12&&Mathf.Abs(actual.Balance.SpawnInterval-1.6f)<.01f,"control run uses production timer and spawn settings");
+            Place(actual.Balance.Centre+Vector2.right);Session.Player.Body.simulated=true;Session.Player.Body.constraints=RigidbodyConstraints2D.FreezeAll;
+            float gameStart=Time.time;float timeout=Time.realtimeSinceStartup+110;int maxAlive=0;bool capped=true;
+            while(!actual.Boss&&Time.realtimeSinceStartup<timeout)
+            {
+                int count=Session.Units.Count(x=>x&&x.Team==Allegiance.Enemy&&x.Vitals.Alive);maxAlive=Mathf.Max(maxAlive,count);capped&=count<=actual.Balance.MaxAlive;
+                yield return null;
+            }
+            Check(actual.Boss&&actual.Progress==60&&Time.time-gameStart>=59.9f,"guardian appears after the full sixty seconds");
+            Check(capped&&maxAlive==12,"live AI wave reaches but never exceeds twelve ordinary enemies");
+            report.Add("Production control duration: "+(Time.time-gameStart)+" game seconds; peak ordinary enemies: "+maxAlive);
+            yield return new WaitForEndOfFrame();Shot("Full-minute");
+            Check(errors.Count==0,"no runtime errors");
+        }
+        void OnDestroy(){SceneManager.sceneLoaded-=Loaded;Application.logMessageReceived-=Log;typeof(PlayerProfile).GetMethod("EndSandbox",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Static).Invoke(null,new object[]{this});foreach(var copy in copies)if(copy)Destroy(copy);}
+    }
+}

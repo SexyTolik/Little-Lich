@@ -1,0 +1,143 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class WallEdgeVerification
+    {
+        static WallEdgeVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/wall-edge-verify.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(request);SessionState.SetBool("VerifyWallEdges",true);
+            SessionState.SetString("EdgeProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.LogEntries").GetMethod("Clear",BindingFlags.Public|BindingFlags.Static).Invoke(null,null);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("VerifyWallEdges",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary tile seam verification").AddComponent<WallEdgeVerificationRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("VerifyWallEdges",false);
+                File.AppendAllText("Documentation/Reworked/WallEdgesAndPebbles/Verification.txt","\nProfile unchanged after Play Mode: "+(SessionState.GetString("EdgeProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","")));
+            }
+        }
+    }
+    public sealed class WallEdgeVerificationRunner:MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool value,string message){checks++;if(!value)throw new Exception("FAILED: "+message);report.AppendLine("PASS "+message);}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/WallEdgesAndPebbles/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+
+
+        IEnumerator Run()
+        {
+            GameTestLab lab=null;for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"lab ready");var session=lab.Session;var player=session.Player;
+            player.GetComponent<ArenaPlayerInput>().enabled=false;
+            foreach(var prefab in lab.Rooms)
+            {
+                lab.SelectRoom(Array.IndexOf(lab.Rooms,prefab));yield return null;
+                var room=session.Rooms.Current;
+                Check(room.Obstacles.All(x=>x),"valid navigation obstacles "+prefab.name);
+                foreach(var map in room.GetComponentsInChildren<Tilemap>())foreach(var cell in map.cellBounds.allPositionsWithin)
+                {
+                    if(!map.HasTile(cell))continue;
+                    if(RoomTileRules.SmallStone(map.GetTile(cell).name))
+                    {
+                        var renderer=map.GetComponent<TilemapRenderer>();
+                        Check(renderer.sortingLayerName==RoomVisualSorting.GroundDetails&&renderer.sortingOrder<0,"flat stone below living units "+prefab.name+" "+cell);
+                        Check(renderer.sharedMaterial&&renderer.sharedMaterial.shader.name=="Sprites/Default","stone does not mask the character "+prefab.name+" "+cell);
+                    }
+                }
+                foreach(var stamp in RoomGameplayRepair.Stamps(room.gameObject))
+                {
+                    if(!stamp.Map.Contains("/04 ")||!RoomTileRules.WalkableWallTrim(stamp.Sprite)&&!RoomTileRules.WalkableWallTrim(stamp.Tile))continue;
+                    if(stamp.Cell.x<=-12||stamp.Cell.x>=11||stamp.Cell.y<=-10||stamp.Cell.y>=13)continue;
+                    Check(!room.Obstacles.Any(c=>c&&c.name.StartsWith("Masonry ")&&((Vector2)c.transform.TransformPoint(c.offset)-(Vector2)stamp.Center).sqrMagnitude<.00001f),"no trim-cell obstacle "+prefab.name+" "+stamp.Cell);
+                }
+                foreach(var prop in room.Environment.Props)if(prop)
+                {
+                    Check(prop.Blocker&&prop.AdditionalBlockers.All(x=>x),"destructible references valid "+prefab.name+" "+prop.name);
+                    Check(room.Obstacles.Contains(prop.Blocker)&&prop.AdditionalBlockers.All(room.Obstacles.Contains),"destructible blockers remain in navigation "+prefab.name);
+                }
+                Check(room.Obstacles.Count(c=>c.name.EndsWith("stone boundary"))==4,"four outer arena boundaries retained "+prefab.name);
+            }
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;yield return null;
+            // The lab restores input one frame after room selection; disable it after that restoration.
+            player.GetComponent<ArenaPlayerInput>().enabled=false;
+            player.ManualMovement=false;player.Body.simulated=true;session.SetPhase(ArenaPhase.Intermission);
+            foreach(var test in new[]{(name:"horizontal wall trim",start:new Vector2(-8.6f,-3.5f),direction:Vector2.right,ticks:40),(name:"upper end cap",start:new Vector2(-10.4f,-2.5f),direction:Vector2.right,ticks:35),(name:"solid wall face",start:new Vector2(-7.5f,-3.3f),direction:Vector2.down,ticks:40)})
+            {
+                player.Body.linearVelocity=Vector2.zero;player.Body.position=test.start;player.transform.position=test.start;Physics2D.SyncTransforms();player.Move(test.direction);
+                for(int i=0;i<test.ticks;i++)yield return new WaitForFixedUpdate();
+                Vector2 finish=player.Body.position;player.Move(Vector2.zero);player.Body.linearVelocity=Vector2.zero;
+                report.AppendLine($"MOTION {test.name}: {test.start} -> {finish}; speed {player.Speed}");
+                Debug.Log($"Temporary wall-edge verification {test.name}: {test.start} -> {finish}");
+                Check(test.direction==Vector2.right?finish.x>test.start.x+1.7f:finish.y>-4.2f&&finish.y<test.start.y-.1f,"physics behaviour "+test.name);
+            }
+            Check(session.Navigation.ClearShot(new Vector2(-8.6f,-3.5f),new Vector2(-6.2f,-3.5f)),"AI direct route over horizontal trim is clear");
+            Check(session.Navigation.ClearShot(new Vector2(-10.4f,-2.5f),new Vector2(-8.7f,-2.5f)),"AI direct route over end cap is clear");
+            Check(!session.Navigation.ClearShot(new Vector2(-7.5f,-3.3f),new Vector2(-7.5f,-5.5f)),"solid wall remains blocked for AI");
+            player.Body.simulated=false;player.ManualMovement=true;player.enabled=false;player.Animator.enabled=false;
+            var pebble=FindObjectsByType<Tilemap>(FindObjectsSortMode.None).First(m=>RoomTileRules.GroundDetailsMap(m.name));
+            Vector3Int pebbleCell=default;foreach(var cell in pebble.cellBounds.allPositionsWithin)if(pebble.HasTile(cell)){pebbleCell=cell;break;}
+            var matrix=pebble.GetTransformMatrix(pebbleCell);var position=pebble.GetCellCenterWorld(pebbleCell)+pebble.transform.TransformVector(matrix.GetColumn(3));
+            var graphics=player.Graphics;var spriteBefore=graphics.sprite;var materialBefore=graphics.sharedMaterial;var colorBefore=graphics.color;
+            var texture=new Texture2D(8,20,TextureFormat.RGBA32,false);texture.SetPixels(Enumerable.Repeat(Color.magenta,160).ToArray());texture.Apply();
+            var diagnostic=Sprite.Create(texture,new Rect(0,0,8,20),new Vector2(.5f,0),16);graphics.sprite=diagnostic;graphics.sharedMaterial=new Material(Shader.Find("Sprites/Default"));graphics.color=Color.white;
+            var renderers=FindObjectsByType<Renderer>(FindObjectsSortMode.None);var enabled=renderers.Select(x=>x.enabled).ToArray();foreach(var renderer in renderers)renderer.enabled=false;
+            var isolated=Instantiate(pebble,pebble.transform.parent);foreach(var cell in isolated.cellBounds.allPositionsWithin)if(cell!=pebbleCell)isolated.SetTile(cell,null);
+            var target=isolated.GetComponent<TilemapRenderer>();target.enabled=true;
+            var go=new GameObject("Temporary pebble verification camera");var camera=go.AddComponent<Camera>();camera.enabled=false;camera.orthographic=true;camera.orthographicSize=2;camera.aspect=1;camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=Color.black;camera.transparencySortMode=TransparencySortMode.CustomAxis;camera.transparencySortAxis=Vector3.up;camera.transform.position=position+new Vector3(0,.5f,-10);camera.targetTexture=new RenderTexture(512,512,24);camera.allowHDR=false;camera.allowMSAA=false;
+            var rect=new Rect(0,0,512,512);
+            Color32[] Pixels()
+            {
+                UnityEngine.Rendering.SortingGroup.UpdateAllSortingGroups();camera.Render();var previous=RenderTexture.active;RenderTexture.active=camera.targetTexture;
+                var image=new Texture2D(512,512,TextureFormat.RGB24,false);image.ReadPixels(rect,0,0);image.Apply();RenderTexture.active=previous;var colors=image.GetPixels32();Destroy(image);return colors;
+            }
+            foreach(float offset in new[]{-.2f,.2f})
+            {
+                player.transform.position=position+new Vector3(0,offset);graphics.enabled=false;player.VisualSorting.Sync();target.enabled=true;var stones=Pixels();
+                target.enabled=false;graphics.enabled=true;player.VisualSorting.Sync();var body=Pixels();target.enabled=true;var mixed=Pixels();int overlap=0,wrong=0;
+                for(int i=0;i<mixed.Length;i++)
+                {
+                    var a=body[i];var b=stones[i];if(a.r<240||a.b<240||a.g>10||b.r+b.g+b.b<30)continue;overlap++;var c=mixed[i];if(c.r<240||c.b<240||c.g>10)wrong++;
+                }
+                report.AppendLine($"PEBBLE offset {offset}: {wrong}/{overlap} wrong overlap pixels");Check(overlap>20&&wrong==0,"small stone always below character, Y offset "+offset);
+            }
+            DestroyImmediate(isolated.gameObject);for(int i=0;i<renderers.Length;i++)if(renderers[i])renderers[i].enabled=enabled[i];
+            Destroy(graphics.sharedMaterial);graphics.sprite=spriteBefore;graphics.sharedMaterial=materialBefore;graphics.color=colorBefore;player.enabled=true;player.Animator.enabled=true;
+            Destroy(camera.targetTexture);Destroy(go);Destroy(diagnostic);Destroy(texture);
+            Check(errors.Count==0,"no new runtime errors");
+        }
+    }
+}
+

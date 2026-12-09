@@ -36,13 +36,20 @@ namespace LittleLich.Reworked
         }
 
         public static void Burst(Transform root, string id, Vector2 position, float size = 0, Color? tint = null,
-            Vector2 direction = default, float growth = 1.3f, int order = 500, Vector2 drift = default)
+            Vector2 direction = default, float growth = 1.3f, int order = 500, Vector2 drift = default, float lifetime=0)
         {
             var entry = Library ? Library.Find(id) : null;
             if (!root || entry == null || !entry.Sprite) return;
             var pool = root.GetComponent<WeaponVfxPool>();
             if (!pool) pool = root.gameObject.AddComponent<WeaponVfxPool>();
-            pool.Emit(entry, position, size, tint ?? Color.white, direction, growth, order, drift);
+            pool.Emit(entry, position, size, tint ?? Color.white, direction, growth, order, drift,lifetime);
+        }
+
+        public static void PlayerSlash(UnitActor owner,float range,Color tint,bool sweep=false,Vector2? origin=null,float angle=180)
+        {
+            var pool=owner.Session.Effects.Root.GetComponent<WeaponVfxPool>();
+            if(!pool)pool=owner.Session.Effects.Root.gameObject.AddComponent<WeaponVfxPool>();
+            pool.EmitMeleeTrail(owner.Session,origin??(Vector2)owner.transform.position,owner.Facing,range,angle,tint,sweep);
         }
 
         public static Sprite PixelSprite(string kind)

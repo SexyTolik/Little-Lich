@@ -1,0 +1,11 @@
+01 Ground base: Ground / 0 / Individual
+02 Mud and islands: Ground / 30 / Individual
+03 Paths: Ground / 50 / Individual
+04 Walls: World / 0 / Individual
+05 Swamp objects: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Water and banks: Ground / 25 / Individual
+03 Water ripples: Ground / 36 / Individual
+03 Lily pads: Ground / 38 / Individual
+Tile composition hash unchanged: EEAE56606AB88E2EDAA724DCE7FC30216DAA851881094A523A688E21BE58D82E
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

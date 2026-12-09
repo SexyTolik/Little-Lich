@@ -1,0 +1,437 @@
+PASS 436 FAIL 0 runtime errors 0
+PASS Startup | arena initialized
+PASS Startup | all 13 authored prefabs found
+PASS AbandonedCemetery | room is available in normal run catalog
+PASS AbandonedCemetery | room loaded via RoomDirector
+PASS AbandonedCemetery | arrival, portal and enemy markers assigned
+PASS AbandonedCemetery | player arrival is clear
+PASS AbandonedCemetery | portal point is clear
+PASS AbandonedCemetery | navigation route arrival to portal
+PASS AbandonedCemetery | spawn clear including random jitter: Enemy Entry 0
+PASS AbandonedCemetery | enemy route from Enemy Entry 0
+PASS AbandonedCemetery | spawn clear including random jitter: Enemy Entry 1
+PASS AbandonedCemetery | enemy route from Enemy Entry 1
+PASS AbandonedCemetery | spawn clear including random jitter: Enemy Entry 2
+PASS AbandonedCemetery | enemy route from Enemy Entry 2
+PASS AbandonedCemetery | spawn clear including random jitter: Enemy Entry 3
+PASS AbandonedCemetery | enemy route from Enemy Entry 3
+PASS AbandonedCemetery | player physically reached portal without teleport; distance moved=13,8
+PASS AbandonedCemetery | wave spawned enemies
+PASS AbandonedCemetery | wave finished spawning
+PASS AbandonedCemetery | spawned enemies are outside static blockers
+PASS AbandonedCemetery | enemy AI advances or reaches attack range
+PASS AbandonedCemetery | enemy attack damages player
+PASS AbandonedCemetery | environment mechanics initialized
+PASS AbandonedCemetery | cleared battle opens portal and intermission
+PASS AbandonedCemetery | portal starts next room and next wave
+PASS AbandonedCemetery | room reuses pooled instance
+PASS AbandonedCemetery | pooled destructibles and objectives restored
+PASS AbandonedCemetery | pooled tile cells and all additional colliders restored
+PASS AbandonedCemetery | pooled tile colors, transforms, flags and artwork restored exactly
+PASS AbandonedFortress | room is available in normal run catalog
+PASS AbandonedFortress | room loaded via RoomDirector
+PASS AbandonedFortress | arrival, portal and enemy markers assigned
+PASS AbandonedFortress | player arrival is clear
+PASS AbandonedFortress | portal point is clear
+PASS AbandonedFortress | navigation route arrival to portal
+PASS AbandonedFortress | spawn clear including random jitter: Entry NW
+PASS AbandonedFortress | enemy route from Entry NW
+PASS AbandonedFortress | spawn clear including random jitter: Entry NE
+PASS AbandonedFortress | enemy route from Entry NE
+PASS AbandonedFortress | spawn clear including random jitter: Entry W
+PASS AbandonedFortress | enemy route from Entry W
+PASS AbandonedFortress | spawn clear including random jitter: Entry E
+PASS AbandonedFortress | enemy route from Entry E
+PASS AbandonedFortress | player physically reached portal without teleport; distance moved=13,2
+PASS AbandonedFortress | wave spawned enemies
+PASS AbandonedFortress | wave finished spawning
+PASS AbandonedFortress | spawned enemies are outside static blockers
+PASS AbandonedFortress | enemy AI advances or reaches attack range
+PASS AbandonedFortress | enemy attack damages player
+PASS AbandonedFortress | environment mechanics initialized
+PASS AbandonedFortress | destructible collider ownership resolves for projectile hits
+PASS AbandonedFortress | melee-only breakable rejects ranged damage
+PASS AbandonedFortress | breakable linked to visible tile cells
+PASS AbandonedFortress | melee destroys breakable and frees all colliders
+PASS AbandonedFortress | destroyed artwork cells disappear
+PASS AbandonedFortress | destructible collider ownership resolves for projectile hits
+PASS AbandonedFortress | melee-only breakable rejects ranged damage
+PASS AbandonedFortress | breakable linked to visible tile cells
+PASS AbandonedFortress | melee destroys breakable and frees all colliders
+PASS AbandonedFortress | destroyed artwork cells disappear
+PASS AbandonedFortress | destructible collider ownership resolves for projectile hits
+PASS AbandonedFortress | melee-only breakable rejects ranged damage
+PASS AbandonedFortress | breakable linked to visible tile cells
+PASS AbandonedFortress | melee destroys breakable and frees all colliders
+PASS AbandonedFortress | destroyed artwork cells disappear
+PASS AbandonedFortress | destructible collider ownership resolves for projectile hits
+PASS AbandonedFortress | melee-only breakable rejects ranged damage
+PASS AbandonedFortress | breakable linked to visible tile cells
+PASS AbandonedFortress | melee destroys breakable and frees all colliders
+PASS AbandonedFortress | destroyed artwork cells disappear
+PASS AbandonedFortress | cleared battle opens portal and intermission
+PASS AbandonedFortress | portal starts next room and next wave
+PASS AbandonedFortress | room reuses pooled instance
+PASS AbandonedFortress | pooled destructibles and objectives restored
+PASS AbandonedFortress | pooled tile cells and all additional colliders restored
+PASS AbandonedFortress | pooled tile colors, transforms, flags and artwork restored exactly
+PASS AncientNecropolis | room is available in normal run catalog
+PASS AncientNecropolis | room loaded via RoomDirector
+PASS AncientNecropolis | arrival, portal and enemy markers assigned
+PASS AncientNecropolis | player arrival is clear
+PASS AncientNecropolis | portal point is clear
+PASS AncientNecropolis | navigation route arrival to portal
+PASS AncientNecropolis | spawn clear including random jitter: Entry NW
+PASS AncientNecropolis | enemy route from Entry NW
+PASS AncientNecropolis | spawn clear including random jitter: Entry NE
+PASS AncientNecropolis | enemy route from Entry NE
+PASS AncientNecropolis | spawn clear including random jitter: Entry W
+PASS AncientNecropolis | enemy route from Entry W
+PASS AncientNecropolis | spawn clear including random jitter: Entry E
+PASS AncientNecropolis | enemy route from Entry E
+PASS AncientNecropolis | player physically reached portal without teleport; distance moved=12,9
+PASS AncientNecropolis | wave spawned enemies
+PASS AncientNecropolis | wave finished spawning
+PASS AncientNecropolis | spawned enemies are outside static blockers
+PASS AncientNecropolis | enemy AI advances or reaches attack range
+PASS AncientNecropolis | enemy attack damages player
+PASS AncientNecropolis | environment mechanics initialized
+PASS AncientNecropolis | aura grants mana and correct player/minion damage without buffing enemies
+PASS AncientNecropolis | aura damage resets when player leaves
+PASS AncientNecropolis | cleared battle opens portal and intermission
+PASS AncientNecropolis | portal starts next room and next wave
+PASS AncientNecropolis | room reuses pooled instance
+PASS AncientNecropolis | pooled destructibles and objectives restored
+PASS AncientNecropolis | pooled tile cells and all additional colliders restored
+PASS AncientNecropolis | pooled tile colors, transforms, flags and artwork restored exactly
+PASS CorruptedFields | room is available in normal run catalog
+PASS CorruptedFields | room loaded via RoomDirector
+PASS CorruptedFields | arrival, portal and enemy markers assigned
+PASS CorruptedFields | player arrival is clear
+PASS CorruptedFields | portal point is clear
+PASS CorruptedFields | navigation route arrival to portal
+PASS CorruptedFields | spawn clear including random jitter: Entry NW
+PASS CorruptedFields | enemy route from Entry NW
+PASS CorruptedFields | spawn clear including random jitter: Entry NE
+PASS CorruptedFields | enemy route from Entry NE
+PASS CorruptedFields | spawn clear including random jitter: Entry W
+PASS CorruptedFields | enemy route from Entry W
+PASS CorruptedFields | spawn clear including random jitter: Entry E
+PASS CorruptedFields | enemy route from Entry E
+PASS CorruptedFields | player physically reached portal without teleport; distance moved=13,8
+PASS CorruptedFields | wave spawned enemies
+PASS CorruptedFields | wave finished spawning
+PASS CorruptedFields | spawned enemies are outside static blockers
+PASS CorruptedFields | enemy AI advances or reaches attack range
+PASS CorruptedFields | enemy attack damages player
+PASS CorruptedFields | environment mechanics initialized
+PASS CorruptedFields | cover hides distant enemy
+PASS CorruptedFields | attack reveal removes concealment
+PASS CorruptedFields | mandatory source linked to visible destructible artwork
+PASS CorruptedFields | mandatory source blocks portal
+PASS CorruptedFields | source can be destroyed
+PASS CorruptedFields | cleared battle opens portal and intermission
+PASS CorruptedFields | portal starts next room and next wave
+PASS CorruptedFields | room reuses pooled instance
+PASS CorruptedFields | pooled destructibles and objectives restored
+PASS CorruptedFields | pooled tile cells and all additional colliders restored
+PASS CorruptedFields | pooled tile colors, transforms, flags and artwork restored exactly
+PASS CursedSwamp | room is available in normal run catalog
+PASS CursedSwamp | room loaded via RoomDirector
+PASS CursedSwamp | arrival, portal and enemy markers assigned
+PASS CursedSwamp | player arrival is clear
+PASS CursedSwamp | portal point is clear
+PASS CursedSwamp | navigation route arrival to portal
+PASS CursedSwamp | spawn clear including random jitter: Entry NW
+PASS CursedSwamp | enemy route from Entry NW
+PASS CursedSwamp | spawn clear including random jitter: Entry NE
+PASS CursedSwamp | enemy route from Entry NE
+PASS CursedSwamp | spawn clear including random jitter: Entry W
+PASS CursedSwamp | enemy route from Entry W
+PASS CursedSwamp | spawn clear including random jitter: Entry E
+PASS CursedSwamp | enemy route from Entry E
+PASS CursedSwamp | player physically reached portal without teleport; distance moved=13,8
+PASS CursedSwamp | wave spawned enemies
+PASS CursedSwamp | wave finished spawning
+PASS CursedSwamp | spawned enemies are outside static blockers
+PASS CursedSwamp | enemy AI advances or reaches attack range
+PASS CursedSwamp | enemy attack damages player
+PASS CursedSwamp | environment mechanics initialized
+PASS CursedSwamp | water applies slow to player, minion and enemy
+PASS CursedSwamp | water slow resets outside water
+PASS CursedSwamp | visible water interior matches slow zones (0 of 60 interior points outside triggers)
+PASS CursedSwamp | cleared battle opens portal and intermission
+PASS CursedSwamp | portal starts next room and next wave
+PASS CursedSwamp | room reuses pooled instance
+PASS CursedSwamp | pooled destructibles and objectives restored
+PASS CursedSwamp | pooled tile cells and all additional colliders restored
+PASS CursedSwamp | pooled tile colors, transforms, flags and artwork restored exactly
+PASS DefiledTemple | room is available in normal run catalog
+PASS DefiledTemple | room loaded via RoomDirector
+PASS DefiledTemple | arrival, portal and enemy markers assigned
+PASS DefiledTemple | player arrival is clear
+PASS DefiledTemple | portal point is clear
+PASS DefiledTemple | navigation route arrival to portal
+PASS DefiledTemple | spawn clear including random jitter: Enemy Entry 0
+PASS DefiledTemple | enemy route from Enemy Entry 0
+PASS DefiledTemple | spawn clear including random jitter: Enemy Entry 1
+PASS DefiledTemple | enemy route from Enemy Entry 1
+PASS DefiledTemple | spawn clear including random jitter: Enemy Entry 2
+PASS DefiledTemple | enemy route from Enemy Entry 2
+PASS DefiledTemple | spawn clear including random jitter: Enemy Entry 3
+PASS DefiledTemple | enemy route from Enemy Entry 3
+PASS DefiledTemple | player physically reached portal without teleport; distance moved=14,0
+PASS DefiledTemple | wave spawned enemies
+PASS DefiledTemple | wave finished spawning
+PASS DefiledTemple | spawned enemies are outside static blockers
+PASS DefiledTemple | enemy AI advances or reaches attack range
+PASS DefiledTemple | enemy attack damages player
+PASS DefiledTemple | environment mechanics initialized
+PASS DefiledTemple | cleared battle opens portal and intermission
+PASS DefiledTemple | portal starts next room and next wave
+PASS DefiledTemple | room reuses pooled instance
+PASS DefiledTemple | pooled destructibles and objectives restored
+PASS DefiledTemple | pooled tile cells and all additional colliders restored
+PASS DefiledTemple | pooled tile colors, transforms, flags and artwork restored exactly
+PASS DesecratedCemetery | room is available in normal run catalog
+PASS DesecratedCemetery | room loaded via RoomDirector
+PASS DesecratedCemetery | arrival, portal and enemy markers assigned
+PASS DesecratedCemetery | player arrival is clear
+PASS DesecratedCemetery | portal point is clear
+PASS DesecratedCemetery | navigation route arrival to portal
+PASS DesecratedCemetery | spawn clear including random jitter: Entry NW
+PASS DesecratedCemetery | enemy route from Entry NW
+PASS DesecratedCemetery | spawn clear including random jitter: Entry NE
+PASS DesecratedCemetery | enemy route from Entry NE
+PASS DesecratedCemetery | spawn clear including random jitter: Entry W
+PASS DesecratedCemetery | enemy route from Entry W
+PASS DesecratedCemetery | spawn clear including random jitter: Entry E
+PASS DesecratedCemetery | enemy route from Entry E
+PASS DesecratedCemetery | player physically reached portal without teleport; distance moved=13,8
+PASS DesecratedCemetery | wave spawned enemies
+PASS DesecratedCemetery | wave finished spawning
+PASS DesecratedCemetery | spawned enemies are outside static blockers
+PASS DesecratedCemetery | enemy AI advances or reaches attack range
+PASS DesecratedCemetery | enemy attack damages player
+PASS DesecratedCemetery | environment mechanics initialized
+PASS DesecratedCemetery | altar spends finite reinforcement budget
+PASS DesecratedCemetery | cleared battle opens portal and intermission
+PASS DesecratedCemetery | portal starts next room and next wave
+PASS DesecratedCemetery | room reuses pooled instance
+PASS DesecratedCemetery | pooled destructibles and objectives restored
+PASS DesecratedCemetery | pooled tile cells and all additional colliders restored
+PASS DesecratedCemetery | pooled tile colors, transforms, flags and artwork restored exactly
+PASS InfectedFields | room is available in normal run catalog
+PASS InfectedFields | room loaded via RoomDirector
+PASS InfectedFields | arrival, portal and enemy markers assigned
+PASS InfectedFields | player arrival is clear
+PASS InfectedFields | portal point is clear
+PASS InfectedFields | navigation route arrival to portal
+PASS InfectedFields | spawn clear including random jitter: Entry NW
+PASS InfectedFields | enemy route from Entry NW
+PASS InfectedFields | spawn clear including random jitter: Entry NE
+PASS InfectedFields | enemy route from Entry NE
+PASS InfectedFields | spawn clear including random jitter: Entry W
+PASS InfectedFields | enemy route from Entry W
+PASS InfectedFields | spawn clear including random jitter: Entry E
+PASS InfectedFields | enemy route from Entry E
+PASS InfectedFields | player physically reached portal without teleport; distance moved=15,3
+PASS InfectedFields | wave spawned enemies
+PASS InfectedFields | wave finished spawning
+PASS InfectedFields | spawned enemies are outside static blockers
+PASS InfectedFields | enemy AI advances or reaches attack range
+PASS InfectedFields | enemy attack damages player
+PASS InfectedFields | environment mechanics initialized
+PASS InfectedFields | destructible collider ownership resolves for projectile hits
+PASS InfectedFields | melee-only breakable rejects ranged damage
+PASS InfectedFields | breakable linked to visible tile cells
+PASS InfectedFields | melee destroys breakable and frees all colliders
+PASS InfectedFields | destroyed artwork cells disappear
+PASS InfectedFields | destructible collider ownership resolves for projectile hits
+PASS InfectedFields | melee-only breakable rejects ranged damage
+PASS InfectedFields | breakable linked to visible tile cells
+PASS InfectedFields | melee destroys breakable and frees all colliders
+PASS InfectedFields | destroyed artwork cells disappear
+PASS InfectedFields | cover hides distant enemy
+PASS InfectedFields | attack reveal removes concealment
+PASS InfectedFields | cleared battle opens portal and intermission
+PASS InfectedFields | portal starts next room and next wave
+PASS InfectedFields | room reuses pooled instance
+PASS InfectedFields | pooled destructibles and objectives restored
+PASS InfectedFields | pooled tile cells and all additional colliders restored
+PASS InfectedFields | pooled tile colors, transforms, flags and artwork restored exactly
+PASS OldQuarry | room is available in normal run catalog
+PASS OldQuarry | room loaded via RoomDirector
+PASS OldQuarry | arrival, portal and enemy markers assigned
+PASS OldQuarry | player arrival is clear
+PASS OldQuarry | portal point is clear
+PASS OldQuarry | navigation route arrival to portal
+PASS OldQuarry | spawn clear including random jitter: Enemy Entry 0
+PASS OldQuarry | enemy route from Enemy Entry 0
+PASS OldQuarry | spawn clear including random jitter: Enemy Entry 1
+PASS OldQuarry | enemy route from Enemy Entry 1
+PASS OldQuarry | spawn clear including random jitter: Enemy Entry 2
+PASS OldQuarry | enemy route from Enemy Entry 2
+PASS OldQuarry | spawn clear including random jitter: Enemy Entry 3
+PASS OldQuarry | enemy route from Enemy Entry 3
+PASS OldQuarry | player physically reached portal without teleport; distance moved=13,0
+PASS OldQuarry | wave spawned enemies
+PASS OldQuarry | wave finished spawning
+PASS OldQuarry | spawned enemies are outside static blockers
+PASS OldQuarry | enemy AI advances or reaches attack range
+PASS OldQuarry | enemy attack damages player
+PASS OldQuarry | environment mechanics initialized
+PASS OldQuarry | cleared battle opens portal and intermission
+PASS OldQuarry | portal starts next room and next wave
+PASS OldQuarry | room reuses pooled instance
+PASS OldQuarry | pooled destructibles and objectives restored
+PASS OldQuarry | pooled tile cells and all additional colliders restored
+PASS OldQuarry | pooled tile colors, transforms, flags and artwork restored exactly
+PASS OvergrownRuins | room is available in normal run catalog
+PASS OvergrownRuins | room loaded via RoomDirector
+PASS OvergrownRuins | arrival, portal and enemy markers assigned
+PASS OvergrownRuins | player arrival is clear
+PASS OvergrownRuins | portal point is clear
+PASS OvergrownRuins | navigation route arrival to portal
+PASS OvergrownRuins | spawn clear including random jitter: Entry NW
+PASS OvergrownRuins | enemy route from Entry NW
+PASS OvergrownRuins | spawn clear including random jitter: Entry NE
+PASS OvergrownRuins | enemy route from Entry NE
+PASS OvergrownRuins | spawn clear including random jitter: Entry W
+PASS OvergrownRuins | enemy route from Entry W
+PASS OvergrownRuins | spawn clear including random jitter: Entry E
+PASS OvergrownRuins | enemy route from Entry E
+PASS OvergrownRuins | player physically reached portal without teleport; distance moved=13,0
+PASS OvergrownRuins | wave spawned enemies
+PASS OvergrownRuins | wave finished spawning
+PASS OvergrownRuins | spawned enemies are outside static blockers
+PASS OvergrownRuins | enemy AI advances or reaches attack range
+PASS OvergrownRuins | enemy attack damages player
+PASS OvergrownRuins | environment mechanics initialized
+PASS OvergrownRuins | destructible collider ownership resolves for projectile hits
+PASS OvergrownRuins | melee-only breakable rejects ranged damage
+PASS OvergrownRuins | breakable linked to visible tile cells
+PASS OvergrownRuins | melee destroys breakable and frees all colliders
+PASS OvergrownRuins | destroyed artwork cells disappear
+PASS OvergrownRuins | destructible collider ownership resolves for projectile hits
+PASS OvergrownRuins | melee-only breakable rejects ranged damage
+PASS OvergrownRuins | breakable linked to visible tile cells
+PASS OvergrownRuins | melee destroys breakable and frees all colliders
+PASS OvergrownRuins | destroyed artwork cells disappear
+PASS OvergrownRuins | cover hides distant enemy
+PASS OvergrownRuins | attack reveal removes concealment
+PASS OvergrownRuins | cleared battle opens portal and intermission
+PASS OvergrownRuins | portal starts next room and next wave
+PASS OvergrownRuins | room reuses pooled instance
+PASS OvergrownRuins | pooled destructibles and objectives restored
+PASS OvergrownRuins | pooled tile cells and all additional colliders restored
+PASS OvergrownRuins | pooled tile colors, transforms, flags and artwork restored exactly
+PASS RitualCircle | room is available in normal run catalog
+PASS RitualCircle | room loaded via RoomDirector
+PASS RitualCircle | arrival, portal and enemy markers assigned
+PASS RitualCircle | player arrival is clear
+PASS RitualCircle | portal point is clear
+PASS RitualCircle | navigation route arrival to portal
+PASS RitualCircle | spawn clear including random jitter: Entry NW
+PASS RitualCircle | enemy route from Entry NW
+PASS RitualCircle | spawn clear including random jitter: Entry NE
+PASS RitualCircle | enemy route from Entry NE
+PASS RitualCircle | spawn clear including random jitter: Entry W
+PASS RitualCircle | enemy route from Entry W
+PASS RitualCircle | spawn clear including random jitter: Entry E
+PASS RitualCircle | enemy route from Entry E
+PASS RitualCircle | player physically reached portal without teleport; distance moved=15,9
+PASS RitualCircle | wave spawned enemies
+PASS RitualCircle | wave finished spawning
+PASS RitualCircle | spawned enemies are outside static blockers
+PASS RitualCircle | enemy AI advances or reaches attack range
+PASS RitualCircle | enemy attack damages player
+PASS RitualCircle | environment mechanics initialized
+PASS RitualCircle | aura grants mana and correct player/minion damage without buffing enemies
+PASS RitualCircle | aura damage resets when player leaves
+PASS RitualCircle | cleared battle opens portal and intermission
+PASS RitualCircle | portal starts next room and next wave
+PASS RitualCircle | room reuses pooled instance
+PASS RitualCircle | pooled destructibles and objectives restored
+PASS RitualCircle | pooled tile cells and all additional colliders restored
+PASS RitualCircle | pooled tile colors, transforms, flags and artwork restored exactly
+PASS RuinedManor | room is available in normal run catalog
+PASS RuinedManor | room loaded via RoomDirector
+PASS RuinedManor | arrival, portal and enemy markers assigned
+PASS RuinedManor | player arrival is clear
+PASS RuinedManor | portal point is clear
+PASS RuinedManor | navigation route arrival to portal
+PASS RuinedManor | spawn clear including random jitter: Entry NW
+PASS RuinedManor | enemy route from Entry NW
+PASS RuinedManor | spawn clear including random jitter: Entry NE
+PASS RuinedManor | enemy route from Entry NE
+PASS RuinedManor | spawn clear including random jitter: Entry W
+PASS RuinedManor | enemy route from Entry W
+PASS RuinedManor | spawn clear including random jitter: Entry E
+PASS RuinedManor | enemy route from Entry E
+PASS RuinedManor | player physically reached portal without teleport; distance moved=12,8
+PASS RuinedManor | wave spawned enemies
+PASS RuinedManor | wave finished spawning
+PASS RuinedManor | spawned enemies are outside static blockers
+PASS RuinedManor | enemy AI advances or reaches attack range
+PASS RuinedManor | enemy attack damages player
+PASS RuinedManor | environment mechanics initialized
+PASS RuinedManor | cleared battle opens portal and intermission
+PASS RuinedManor | portal starts next room and next wave
+PASS RuinedManor | room reuses pooled instance
+PASS RuinedManor | pooled destructibles and objectives restored
+PASS RuinedManor | pooled tile cells and all additional colliders restored
+PASS RuinedManor | pooled tile colors, transforms, flags and artwork restored exactly
+PASS SanctuaryRuins | room is available in normal run catalog
+PASS SanctuaryRuins | room loaded via RoomDirector
+PASS SanctuaryRuins | arrival, portal and enemy markers assigned
+PASS SanctuaryRuins | player arrival is clear
+PASS SanctuaryRuins | portal point is clear
+PASS SanctuaryRuins | navigation route arrival to portal
+PASS SanctuaryRuins | spawn clear including random jitter: Entry NW
+PASS SanctuaryRuins | enemy route from Entry NW
+PASS SanctuaryRuins | spawn clear including random jitter: Entry NE
+PASS SanctuaryRuins | enemy route from Entry NE
+PASS SanctuaryRuins | spawn clear including random jitter: Entry W
+PASS SanctuaryRuins | enemy route from Entry W
+PASS SanctuaryRuins | spawn clear including random jitter: Entry E
+PASS SanctuaryRuins | enemy route from Entry E
+PASS SanctuaryRuins | player physically reached portal without teleport; distance moved=14,5
+PASS SanctuaryRuins | wave spawned enemies
+PASS SanctuaryRuins | wave finished spawning
+PASS SanctuaryRuins | spawned enemies are outside static blockers
+PASS SanctuaryRuins | enemy AI advances or reaches attack range
+PASS SanctuaryRuins | enemy attack damages player
+PASS SanctuaryRuins | environment mechanics initialized
+PASS SanctuaryRuins | destructible collider ownership resolves for projectile hits
+PASS SanctuaryRuins | melee-only breakable rejects ranged damage
+PASS SanctuaryRuins | breakable linked to visible tile cells
+PASS SanctuaryRuins | melee destroys breakable and frees all colliders
+PASS SanctuaryRuins | destroyed artwork cells disappear
+PASS SanctuaryRuins | destructible collider ownership resolves for projectile hits
+PASS SanctuaryRuins | melee-only breakable rejects ranged damage
+PASS SanctuaryRuins | breakable linked to visible tile cells
+PASS SanctuaryRuins | melee destroys breakable and frees all colliders
+PASS SanctuaryRuins | destroyed artwork cells disappear
+PASS SanctuaryRuins | destructible collider ownership resolves for projectile hits
+PASS SanctuaryRuins | melee-only breakable rejects ranged damage
+PASS SanctuaryRuins | breakable linked to visible tile cells
+PASS SanctuaryRuins | melee destroys breakable and frees all colliders
+PASS SanctuaryRuins | destroyed artwork cells disappear
+PASS SanctuaryRuins | destructible collider ownership resolves for projectile hits
+PASS SanctuaryRuins | melee-only breakable rejects ranged damage
+PASS SanctuaryRuins | breakable linked to visible tile cells
+PASS SanctuaryRuins | melee destroys breakable and frees all colliders
+PASS SanctuaryRuins | destroyed artwork cells disappear
+PASS SanctuaryRuins | water applies slow to player, minion and enemy
+PASS SanctuaryRuins | water slow resets outside water
+PASS SanctuaryRuins | visible water interior matches slow zones (0 of 47 interior points outside triggers)
+PASS SanctuaryRuins | aura grants mana and correct player/minion damage without buffing enemies
+PASS SanctuaryRuins | aura damage resets when player leaves
+PASS SanctuaryRuins | cleared battle opens portal and intermission
+PASS SanctuaryRuins | portal starts next room and next wave
+PASS SanctuaryRuins | room reuses pooled instance
+PASS SanctuaryRuins | pooled destructibles and objectives restored
+PASS SanctuaryRuins | pooled tile cells and all additional colliders restored
+PASS SanctuaryRuins | pooled tile colors, transforms, flags and artwork restored exactly
+PASS Summary | no runtime errors or exceptions

@@ -1,0 +1,3 @@
+Preserve the completed SanctuaryRuins visual and palette.
+All 13 room visuals are now protected from automatic recreation. Edit Tilemaps directly.
+This marker records completion and preserves future manual edits. AbandonedCemetery remains the primary accepted visual reference.

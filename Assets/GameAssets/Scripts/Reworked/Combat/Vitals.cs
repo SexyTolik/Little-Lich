@@ -14,13 +14,16 @@ namespace LittleLich.Reworked
         public float ManaRegenBonus { get; set; }
         public float HealthRegen { get; set; }
         public bool Alive => Health > 0;
+        public bool Invulnerable {get;set;}
+        public bool UnlimitedMana {get;set;}
+        public bool CanAfford(float amount)=>Alive&&amount>=0&&(UnlimitedMana||Mana>=amount);
         public event Action Changed;
         public event Action Damaged;
         public event Action Died;
         public void Initialize(float hp, float mana = 0) { MaxHealth = Health = hp; MaxMana = Mana = mana; }
         public void Damage(float amount, UnitActor source = null, bool melee = false)
         {
-            if (!Alive || amount <= 0) return;
+            if (!Alive || Invulnerable || amount <= 0) return;
             amount *= WeaponCombatRules.ReceivedDamageMultiplier(Actor);
             if (amount <= 0) return;
             LoseHealth(amount, source, melee);
@@ -28,7 +31,7 @@ namespace LittleLich.Reworked
 
         public void Kill()
         {
-            if (Alive) LoseHealth(Health, null, false);
+            if (Alive&&!Invulnerable) LoseHealth(Health, null, false);
         }
 
         void LoseHealth(float amount, UnitActor source, bool melee)
@@ -44,7 +47,8 @@ namespace LittleLich.Reworked
         public void Heal(float amount) { if (!Alive) return; Health = Mathf.Min(MaxHealth, Health + Mathf.Max(0, amount)); Changed?.Invoke(); }
         public bool SpendMana(float amount)
         {
-            if (!Alive || amount < 0 || Mana < amount) return false;
+            if(!CanAfford(amount))return false;
+            if(UnlimitedMana)return true;
             Mana -= amount; Changed?.Invoke(); return true;
         }
         public void SetManaCapacity(float maximum)

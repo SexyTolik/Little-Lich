@@ -1,0 +1,136 @@
+ROOM AbandonedCemetery
+WALL 01_tILESET_NEcro_and_deco_850 sprite 01_tILESET_NEcro_and_deco_850 source (x:16.00, y:272.00, width:16.00, height:16.00) alpha 255/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_851 sprite 01_tILESET_NEcro_and_deco_851 source (x:32.00, y:272.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_853 sprite 01_tILESET_NEcro_and_deco_853 source (x:80.00, y:272.00, width:16.00, height:16.00) alpha 255/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_834 sprite 01_tILESET_NEcro_and_deco_834 source (x:16.00, y:288.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_836 sprite 01_tILESET_NEcro_and_deco_836 source (x:64.00, y:288.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_837 sprite 01_tILESET_NEcro_and_deco_837 source (x:80.00, y:288.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_818 sprite 01_tILESET_NEcro_and_deco_818 source (x:16.00, y:304.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_820 sprite 01_tILESET_NEcro_and_deco_820 source (x:64.00, y:304.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+WALL 01_tILESET_NEcro_and_deco_821 sprite 01_tILESET_NEcro_and_deco_821 source (x:80.00, y:304.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_789 sprite 01_tILESET_NEcro_and_deco_789 source (x:16.00, y:336.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_792 sprite 01_tILESET_NEcro_and_deco_792 source (x:80.00, y:336.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+CORNER (-10, -6, 0) 01_tILESET_NEcro_and_deco_850 (x:16.00, y:272.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_854 sprite 01_tILESET_NEcro_and_deco_854 source (x:112.00, y:272.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+CORNER (-9, -6, 0) 01_tILESET_NEcro_and_deco_854 (x:112.00, y:272.00, width:16.00, height:16.00)
+CORNER (-8, -6, 0) 01_tILESET_NEcro_and_deco_854 (x:112.00, y:272.00, width:16.00, height:16.00)
+CORNER (-7, -6, 0) 01_tILESET_NEcro_and_deco_854 (x:112.00, y:272.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_852 sprite 01_tILESET_NEcro_and_deco_852 source (x:64.00, y:272.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+CORNER (-10, -5, 0) 01_tILESET_NEcro_and_deco_834 (x:16.00, y:288.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_838 sprite 01_tILESET_NEcro_and_deco_838 source (x:112.00, y:288.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+CORNER (-9, -5, 0) 01_tILESET_NEcro_and_deco_838 (x:112.00, y:288.00, width:16.00, height:16.00)
+CORNER (-8, -5, 0) 01_tILESET_NEcro_and_deco_838 (x:112.00, y:288.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_784 sprite 01_tILESET_NEcro_and_deco_784 source (x:128.00, y:352.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+CORNER (-7, -5, 0) 01_tILESET_NEcro_and_deco_784 (x:128.00, y:352.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_783 sprite 01_tILESET_NEcro_and_deco_783 source (x:112.00, y:352.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+CORNER (-10, -4, 0) 01_tILESET_NEcro_and_deco_818 (x:16.00, y:304.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_760 sprite 01_tILESET_NEcro_and_deco_760 source (x:64.00, y:368.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+CORNER (-9, -4, 0) 01_tILESET_NEcro_and_deco_760 (x:64.00, y:368.00, width:16.00, height:16.00)
+CORNER (-8, -4, 0) 01_tILESET_NEcro_and_deco_760 (x:64.00, y:368.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_763 sprite 01_tILESET_NEcro_and_deco_763 source (x:128.00, y:368.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+CORNER (-7, -4, 0) 01_tILESET_NEcro_and_deco_763 (x:128.00, y:368.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_762 sprite 01_tILESET_NEcro_and_deco_762 source (x:112.00, y:368.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+WALL 01_tILESET_NEcro_and_deco_764 sprite 01_tILESET_NEcro_and_deco_764 source (x:160.00, y:368.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+CORNER (-10, -3, 0) 01_tILESET_NEcro_and_deco_764 (x:160.00, y:368.00, width:16.00, height:16.00)
+WALL 01_tILESET_NEcro_and_deco_857 sprite 01_tILESET_NEcro_and_deco_857 source (x:208.00, y:272.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_779 sprite 01_tILESET_NEcro_and_deco_779 source (x:16.00, y:352.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_841 sprite 01_tILESET_NEcro_and_deco_841 source (x:208.00, y:288.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_782 sprite 01_tILESET_NEcro_and_deco_782 source (x:80.00, y:352.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_758 sprite 01_tILESET_NEcro_and_deco_758 source (x:16.00, y:368.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+WALL 01_tILESET_NEcro_and_deco_825 sprite 01_tILESET_NEcro_and_deco_825 source (x:208.00, y:304.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+WALL 01_tILESET_NEcro_and_deco_761 sprite 01_tILESET_NEcro_and_deco_761 source (x:80.00, y:368.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+SMALL CemStones_1x1 (-7, -7, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL CemStones_1x1 (7, -7, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL CemStones_1x1 (5, -5, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL CemStones_1x1 (-9, 6, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL CemStones_1x1 (9, 6, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL CemStones_1x1 (-4, 9, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+ROOM AbandonedFortress
+WALL 01_tILESET_NEcro_and_deco_684 sprite 01_tILESET_NEcro_and_deco_684 source (x:64.00, y:432.00, width:16.00, height:16.00) alpha 64/256 pixels bounds 0,0..15,3
+WALL 01_tILESET_NEcro_and_deco_655 sprite 01_tILESET_NEcro_and_deco_655 source (x:16.00, y:448.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+SMALL FortStones_1x1 (2, -6, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL FortStones_1x1 (-7, 0, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL FortRubble_1x1 (-9, 5, 0) (x:432.00, y:736.00, width:16.00, height:16.00)
+SMALL FortRubble_1x1 (9, 5, 0) (x:432.00, y:736.00, width:16.00, height:16.00)
+SMALL FortRubble_1x1 (-3, 6, 0) (x:432.00, y:736.00, width:16.00, height:16.00)
+SMALL FortStones_1x1 (3, 6, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL FortRubble_1x1 (-3, 9, 0) (x:432.00, y:736.00, width:16.00, height:16.00)
+ROOM AncientNecropolis
+WALL 01_tILESET_NEcro_and_deco_562 sprite 01_tILESET_NEcro_and_deco_562 source (x:224.00, y:544.00, width:16.00, height:16.00) alpha 64/256 pixels bounds 0,0..15,3
+SMALL NecStones_1x1 (-3, -7, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL NecStones_1x1 (2, -7, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL NecStones_1x1 (-6, -6, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL NecStones_1x1 (5, -6, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL NecStones_1x1 (-6, 4, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL NecStones_1x1 (5, 4, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+ROOM CorruptedFields
+ROOM CursedSwamp
+SMALL SwStones_1x1 (3, -8, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL SwStones_1x1 (-6, 3, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+ROOM DefiledTemple
+WALL 01_tILESET_NEcro_and_deco_685 sprite 01_tILESET_NEcro_and_deco_685 source (x:128.00, y:432.00, width:16.00, height:16.00) alpha 64/256 pixels bounds 0,0..15,3
+SMALL DtStones_1x1 (6, -3, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL DtStones_1x1 (-7, -2, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+ROOM DesecratedCemetery
+SMALL DcStones_1x1 (-7, -6, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL DcStones_1x1 (8, -6, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL DcStones_1x1 (-7, 2, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL DcStones_1x1 (8, 2, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+ROOM InfectedFields
+ROOM OldQuarry
+WALL 01_tILESET_NEcro_and_deco_873 sprite 01_tILESET_NEcro_and_deco_873 source (x:144.00, y:240.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_588 sprite 01_tILESET_NEcro_and_deco_588 source (x:80.00, y:512.00, width:16.00, height:16.00) alpha 255/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_658 sprite 01_tILESET_NEcro_and_deco_658 source (x:80.00, y:448.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_660 sprite 01_tILESET_NEcro_and_deco_660 source (x:128.00, y:448.00, width:16.00, height:16.00) alpha 255/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_864 sprite 01_tILESET_NEcro_and_deco_864 source (x:144.00, y:256.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+WALL 01_tILESET_NEcro_and_deco_580 sprite 01_tILESET_NEcro_and_deco_580 source (x:80.00, y:528.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_648 sprite 01_tILESET_NEcro_and_deco_648 source (x:112.00, y:464.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_649 sprite 01_tILESET_NEcro_and_deco_649 source (x:128.00, y:464.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_558 sprite 01_tILESET_NEcro_and_deco_558 source (x:80.00, y:544.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+WALL 01_tILESET_NEcro_and_deco_619 sprite 01_tILESET_NEcro_and_deco_619 source (x:112.00, y:480.00, width:16.00, height:16.00) alpha 80/256 pixels bounds 0,0..15,4
+WALL 01_tILESET_NEcro_and_deco_620 sprite 01_tILESET_NEcro_and_deco_620 source (x:128.00, y:480.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_662 sprite 01_tILESET_NEcro_and_deco_662 source (x:176.00, y:448.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_611 sprite 01_tILESET_NEcro_and_deco_611 source (x:128.00, y:496.00, width:16.00, height:16.00) alpha 64/256 pixels bounds 0,0..15,3
+WALL 01_tILESET_NEcro_and_deco_659 sprite 01_tILESET_NEcro_and_deco_659 source (x:112.00, y:448.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_544 sprite 01_tILESET_NEcro_and_deco_544 source (x:48.00, y:560.00, width:16.00, height:16.00) alpha 64/256 pixels bounds 0,0..15,3
+WALL 01_tILESET_NEcro_and_deco_587 sprite 01_tILESET_NEcro_and_deco_587 source (x:48.00, y:512.00, width:16.00, height:16.00) alpha 254/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_579 sprite 01_tILESET_NEcro_and_deco_579 source (x:48.00, y:528.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_795 sprite 01_tILESET_NEcro_and_deco_795 source (x:160.00, y:336.00, width:16.00, height:16.00) alpha 254/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_791 sprite 01_tILESET_NEcro_and_deco_791 source (x:64.00, y:336.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+WALL 01_tILESET_NEcro_and_deco_781 sprite 01_tILESET_NEcro_and_deco_781 source (x:64.00, y:352.00, width:16.00, height:16.00) alpha 256/256 pixels bounds 0,0..15,15
+SMALL OqChips_1x1 (1, -8, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OqRubble_1x1 (0, -7, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL OqChips_1x1 (3, -4, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OqChips_1x1 (9, -4, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OqChips_1x1 (-6, -3, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OqSmallRock_1x1 (2, -3, 0) (x:43.00, y:11.00, width:11.00, height:8.00)
+SMALL OqSmallRock_1x1 (8, -3, 0) (x:43.00, y:11.00, width:11.00, height:8.00)
+SMALL OqSmallRock_1x1 (-7, -2, 0) (x:43.00, y:11.00, width:11.00, height:8.00)
+SMALL OqChips_1x1 (-6, 1, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OqRubble_1x1 (-7, 2, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL OqChips_1x1 (8, 4, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OqRubble_1x1 (7, 5, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL OqChips_1x1 (-3, 9, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OqChips_1x1 (2, 9, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OqSmallRock_1x1 (-4, 10, 0) (x:43.00, y:11.00, width:11.00, height:8.00)
+SMALL OqSmallRock_1x1 (1, 10, 0) (x:43.00, y:11.00, width:11.00, height:8.00)
+ROOM OvergrownRuins
+SMALL OrChips_1x1 (-3, -6, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OrRubble_1x1 (-2, -6, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL OrStones_1x1 (2, -3, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+SMALL OrChips_1x1 (5, 0, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OrRubble_1x1 (6, 0, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL OrChips_1x1 (-6, 5, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL OrRubble_1x1 (-5, 5, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL OrStones_1x1 (-3, 8, 0) (x:98.00, y:9.00, width:23.00, height:15.00)
+ROOM RitualCircle
+SMALL RcRubble_1x1 (-8, -8, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL RcRubble_1x1 (8, -8, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL RcChips_1x1 (-7, -3, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL RcChips_1x1 (7, 1, 0) (x:72.00, y:11.00, width:16.00, height:8.00)
+SMALL RcRubble_1x1 (-8, 7, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL RcRubble_1x1 (8, 7, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+ROOM RuinedManor
+ROOM SanctuaryRuins
+SMALL SrRubble_1x1 (1, -7, 0) (x:4.00, y:11.00, width:24.00, height:11.00)
+SMALL SrRubble_1x1 (-2, 10, 0) (x:4.00, y:11.00, width:24.00, height:11.00)

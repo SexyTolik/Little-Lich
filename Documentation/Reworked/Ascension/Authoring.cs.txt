@@ -1,0 +1,138 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad] public static class AscensionAuthoring
+    {
+        static AscensionAuthoring(){EditorApplication.update+=Poll;}
+        static void Poll()
+        {
+            const string request="Temp/ascension-authoring.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating||EditorApplication.isPlaying)return;
+            string command=File.ReadAllText(request).Trim();File.Delete(request);
+            try{if(command=="inspect")Inspect();else if(command=="apply")Apply();File.WriteAllText("Temp/ascension-authoring-result.txt",command+" OK");}
+            catch(Exception e){File.WriteAllText("Temp/ascension-authoring-result.txt",e.ToString());Debug.LogException(e);}
+        }
+        static void Inspect()
+        {
+            var report=new StringBuilder();
+            var menu=PrefabUtility.LoadPrefabContents("Assets/GameAssets/Reworked/UI/Prefabs/MainMenu.prefab");
+            try
+            {
+                var nav=menu.GetComponentInChildren<ReworkedMenuNavigation>(true);
+                report.AppendLine("Home "+nav.Home.name+" Play parent "+nav.Play.transform.parent.name);
+                foreach(var rect in nav.Home.GetComponentsInChildren<RectTransform>(true))if(rect.GetComponent<UnityEngine.UI.Button>()||rect==nav.Play.transform.parent)report.AppendLine(rect.name+" parent="+rect.parent.name+" position="+rect.anchoredPosition+" size="+rect.sizeDelta+" anchors="+rect.anchorMin+"/"+rect.anchorMax);
+            }finally{PrefabUtility.UnloadPrefabContents(menu);}
+            var temple=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/GameAssets/Reworked/Rooms/Concepts/DefiledTemple.prefab");
+            foreach(var map in temple.GetComponentsInChildren<Tilemap>())report.AppendLine("Temple "+map.name+" "+map.cellBounds+" world="+map.transform.position);
+            File.WriteAllText("Temp/ascension-inspect.txt",report.ToString());
+        }
+        static void Apply()
+        {
+            const string special="Assets/GameAssets/Reworked/Rooms/Special";
+            Directory.CreateDirectory(special);AssetDatabase.Refresh();
+            var balance=AssetDatabase.LoadAssetAtPath<GameBalance>("Assets/GameAssets/Reworked/Balance/GameBalance.asset");
+            const string path="Assets/GameAssets/Reworked/Balance/Ascension.asset";
+            var ritual=AssetDatabase.LoadAssetAtPath<AscensionBalance>(path);
+            if(!ritual){ritual=ScriptableObject.CreateInstance<AscensionBalance>();AssetDatabase.CreateAsset(ritual,path);}
+            ritual.Temple=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/GameAssets/Reworked/Rooms/Concepts/DefiledTemple.prefab").GetComponent<ArenaRoom>();
+            ritual.Knight=AssetDatabase.LoadAssetAtPath<UnitDefinition>("Assets/GameAssets/Reworked/Units/KnightData.asset");ritual.Centre=new Vector2(0,2);ritual.Radius=1.7f;
+            balance.Ascension=ritual;balance.Rooms=balance.Rooms.Where(x=>x!=ritual.Temple).ToArray();
+            var crypt=CreateCrypt(special,ritual.Temple);
+            foreach(var lesson in balance.Tutorial.Lessons)lesson.Room=crypt;
+            EditorUtility.SetDirty(ritual);EditorUtility.SetDirty(balance);EditorUtility.SetDirty(balance.Tutorial);
+            Menu();AssetDatabase.SaveAssets();
+        }
+        static ArenaRoom CreateCrypt(string folder,ArenaRoom temple)
+        {
+            var source=temple.GetComponentsInChildren<Tilemap>().First(x=>x.name=="03 Ritual court paving");
+            TileBase floor=source.GetTilesBlock(source.cellBounds).First(x=>x);
+            var wallSource=AssetDatabase.LoadAssetAtPath<Tile>("Assets/GameAssets/Reworked/Tileset/RoomTiles/BorderWall_1x1.asset");
+            string wallPath=folder+"/CryptWall.asset";var wall=AssetDatabase.LoadAssetAtPath<Tile>(wallPath);
+            if(!wall){wall=UnityEngine.Object.Instantiate(wallSource);wall.name="Crypt wall";wall.colliderType=Tile.ColliderType.Grid;AssetDatabase.CreateAsset(wall,wallPath);}
+            var root=new GameObject("TutorialCrypt");root.AddComponent<RoomVisualSorting>();var room=root.AddComponent<ArenaRoom>();var crypt=root.AddComponent<TutorialCrypt>();
+            var grid=new GameObject("Grid",typeof(Grid));grid.transform.SetParent(root.transform,false);
+            Tilemap Map(string name,string layer,int order)
+            {
+                var go=new GameObject(name,typeof(Tilemap),typeof(TilemapRenderer));go.transform.SetParent(grid.transform,false);
+                var renderer=go.GetComponent<TilemapRenderer>();renderer.sortingLayerName=layer;renderer.sortingOrder=order;return go.GetComponent<Tilemap>();
+            }
+            void Cell(Tilemap map,int x,int y,TileBase tile,Color color)
+            {
+                var p=new Vector3Int(x,y,0);map.SetTile(p,tile);map.SetTileFlags(p,TileFlags.None);map.SetColor(p,color);
+            }
+            var dark=Map("01 Darkness","Ground",-20);
+            dark.color=new Color(.07f,.06f,.1f);
+            for(int y=-30;y<40;y++)for(int x=-26;x<26;x++)Cell(dark,x,y,floor,new Color(.12f,.1f,.18f));
+            var paving=Map("02 Crypt stone floor","Ground",0);
+            paving.color=new Color(.68f,.7f,.8f);
+            for(int y=-10;y<16;y++)for(int x=-5;x<5;x++)
+            {
+                float daylight=Mathf.Clamp01((y-8)/7f);float shade=(x+y)%2==0?.62f:.55f;
+                Cell(paving,x,y,floor,Color.Lerp(new Color(shade*.85f,shade*.88f,shade),new Color(1.7f,1.8f,2),daylight));
+            }
+            var walls=Map("03 Crypt walls","World",0);walls.gameObject.AddComponent<TilemapCollider2D>();
+            var shaft=new GameObject("Daylight through the exit",typeof(MeshFilter),typeof(MeshRenderer));shaft.transform.SetParent(root.transform,false);
+            string lightPath=folder+"/Daylight.asset";var lightMesh=AssetDatabase.LoadAssetAtPath<Mesh>(lightPath);
+            if(!lightMesh){lightMesh=new Mesh{name="Crypt daylight shaft"};AssetDatabase.CreateAsset(lightMesh,lightPath);}
+            lightMesh.Clear();lightMesh.vertices=new[]{new Vector3(-2,14),new Vector3(2,14),new Vector3(4,7),new Vector3(-4,7)};
+            lightMesh.colors=new[]{new Color(.85f,.92f,1,.88f),new Color(.85f,.92f,1,.88f),new Color(.7f,.8f,1,0),new Color(.7f,.8f,1,0)};lightMesh.triangles=new[]{0,1,2,0,2,3};lightMesh.RecalculateBounds();EditorUtility.SetDirty(lightMesh);
+            string matPath=folder+"/Daylight.mat";var lightMaterial=AssetDatabase.LoadAssetAtPath<Material>(matPath);
+            if(!lightMaterial){lightMaterial=new Material(Shader.Find("Sprites/Default"));AssetDatabase.CreateAsset(lightMaterial,matPath);}
+            shaft.GetComponent<MeshFilter>().sharedMesh=lightMesh;var lr=shaft.GetComponent<MeshRenderer>();lr.sharedMaterial=lightMaterial;lr.sortingLayerName="GroundDetails";lr.sortingOrder=-5;
+            for(int y=-11;y<=16;y++){Cell(walls,-6,y,wall,new Color(.65f,.64f,.78f));Cell(walls,5,y,wall,new Color(.65f,.64f,.78f));}
+            for(int x=-6;x<=5;x++){Cell(walls,x,-11,wall,Color.gray);Cell(walls,x,16,wall,new Color(.8f,.85f,1));}
+            var detail=Map("04 Crypt niches","World",1);
+            var altar=AssetDatabase.LoadAssetAtPath<TileBase>("Assets/GameAssets/Reworked/Tileset/RoomTiles/Altar_2x4.asset");
+            if(altar)for(int y=-7;y<9;y+=8){detail.SetTile(new Vector3Int(-5,y,0),altar);detail.SetTile(new Vector3Int(3,y+4,0),altar);}
+            var animated=AssetDatabase.FindAssets("t:AnimatedTile",new[]{"Assets/GameAssets/Reworked/Tileset/Animated"}).Select(AssetDatabase.GUIDToAssetPath).FirstOrDefault(x=>x.ToLowerInvariant().Contains("torch"));
+            if(animated!=null){var flame=AssetDatabase.LoadAssetAtPath<TileBase>(animated);for(int y=-6;y<=10;y+=4){detail.SetTile(new Vector3Int(-4,y,0),flame);detail.SetTile(new Vector3Int(3,y,0),flame);}}
+            Transform Point(string name,Vector2 position){var go=new GameObject(name);go.transform.SetParent(root.transform,false);go.transform.position=position;return go.transform;}
+            room.Arrival=Point("Player arrival",new Vector2(0,-8));room.PortalPoint=Point("Exit into light",new Vector2(0,12));
+            room.EnemyEntries=new[]{Point("Crypt enemy entry",new Vector2(0,0))};
+            var navigation=new System.Collections.Generic.List<BoxCollider2D>();
+            foreach(var shape in new[]{new Vector4(-5.5f,3,1,28),new Vector4(5.5f,3,1,28),new Vector4(0,-10.5f,12,1),new Vector4(0,16.5f,12,1)})
+            {
+                var go=Point("Navigation bounds (trigger only)",new Vector2(shape.x,shape.y));var box=go.gameObject.AddComponent<BoxCollider2D>();box.isTrigger=true;box.size=new Vector2(shape.z,shape.w);navigation.Add(box);
+            }
+            room.Obstacles=navigation.ToArray();
+            var gate=Point("Lesson threshold",new Vector2(0,-4));crypt.ProgressGate=gate.gameObject.AddComponent<BoxCollider2D>();crypt.ProgressGate.size=new Vector2(10,.15f);
+            var beam=Point("Threshold glow",Vector2.zero);beam.SetParent(gate,false);var sr=beam.gameObject.AddComponent<SpriteRenderer>();sr.sprite=((Tile)floor).sprite;sr.sortingLayerName="Feedback";sr.color=new Color(.65f,.35f,1,.35f);beam.localScale=new Vector3(10,.12f,1);
+            string prefab=folder+"/TutorialCrypt.prefab";
+            try{PrefabUtility.SaveAsPrefabAsset(root,prefab);}finally{UnityEngine.Object.DestroyImmediate(root);}
+            return AssetDatabase.LoadAssetAtPath<GameObject>(prefab).GetComponent<ArenaRoom>();
+        }
+        static void Menu()
+        {
+            const string path="Assets/GameAssets/Reworked/UI/Prefabs/MainMenu.prefab";
+            var root=PrefabUtility.LoadPrefabContents(path);
+            try
+            {
+                var nav=root.GetComponentInChildren<ReworkedMenuNavigation>(true);
+                var old=nav.Home.GetComponentInChildren<AscensionMenuView>(true);if(old)UnityEngine.Object.DestroyImmediate(old.gameObject);
+                var playRect=(RectTransform)nav.Play.transform;playRect.sizeDelta=new Vector2(222,82);playRect.anchoredPosition=new Vector2(-120,-132);
+                var go=UnityEngine.Object.Instantiate(nav.Play.gameObject,nav.Play.transform.parent);go.name="Begin ascension ritual";
+                var r=go.GetComponent<RectTransform>();r.anchoredPosition=new Vector2(120,-132);
+                var button=go.GetComponent<UnityEngine.UI.Button>();button.onClick=new UnityEngine.UI.Button.ButtonClickedEvent();
+                foreach(var local in go.GetComponentsInChildren<LocalizedLabel>(true))UnityEngine.Object.DestroyImmediate(local);
+                foreach(var caption in nav.Play.GetComponentsInChildren<TMPro.TMP_Text>().Concat(go.GetComponentsInChildren<TMPro.TMP_Text>()))
+                {
+                    caption.rectTransform.anchorMin=Vector2.zero;caption.rectTransform.anchorMax=Vector2.one;caption.rectTransform.offsetMin=new Vector2(10,8);caption.rectTransform.offsetMax=new Vector2(-10,-8);
+                    caption.fontSize=26;caption.enableAutoSizing=true;caption.fontSizeMin=16;caption.fontSizeMax=26;
+                }
+                var label=go.GetComponentInChildren<TMPro.TMP_Text>();label.fontSizeMax=22;
+                var view=go.AddComponent<AscensionMenuView>();view.Menu=nav;view.Button=button;view.Label=label;
+                var previous=nav.Play.transform.parent.Find("Ascension achievement");if(previous)UnityEngine.Object.DestroyImmediate(previous.gameObject);
+                var textGo=new GameObject("Ascension achievement",typeof(RectTransform),typeof(TMPro.TextMeshProUGUI));textGo.transform.SetParent(nav.Play.transform.parent,false);
+                var text=textGo.GetComponent<TMPro.TextMeshProUGUI>();text.font=label.font;text.fontSize=18;text.alignment=TMPro.TextAlignmentOptions.Center;text.color=new Color(.78f,.6f,.95f);text.raycastTarget=false;
+                var tr=textGo.GetComponent<RectTransform>();tr.anchorMin=tr.anchorMax=new Vector2(.5f,.5f);tr.anchoredPosition=new Vector2(0,-184);tr.sizeDelta=new Vector2(650,34);view.Achievement=text;
+                PrefabUtility.SaveAsPrefabAsset(root,path);
+            }finally{PrefabUtility.UnloadPrefabContents(root);}
+        }
+    }
+}

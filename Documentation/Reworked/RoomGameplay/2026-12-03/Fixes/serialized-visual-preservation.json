@@ -1,0 +1,106 @@
+[
+  {
+    "Room": "AbandonedCemetery",
+    "Components": 15,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "AbandonedFortress",
+    "Components": 13,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 2,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "AncientNecropolis",
+    "Components": 17,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "CorruptedFields",
+    "Components": 20,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "CursedSwamp",
+    "Components": 19,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "DefiledTemple",
+    "Components": 17,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "DesecratedCemetery",
+    "Components": 19,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "InfectedFields",
+    "Components": 29,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "OldQuarry",
+    "Components": 19,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "OvergrownRuins",
+    "Components": 21,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "RitualCircle",
+    "Components": 25,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "RuinedManor",
+    "Components": 29,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  },
+  {
+    "Room": "SanctuaryRuins",
+    "Components": 19,
+    "AuthoredStateChanged": 0,
+    "Added": 0,
+    "RawCacheOnlyDifferences": 0,
+    "ChangedIds": ""
+  }
+]

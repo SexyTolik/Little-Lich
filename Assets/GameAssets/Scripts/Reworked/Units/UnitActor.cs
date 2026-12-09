@@ -20,6 +20,7 @@ namespace LittleLich.Reworked
         public UnitStatuses Statuses { get; private set; }
         public UnitActor LastDamageSource { get; set; }
         public UnitAttackMotion AttackMotion { get; private set; }
+        public UnitVisualSorting VisualSorting { get; private set; }
         public bool CanBeConverted = true, CanBeAnnihilated = true;
         public Vector2 Facing { get; private set; } = Vector2.down;
         public Vector2 Motion { get; private set; }
@@ -36,12 +37,19 @@ namespace LittleLich.Reworked
         public event Action<UnitActor> Killed;
         static Material reactionMaterial;
         static readonly int Reaction = Shader.PropertyToID("_Reaction");
+        static readonly int HitFlash = Shader.PropertyToID("_HitFlash");
         MaterialPropertyBlock reactionProperties;
         Tween spriteReaction;
         float lastDamageNumberAt = float.NegativeInfinity;
         int damageNumberLane;
         Vector2 knockback;
         float swing;
+        float staggerUntil,flashAge=float.PositiveInfinity,whiteSeconds,redSeconds;
+        int flashStartedFrame;
+        bool animatorHeld;
+        float animatorSpeed;
+        public bool IsStaggered=>Vitals!=null&&Vitals.Alive&&Time.time<staggerUntil;
+        internal Color DamageFlashColor=>flashAge<whiteSeconds+redSeconds?(flashAge<whiteSeconds?Color.white:new Color(1,.12f,.16f,1)):Color.clear;
         readonly List<(SpriteRenderer Renderer, bool WasEnabled)> hiddenOnDeath = new();
         static readonly int Death = UnityEngine.Animator.StringToHash("Death");
         public bool ManualMovement { get; set; }
@@ -49,6 +57,7 @@ namespace LittleLich.Reworked
         public void KnockBack(Vector2 impulse) {if(Vitals.Alive)knockback+=impulse;}
         public void Revive()
         {
+            ResetDamageFeedback();
             if (AttackMotion) AttackMotion.Cancel();
             Vitals.Initialize(BaseHealth * Progression.Modifiers.Health, Team == Allegiance.Player ? BaseMana * Progression.Modifiers.Mana : 0);
             Corpse=false;knockback=Vector2.zero;Motion=Vector2.zero;
@@ -79,29 +88,72 @@ namespace LittleLich.Reworked
                 AttackMotion.Initialize(this);
             }
             Vitals.Died += Die;
+            VisualSorting=gameObject.AddComponent<UnitVisualSorting>();VisualSorting.Initialize(this);
+            VisualSorting.SetActive(RoomVisualSorting.EnabledFor(session));
             if (!GetComponent<OcclusionSilhouette>()) gameObject.AddComponent<OcclusionSilhouette>();
             session.Register(this);
         }
-        internal void AnimateSprite(Vector2 worldAxis, float stretch, float flash, float seconds)
+        bool EnsureReactionMaterial()
         {
-            if (!Graphics) return;
+            if (!Graphics) return false;
             if (!reactionMaterial)
             {
                 var shader = Resources.Load<Shader>("JuiceSprite");
-                if (!shader || !shader.isSupported) return;
+                if (!shader || !shader.isSupported) return false;
                 reactionMaterial = new Material(shader);
             }
             if (reactionProperties == null)
             {
                 reactionProperties = new MaterialPropertyBlock();
-                Graphics.sharedMaterial = reactionMaterial;
             }
+            Graphics.sharedMaterial=reactionMaterial;return true;
+        }
+        internal void AnimateSprite(Vector2 worldAxis, float stretch, float flash, float seconds)
+        {
+            if(!EnsureReactionMaterial())return;
             if (spriteReaction.isAlive) spriteReaction.Stop();
             Vector2 axis = ((Vector2)Graphics.transform.InverseTransformDirection(worldAxis)).normalized;
             Vector4 peak = new Vector4(axis.x, axis.y, stretch, flash);
             SetReaction(peak);
             spriteReaction = Tween.Custom(this, peak, new Vector4(axis.x, axis.y, 0, 0), seconds,
                 (unit, value) => unit.SetReaction(value), Ease.OutCubic, useUnscaledTime: true);
+        }
+
+        internal void ReactToDamage(JuiceSettings settings)
+        {
+            Session.Rooms?.Current?.Environment?.RevealUnit(this);
+            if(Vitals.Alive&&settings.HitStaggerSeconds>0)
+            {
+                staggerUntil=Time.time+settings.HitStaggerSeconds;
+                GetComponent<UnitBrain>()?.InterruptForStagger();
+                GetComponent<StaffEquipment>()?.CancelAttacks();
+                Move(Vector2.zero);swing=0;if(Body)Body.linearVelocity=Vector2.zero;
+                if(Animator&&!animatorHeld){animatorSpeed=Animator.speed;Animator.speed=0;animatorHeld=true;}
+            }
+            // Let an in-flight white/red pulse finish instead of flashing white repeatedly
+            // when several hits arrive in the same fraction of a second.
+            if(flashAge>=whiteSeconds+redSeconds)
+            {
+                whiteSeconds=Mathf.Max(0,settings.HitWhiteSeconds);redSeconds=Mathf.Max(0,settings.HitRedSeconds);flashAge=0;flashStartedFrame=Time.frameCount;
+            }
+            ApplyHitFlash();
+        }
+        void ApplyHitFlash()
+        {
+            bool active=flashAge<whiteSeconds+redSeconds;
+            if(!active&&reactionProperties==null)return;
+            if(!EnsureReactionMaterial())return;
+            var color=DamageFlashColor;
+            Graphics.GetPropertyBlock(reactionProperties);reactionProperties.SetColor(HitFlash,color);Graphics.SetPropertyBlock(reactionProperties);
+        }
+        void RestoreAnimator()
+        {
+            if(!animatorHeld)return;if(Animator)Animator.speed=animatorSpeed;animatorHeld=false;
+        }
+        void ResetDamageFeedback()
+        {
+            staggerUntil=0;RestoreAnimator();flashAge=float.PositiveInfinity;ApplyHitFlash();
+            if(spriteReaction.isAlive)spriteReaction.Stop();if(reactionProperties!=null)SetReaction(Vector4.zero);
         }
 
         void SetReaction(Vector4 value)
@@ -127,14 +179,29 @@ namespace LittleLich.Reworked
         void FixedUpdate()
         {
             if (Vitals == null || !Vitals.Alive || Session.Phase == ArenaPhase.Defeated || Session.Paused) { if (Body) Body.linearVelocity = Vector2.zero; return; }
+            if(IsStaggered)
+            {
+                Body.linearVelocity=knockback;knockback=Vector2.Lerp(knockback,Vector2.zero,1-Mathf.Exp(-12*Time.fixedDeltaTime));return;
+            }
             if(ManualMovement)return;
             Body.linearVelocity = Motion * Speed + knockback;
             knockback=Vector2.Lerp(knockback,Vector2.zero,1-Mathf.Exp(-12*Time.fixedDeltaTime));
         }
         void LateUpdate()
         {
+            if(!IsStaggered)RestoreAnimator();
+            if(!float.IsPositiveInfinity(flashAge))
+            {
+                if(Time.frameCount!=flashStartedFrame)
+                {
+                    float next=flashAge+Time.deltaTime;
+                    // Keep both colours visible for at least one rendered frame, even at low FPS.
+                    flashAge=flashAge<whiteSeconds&&next>=whiteSeconds?whiteSeconds:next;
+                }
+                ApplyHitFlash();if(flashAge>=whiteSeconds+redSeconds)flashAge=float.PositiveInfinity;
+            }
             if (AttackMotion) AttackMotion.SyncSprite();
-            if (Graphics) Graphics.sortingOrder = 100 - Mathf.RoundToInt(transform.position.y * 10);
+            if (Graphics && (!VisualSorting||!VisualSorting.Active)) Graphics.sortingOrder = 100 - Mathf.RoundToInt(transform.position.y * 10);
             if (Animator && Vitals != null && Vitals.Alive)
             {
                 Vector2 animationDirection = Facing;
@@ -146,14 +213,16 @@ namespace LittleLich.Reworked
                 }
                 Animator.SetFloat("Horizontal", animationDirection.x);
                 Animator.SetFloat("Vertical", animationDirection.y);
-                Animator.SetBool("IsMoving", Motion.sqrMagnitude > .01f);
+                Animator.SetBool("IsMoving", Motion.sqrMagnitude > .01f&&!IsStaggered);
             }
             swing=Mathf.Max(0,swing-Time.deltaTime);
             if (HeldWeapon && Graphics && Vitals != null && Vitals.Alive) { HeldWeapon.sortingOrder = Graphics.sortingOrder + 1; HeldWeapon.transform.localPosition = (Vector3)(Facing * (.3f+swing*2)); HeldWeapon.transform.right = Facing; }
             if (AttackMotion) AttackMotion.Tick();
+            if(VisualSorting)VisualSorting.Sync();
         }
         void Die()
         {
+            staggerUntil=0;RestoreAnimator();
             Session.Rooms?.Current.Environment?.RevealUnit(this);
             if (AttackMotion) AttackMotion.Cancel();
             if(Statuses)Statuses.Clear();
@@ -187,5 +256,6 @@ namespace LittleLich.Reworked
             if (Vitals != null) Vitals.Died -= Die;
             if (Session) Session.Unregister(this);
         }
+        void OnDisable(){ResetDamageFeedback();}
     }
 }

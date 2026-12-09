@@ -1,0 +1,133 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class TileSeamVerification
+    {
+        static TileSeamVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/tile-seam-verify.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(request);SessionState.SetBool("VerifyTileSeams",true);
+            SessionState.SetString("SeamProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.LogEntries").GetMethod("Clear",BindingFlags.Public|BindingFlags.Static).Invoke(null,null);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("VerifyTileSeams",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary tile seam verification").AddComponent<TileSeamVerificationRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("VerifyTileSeams",false);
+                File.AppendAllText("Documentation/Reworked/TileSeams/Verification.txt","\nProfile unchanged after Play Mode: "+(SessionState.GetString("SeamProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","")));
+            }
+        }
+    }
+    public sealed class TileSeamVerificationRunner:MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool value,string message){checks++;if(!value)throw new Exception("FAILED: "+message);report.AppendLine("PASS "+message);}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/TileSeams/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+        IEnumerator Run()
+        {
+            GameTestLab lab=null;for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"lab ready");var session=lab.Session;var camera=Camera.main;var follow=camera.GetComponent<ArenaCamera>();var hud=lab.GetComponent<GameTestLabHud>();
+            var player=session.Player;player.GetComponent<ArenaPlayerInput>().enabled=false;player.Body.simulated=false;player.ManualMovement=true;
+            var ppType=Type.GetType("UnityEngine.U2D.PixelPerfectCamera, Unity.2D.PixelPerfect");var pp=camera.GetComponent(ppType);
+            Check(pp&&((Behaviour)pp).enabled,"built-in PixelPerfectCamera present");
+            Check((bool)ppType.GetProperty("upscaleRT").GetValue(pp)&&!(bool)ppType.GetProperty("pixelSnapping").GetValue(pp),"offscreen pixel rendering enabled");
+            Check(!camera.allowMSAA&&!camera.allowHDR&&!camera.allowDynamicResolution,"camera AA HDR dynamic resolution disabled");
+            hud.SetVisible(false);yield return null;
+            var editor=typeof(UnityEditor.Editor).Assembly;var viewType=editor.GetType("UnityEditor.GameView");var window=EditorWindow.GetWindow(viewType);
+            var indexProperty=viewType.GetProperty("selectedSizeIndex",BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance);int previousIndex=(int)indexProperty.GetValue(window);
+            var sizesType=editor.GetType("UnityEditor.GameViewSizes");var sizes=sizesType.GetProperty("instance",BindingFlags.Public|BindingFlags.Static|BindingFlags.FlattenHierarchy).GetValue(null);
+            var group=sizesType.GetMethod("GetGroup").Invoke(sizes,new[]{Enum.Parse(editor.GetType("UnityEditor.GameViewSizeGroupType"),"Standalone")});
+            int builtIn=(int)group.GetType().GetMethod("GetBuiltinCount").Invoke(group,null),originalCount=(int)group.GetType().GetMethod("GetCustomCount").Invoke(group,null);
+            bool customAdded=false;
+            try
+            {
+                foreach(var dimensions in new[]{new Vector2Int(801,601),new Vector2Int(1280,720),new Vector2Int(523,523),new Vector2Int(1920,1080)})
+                {
+                    var custom=Activator.CreateInstance(editor.GetType("UnityEditor.GameViewSize"),new object[]{Enum.Parse(editor.GetType("UnityEditor.GameViewSizeType"),"FixedResolution"),dimensions.x,dimensions.y,"Temporary tile seam verification"});
+                    group.GetType().GetMethod("AddCustomSize").Invoke(group,new[]{custom});customAdded=true;indexProperty.SetValue(window,builtIn+originalCount);
+                    yield return null;yield return null;yield return null;
+                    Check(Screen.width==dimensions.x&&Screen.height==dimensions.y,"native Game View size "+dimensions);
+                    foreach(string name in new[]{"CursedSwamp","SanctuaryRuins"})
+                    {
+                        int room=Array.FindIndex(lab.Rooms,x=>x.name==name);lab.SelectRoom(room);yield return null;
+                        var root=session.Rooms.Current;var pond=root.Environment.Areas.First(x=>x.Kind==RoomAreaKind.Water);
+                        var maps=root.GetComponentsInChildren<Tilemap>();var states=maps.Select(x=>x.GetComponent<TilemapRenderer>().enabled).ToArray();
+                        for(int m=0;m<maps.Length;m++)maps[m].GetComponent<TilemapRenderer>().enabled=maps[m].name.IndexOf("Water",StringComparison.OrdinalIgnoreCase)>=0;
+                        var background=camera.backgroundColor;camera.backgroundColor=Color.magenta;
+                        long gaps=0,pixels=0;
+                        for(int step=0;step<60;step++)
+                        {
+                            player.transform.position=pond.transform.position+new Vector3((step-30)*.01917f,(step-30)*.01341f);
+                            yield return new WaitForEndOfFrame();var image=ScreenCapture.CaptureScreenshotAsTexture();var colors=image.GetPixels32();
+                            Vector3 low=camera.WorldToScreenPoint(pond.transform.position-new Vector3(pond.Size.x*.5f-.8f,pond.Size.y*.5f-.8f));
+                            Vector3 high=camera.WorldToScreenPoint(pond.transform.position+new Vector3(pond.Size.x*.5f-.8f,pond.Size.y*.5f-.8f));
+                            int bad=0;
+                            for(int y=Mathf.Max(0,Mathf.CeilToInt(low.y));y<Mathf.Min(image.height,Mathf.FloorToInt(high.y));y++)for(int x=Mathf.Max(0,Mathf.CeilToInt(low.x));x<Mathf.Min(image.width,Mathf.FloorToInt(high.x));x++)
+                            {var color=colors[y*image.width+x];pixels++;if(color.r>180&&color.b>180&&color.g<60)bad++;}
+                            gaps+=bad;
+                            if(step==30)File.WriteAllBytes($"Documentation/Reworked/TileSeams/Fixed-{name}-{dimensions.x}x{dimensions.y}.png",image.EncodeToPNG());
+                            Destroy(image);Check(bad==0,$"no water gaps {name} {dimensions} frame {step}");
+                        }
+                        report.AppendLine($"Water pixel samples {name} {dimensions}: {gaps}/{pixels} gaps; ortho {camera.orthographicSize}; pixel ratio {ppType.GetProperty("pixelRatio").GetValue(pp)}");
+                        camera.backgroundColor=background;for(int m=0;m<maps.Length;m++)maps[m].GetComponent<TilemapRenderer>().enabled=states[m];
+                    }
+                    hud.SetVisible(true);player.transform.position=session.Rooms.Current.Arrival.position;yield return null;yield return new WaitForEndOfFrame();
+                    var point=camera.WorldToScreenPoint(player.transform.position);
+                    Check(Mathf.Abs(point.x/Screen.width-follow.Viewport.center.x)<.015f,"player centred beside lab panel "+dimensions);
+                    Check(Mathf.Abs(point.y/Screen.height-.5f)<.015f,"player vertically centred "+dimensions);
+                    report.AppendLine("Render rect "+camera.rect+"; play area "+follow.Viewport);
+                    Check(camera.rect.width>.98f&&follow.Viewport.width<.9f,"full pixel render with reserved play area "+dimensions);
+                    if(dimensions.x==1280){var image=ScreenCapture.CaptureScreenshotAsTexture();File.WriteAllBytes("Documentation/Reworked/TileSeams/Fixed-Lab.png",image.EncodeToPNG());Destroy(image);}
+                    hud.SetVisible(false);yield return new WaitForEndOfFrame();point=camera.WorldToScreenPoint(player.transform.position);
+                    Check(Mathf.Abs(point.x/Screen.width-.5f)<.015f,"F1 restores centred full play area "+dimensions);
+                    indexProperty.SetValue(window,previousIndex);group.GetType().GetMethod("RemoveCustomSize").Invoke(group,new object[]{builtIn+originalCount});customAdded=false;
+                }
+            }
+            finally
+            {
+                indexProperty.SetValue(window,previousIndex);
+                if(customAdded)group.GetType().GetMethod("RemoveCustomSize").Invoke(group,new object[]{builtIn+originalCount});
+            }
+            foreach(var room in lab.Rooms)
+            {
+                lab.SelectRoom(Array.IndexOf(lab.Rooms,room));yield return new WaitForEndOfFrame();
+                Check(session.Player.Vitals.Alive&&camera.orthographicSize>0,"room camera valid "+room.name);
+                var point=camera.WorldToScreenPoint(player.transform.position);var back=camera.ScreenToWorldPoint(new Vector3(point.x,point.y,-camera.transform.position.z));
+                Check(Vector2.Distance(back,player.transform.position)<.02f,"screen/world aim mapping "+room.name);
+            }
+            Check(errors.Count==0,"no new runtime errors");
+        }
+    }
+}

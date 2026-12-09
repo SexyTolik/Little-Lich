@@ -1,0 +1,11 @@
+01 Ground base: Ground / 0 / Individual
+02 Sanctuary approach: Ground / 30 / Individual
+03 Court base: Ground / 50 / Individual
+04 Stone perimeter: World / 0 / Individual
+05 Shrine and crystals: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Water and banks: Ground / 35 / Individual
+03 Water plants: Ground / 36 / Individual
+03 Sanctuary paving: Ground / 51 / Individual
+Tile composition hash unchanged: C389A835420854B703649DF9290039F26B7851E05C853FF3C75419B386325018
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

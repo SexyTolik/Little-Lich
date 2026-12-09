@@ -1,0 +1,214 @@
+PASS lab initialized
+PASS content lab without tutorial
+PASS no automatic waves
+PASS all thirteen rooms
+PASS full weapon catalog
+PASS real gameplay systems initialized
+PASS room AbandonedCemetery
+PASS room playable AbandonedCemetery
+PASS room obstacle references AbandonedCemetery
+PASS room AbandonedFortress
+PASS room playable AbandonedFortress
+PASS room obstacle references AbandonedFortress
+PASS room AncientNecropolis
+PASS room playable AncientNecropolis
+PASS room obstacle references AncientNecropolis
+PASS room CorruptedFields
+PASS room playable CorruptedFields
+PASS room obstacle references CorruptedFields
+PASS room CursedSwamp
+PASS room playable CursedSwamp
+PASS room obstacle references CursedSwamp
+PASS room DefiledTemple
+PASS room playable DefiledTemple
+PASS room obstacle references DefiledTemple
+PASS room DesecratedCemetery
+PASS room playable DesecratedCemetery
+PASS room obstacle references DesecratedCemetery
+PASS room InfectedFields
+PASS room playable InfectedFields
+PASS room obstacle references InfectedFields
+PASS room OldQuarry
+PASS room playable OldQuarry
+PASS room obstacle references OldQuarry
+PASS room OvergrownRuins
+PASS room playable OvergrownRuins
+PASS room obstacle references OvergrownRuins
+PASS room RitualCircle
+PASS room playable RitualCircle
+PASS room obstacle references RitualCircle
+PASS room RuinedManor
+PASS room playable RuinedManor
+PASS room obstacle references RuinedManor
+PASS room SanctuaryRuins
+PASS room playable SanctuaryRuins
+PASS room obstacle references SanctuaryRuins
+PASS equip Apprentice
+PASS attack definitions or legacy attacks Apprentice
+PASS primary attack started Apprentice
+PASS secondary attack started Apprentice
+PASS attack execution Apprentice
+PASS equip AncientScepter
+PASS attack definitions or legacy attacks AncientScepter
+PASS primary attack started AncientScepter
+PASS secondary attack started AncientScepter
+PASS attack execution AncientScepter
+PASS equip ArthurSword
+PASS attack definitions or legacy attacks ArthurSword
+PASS primary attack started ArthurSword
+PASS secondary attack started ArthurSword
+PASS attack execution ArthurSword
+PASS equip BloodDagger
+PASS attack definitions or legacy attacks BloodDagger
+PASS primary attack started BloodDagger
+PASS secondary attack started BloodDagger
+PASS attack execution BloodDagger
+PASS equip CrystalShard
+PASS attack definitions or legacy attacks CrystalShard
+PASS primary attack started CrystalShard
+PASS secondary attack started CrystalShard
+PASS attack execution CrystalShard
+PASS equip CursedWand
+PASS attack definitions or legacy attacks CursedWand
+PASS primary attack started CursedWand
+PASS secondary attack started CursedWand
+PASS attack execution CursedWand
+PASS equip DeadGrimoire
+PASS attack definitions or legacy attacks DeadGrimoire
+PASS primary attack started DeadGrimoire
+PASS secondary attack started DeadGrimoire
+PASS attack execution DeadGrimoire
+PASS equip MageStaff
+PASS attack definitions or legacy attacks MageStaff
+PASS primary attack started MageStaff
+PASS secondary attack started MageStaff
+PASS attack execution MageStaff
+PASS equip MetalStaff
+PASS attack definitions or legacy attacks MetalStaff
+PASS primary attack started MetalStaff
+PASS secondary attack started MetalStaff
+PASS attack execution MetalStaff
+PASS equip ObsidianStaff
+PASS attack definitions or legacy attacks ObsidianStaff
+PASS primary attack started ObsidianStaff
+PASS secondary attack started ObsidianStaff
+PASS attack execution ObsidianStaff
+PASS equip RuneSword
+PASS attack definitions or legacy attacks RuneSword
+PASS primary attack started RuneSword
+PASS secondary attack started RuneSword
+PASS attack execution RuneSword
+PASS equip ScaryStaff
+PASS attack definitions or legacy attacks ScaryStaff
+PASS primary attack started ScaryStaff
+PASS secondary attack started ScaryStaff
+PASS attack execution ScaryStaff
+PASS equip StoneSword
+PASS attack definitions or legacy attacks StoneSword
+PASS primary attack started StoneSword
+PASS secondary attack started StoneSword
+PASS attack execution StoneSword
+PASS enemy VillagerData
+PASS enemy AI frozen VillagerData
+PASS enemy MinerData
+PASS enemy AI frozen MinerData
+PASS enemy ArcherData
+PASS enemy AI frozen ArcherData
+PASS enemy KnightData
+PASS enemy AI frozen KnightData
+PASS enemy Brigadier
+PASS enemy AI frozen Brigadier
+PASS enemy MageBlu
+PASS enemy AI frozen MageBlu
+PASS enemy CoolArcher
+PASS enemy AI frozen CoolArcher
+PASS enemy MageRed
+PASS enemy AI frozen MageRed
+PASS minion ZombieData
+PASS summon slots ZombieData
+PASS existing minion progression ZombieData
+PASS new minion progression ZombieData
+PASS minion SceletonData
+PASS summon slots SceletonData
+PASS existing minion progression SceletonData
+PASS new minion progression SceletonData
+PASS minion GhoulData
+PASS summon slots GhoulData
+PASS existing minion progression GhoulData
+PASS new minion progression GhoulData
+PASS minion Boomer
+PASS summon slots Boomer
+PASS existing minion progression Boomer
+PASS new minion progression Boomer
+PASS minion CoolerSceleton
+PASS summon slots CoolerSceleton
+PASS existing minion progression CoolerSceleton
+PASS new minion progression CoolerSceleton
+PASS minion T700
+PASS summon slots T700
+PASS existing minion progression T700
+PASS new minion progression T700
+PASS god mode prevents damage
+PASS unlimited mana bypasses cost
+PASS normal mana cost restored
+PASS damage party control
+PASS refill control
+PASS no cooldown control
+PASS max meta Damage
+PASS reset meta Damage
+PASS max meta Health
+PASS reset meta Health
+PASS max meta Mana
+PASS reset meta Mana
+PASS max meta ManaRegen
+PASS reset meta ManaRegen
+PASS max meta HealthRegen
+PASS reset meta HealthRegen
+PASS max meta CorpseRadius
+PASS reset meta CorpseRadius
+PASS max meta Speed
+PASS reset meta Speed
+PASS meta health reset correct
+PASS run upgrade weaponDamage
+PASS run upgrade weaponCooldown
+PASS run upgrade minionDamage
+PASS run upgrade minionHealth
+PASS run upgrade manaRune
+PASS unique guard manaRune
+PASS run upgrade markRune
+PASS unique guard markRune
+PASS run reset restores minion HP
+PASS room switch keeps army
+PASS room switch clears army when requested
+PASS corpses for real summoning
+PASS real summon ZombieData
+PASS real summon SceletonData
+PASS real summon GhoulData
+PASS real summon Boomer
+PASS real summon CoolerSceleton
+PASS real summon T700
+PASS real reward wheel opens
+PASS reward wheel closes and resumes
+PASS actual selected wave spawns
+PASS stop wave cleans enemies
+PASS AI resumes
+PASS UI tab 0
+PASS scroll content bounds 0
+PASS UI tab 1
+PASS scroll content bounds 1
+PASS UI tab 2
+PASS scroll content bounds 2
+PASS UI tab 3
+PASS scroll content bounds 3
+PASS UI tab 4
+PASS scroll content bounds 4
+PASS F1 full viewport
+PASS panel reserves viewport
+PASS defeat path
+PASS recover from defeat
+PASS normal profile unchanged after meta/rewards/defeat
+PASS no runtime exceptions
+SUCCESS: 210 checks
+Runtime errors: 0
+
+Profile unchanged after leaving Play Mode: True

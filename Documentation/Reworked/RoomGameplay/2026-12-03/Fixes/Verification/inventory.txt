@@ -1,0 +1,1037 @@
+ACTIVE CATALOG: AbandonedCemetery, AbandonedFortress, AncientNecropolis, CorruptedFields, CursedSwamp, DefiledTemple, DesecratedCemetery, InfectedFields, OldQuarry, OvergrownRuins, RitualCircle, RuinedManor, SanctuaryRuins
+EDITOR SCENES: Assets/Scenes/ReworkedMenu.unity dirty=False
+
+ROOM AbandonedCemetery ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=62 Environment=True
+Theme=AbandonedCemetery Areas=0 Props=0
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER CemArch_1x1 left pier at (-8.25, 8.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER CemArch_1x1 right pier at (-6.75, 8.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER CemArch_1x1 left pier at (7.75, 8.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER CemArch_1x1 right pier at (9.25, 8.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER CemBush_1x1 (-10, -9, 0) at (-9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemBush_1x1 (10, -9, 0) at (10.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemBush_1x1 (-9, -8, 0) at (-8.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemBush_1x1 (9, -8, 0) at (9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemStump_1x1 (3, -7, 0) at (3.50, -6.80, 0.00) offset (0.00, 0.00) size (0.78, 0.40) enabled=True active=True
+ BLOCKER CemFlame_1x1 (-2, -4, 0) at (-1.50, -3.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER CemFlame_1x1 (1, -4, 0) at (1.50, -3.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER CemBrokenGrave_1x1 (-3, -3, 0) at (-2.50, -2.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER CemBrokenGrave_1x1 (2, -3, 0) at (2.50, -2.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER CemFlame_1x1 (-5, 0, 0) at (-4.50, 0.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER CemFlame_1x1 (4, 0, 0) at (4.50, 0.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER CemStump_1x1 (-9, 1, 0) at (-8.50, 1.20, 0.00) offset (0.00, 0.00) size (0.78, 0.40) enabled=True active=True
+ BLOCKER CemBrokenGrave_1x1 (-6, 1, 0) at (-5.50, 1.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER CemBrokenGrave_1x1 (5, 1, 0) at (5.50, 1.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER CemStump_1x1 (9, 1, 0) at (9.50, 1.20, 0.00) offset (0.00, 0.00) size (0.78, 0.40) enabled=True active=True
+ BLOCKER CemFlame_1x1 (-4, 4, 0) at (-3.50, 4.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER CemFlame_1x1 (3, 4, 0) at (3.50, 4.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER CemGrave_1x1 (-5, 5, 0) at (-4.50, 5.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER CemGrave_1x1 (4, 5, 0) at (4.50, 5.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER CemFlame_1x1 (-2, 6, 0) at (-1.50, 6.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER CemFlame_1x1 (1, 6, 0) at (1.50, 6.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER CemGrave_1x1 (-3, 7, 0) at (-2.50, 7.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER CemGrave_1x1 (2, 7, 0) at (2.50, 7.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER CemBush_1x1 (-10, 10, 0) at (-9.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemBush_1x1 (10, 10, 0) at (10.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemBush_1x1 (-9, 11, 0) at (-8.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemAltar_1x1 (-1, 1, 0) at (0.02, 1.45, 0.00) offset (0.00, 0.00) size (1.33, 0.90) enabled=True active=True
+ BLOCKER Masonry (-10, -6, 0) at (-9.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -5, 0) at (-9.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -6, 0) at (-8.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -4, 0) at (-9.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -5, 0) at (-8.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -6, 0) at (-7.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -3, 0) at (-9.50, -2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -4, 0) at (-8.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -5, 0) at (-7.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -6, 0) at (-6.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -4, 0) at (-7.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -5, 0) at (-6.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -4, 0) at (-6.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -6, 0) at (7.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -5, 0) at (7.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -6, 0) at (8.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -4, 0) at (7.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -5, 0) at (8.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -6, 0) at (9.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -4, 0) at (8.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -5, 0) at (9.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, -6, 0) at (10.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -4, 0) at (9.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, -5, 0) at (10.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, -4, 0) at (10.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, -3, 0) at (10.50, -2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+
+ROOM AbandonedFortress ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=115 Environment=True
+Theme=AbandonedFortress Areas=0 Props=4
+ PROP Breakable masonry at (-7.50, -5.00, 0.00) objective=False artwork=NULL
+ PROP Breakable masonry at (8.50, -5.00, 0.00) objective=False artwork=NULL
+ PROP Breakable masonry at (-2.00, 3.50, 0.00) objective=False artwork=NULL
+ PROP Breakable masonry at (3.50, 5.00, 0.00) objective=False artwork=NULL
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER FortArch_1x1 left pier at (-5.25, 8.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER FortArch_1x1 right pier at (-3.75, 8.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER FortArch_1x1 left pier at (4.75, 8.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER FortArch_1x1 right pier at (6.25, 8.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER FortBush_1x1 (-9, -9, 0) at (-8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER FortBush_1x1 (9, -9, 0) at (9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER FortBush_1x1 (-10, -8, 0) at (-9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER FortBush_1x1 (10, -8, 0) at (10.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER FortBrazier_1x1 (-5, -5, 0) at (-4.50, -4.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER FortBrazier_1x1 (5, -5, 0) at (5.50, -4.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER FortBrokenColumn_1x1 (7, -1, 0) at (7.50, -0.80, 0.00) offset (0.00, 0.00) size (0.75, 0.40) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (-2, 0, 0) at (-1.50, 0.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER FortCrate_1x1 (-1, 0, 0) at (-0.50, 0.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER FortColumn_1x1 (-7, 2, 0) at (-6.50, 2.20, 0.00) offset (0.00, 0.00) size (0.75, 0.40) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (-8, 7, 0) at (-7.50, 7.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (-7, 7, 0) at (-6.50, 7.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER FortBrazier_1x1 (-5, 7, 0) at (-4.50, 7.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER FortBrazier_1x1 (5, 7, 0) at (5.50, 7.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (7, 7, 0) at (7.50, 7.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (8, 7, 0) at (8.50, 7.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER CemBush_1x1 (-8, 11, 0) at (-7.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemBush_1x1 (7, 11, 0) at (7.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CemBush_1x1 (10, 12, 0) at (10.50, 12.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER Masonry (-10, -7, 0) at (-9.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -6, 0) at (-9.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -7, 0) at (-8.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -5, 0) at (-9.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -6, 0) at (-8.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -7, 0) at (-7.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -4, 0) at (-9.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -5, 0) at (-8.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -6, 0) at (-7.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -7, 0) at (-6.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -5, 0) at (-7.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -6, 0) at (-6.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, -7, 0) at (-5.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -5, 0) at (-6.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, -6, 0) at (-5.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, -5, 0) at (-5.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -7, 0) at (6.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -6, 0) at (6.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -7, 0) at (7.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -5, 0) at (6.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -6, 0) at (7.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -7, 0) at (8.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -5, 0) at (7.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -6, 0) at (8.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -7, 0) at (9.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -5, 0) at (8.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -6, 0) at (9.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, -7, 0) at (10.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -5, 0) at (9.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, -6, 0) at (10.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, -5, 0) at (10.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, -4, 0) at (10.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 1, 0) at (-3.50, 1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 2, 0) at (-3.50, 2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 1, 0) at (-2.50, 1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 3, 0) at (-3.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 2, 0) at (-2.50, 2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-2, 1, 0) at (-1.50, 1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 4, 0) at (-3.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 3, 0) at (-2.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-2, 2, 0) at (-1.50, 2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-1, 1, 0) at (-0.50, 1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 5, 0) at (-3.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-2, 3, 0) at (-1.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-1, 2, 0) at (-0.50, 2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-1, 3, 0) at (-0.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 3, 0) at (2.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 4, 0) at (2.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 3, 0) at (3.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 5, 0) at (2.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 4, 0) at (3.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 3, 0) at (4.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 5, 0) at (3.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 4, 0) at (4.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 5, 0) at (4.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 6, 0) at (4.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 8, 0) at (-9.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 9, 0) at (-9.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 8, 0) at (-8.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 10, 0) at (-9.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 9, 0) at (-8.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 8, 0) at (-7.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 11, 0) at (-9.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 10, 0) at (-8.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 9, 0) at (-7.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 8, 0) at (-6.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 10, 0) at (-7.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 9, 0) at (-6.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 8, 0) at (-5.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 10, 0) at (-6.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 9, 0) at (-5.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 10, 0) at (-5.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 8, 0) at (6.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 9, 0) at (6.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 8, 0) at (7.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 10, 0) at (6.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 9, 0) at (7.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 8, 0) at (8.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 10, 0) at (7.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 9, 0) at (8.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 8, 0) at (9.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 10, 0) at (8.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 9, 0) at (9.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, 8, 0) at (10.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 10, 0) at (9.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, 9, 0) at (10.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, 10, 0) at (10.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (10, 11, 0) at (10.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+
+ROOM AncientNecropolis ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=61 Environment=True
+Theme=AncientNecropolis Areas=1 Props=0
+ AREA Aura Aura at (0.00, 1.00, 0.00) size (6.00, 6.00)
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER NecGate_1x1 (0, 9, 0) at (0.00, 9.40, 0.00) offset (0.00, 0.00) size (3.28, 0.80) enabled=True active=True
+ BLOCKER NecBush_1x1 (-10, -9, 0) at (-9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (9, -9, 0) at (9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (-9, -8, 0) at (-8.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (8, -8, 0) at (8.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (-10, -6, 0) at (-9.50, -5.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (9, -6, 0) at (9.50, -5.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBrokenGrave_1x1 (-9, -5, 0) at (-8.50, -4.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (-7, -5, 0) at (-6.50, -4.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecBrokenGrave_1x1 (5, -5, 0) at (5.50, -4.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (7, -5, 0) at (7.50, -4.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (-8, -3, 0) at (-7.50, -2.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (-6, -3, 0) at (-5.50, -2.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (6, -3, 0) at (6.50, -2.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (8, -3, 0) at (8.50, -2.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecFlame_1x1 (-3, -1, 0) at (-2.50, -0.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER NecFlame_1x1 (2, -1, 0) at (2.50, -0.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER NecAmberBrazier_1x1 (-10, 0, 0) at (-9.50, 0.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER NecAmberBrazier_1x1 (9, 0, 0) at (9.50, 0.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (-10, 4, 0) at (-9.50, 4.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecFlame_1x1 (-3, 4, 0) at (-2.50, 4.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER NecFlame_1x1 (2, 4, 0) at (2.50, 4.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (9, 4, 0) at (9.50, 4.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBrokenGrave_1x1 (-9, 5, 0) at (-8.50, 5.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (-7, 5, 0) at (-6.50, 5.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecBrokenGrave_1x1 (5, 5, 0) at (5.50, 5.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (7, 5, 0) at (7.50, 5.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (-8, 7, 0) at (-7.50, 7.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (-6, 7, 0) at (-5.50, 7.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (6, 7, 0) at (6.50, 7.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecGrave_1x1 (8, 7, 0) at (8.50, 7.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER NecBush_1x1 (-10, 10, 0) at (-9.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecAmberBrazier_1x1 (-7, 10, 0) at (-6.50, 10.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER NecAmberBrazier_1x1 (6, 10, 0) at (6.50, 10.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (9, 10, 0) at (9.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (-9, 11, 0) at (-8.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER NecBush_1x1 (8, 11, 0) at (8.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER Masonry (-5, 9, 0) at (-4.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 10, 0) at (-4.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 9, 0) at (-3.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 11, 0) at (-4.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 10, 0) at (-3.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 9, 0) at (-2.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 12, 0) at (-4.50, 12.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 11, 0) at (-3.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 10, 0) at (-2.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 11, 0) at (-2.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 9, 0) at (2.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 10, 0) at (2.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 9, 0) at (3.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 11, 0) at (2.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 10, 0) at (3.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 9, 0) at (4.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 11, 0) at (3.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 10, 0) at (4.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 11, 0) at (4.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 12, 0) at (4.50, 12.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+
+ROOM CorruptedFields ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=21 Environment=True
+Theme=CorruptedFields Areas=64 Props=1
+ AREA Cover matching wheat (-9, -6, 0) Cover at (-8.50, -5.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, -6, 0) Cover at (-5.50, -5.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-5, -6, 0) Cover at (-4.50, -5.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, -6, 0) Cover at (-3.50, -5.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (3, -6, 0) Cover at (3.50, -5.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, -6, 0) Cover at (6.50, -5.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, -6, 0) Cover at (7.50, -5.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, -6, 0) Cover at (8.50, -5.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-9, -4, 0) Cover at (-8.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, -4, 0) Cover at (-7.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-7, -4, 0) Cover at (-6.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, -4, 0) Cover at (-5.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-5, -4, 0) Cover at (-4.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, -4, 0) Cover at (-3.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (3, -4, 0) Cover at (3.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (4, -4, 0) Cover at (4.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (5, -4, 0) Cover at (5.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, -4, 0) Cover at (6.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, -4, 0) Cover at (7.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, -4, 0) Cover at (8.50, -3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-9, -2, 0) Cover at (-8.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, -2, 0) Cover at (-7.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-7, -2, 0) Cover at (-6.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, -2, 0) Cover at (-5.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-5, -2, 0) Cover at (-4.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, -2, 0) Cover at (-3.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (3, -2, 0) Cover at (3.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (4, -2, 0) Cover at (4.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (5, -2, 0) Cover at (5.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, -2, 0) Cover at (6.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, -2, 0) Cover at (7.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, -2, 0) Cover at (8.50, -1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-9, 6, 0) Cover at (-8.50, 6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, 6, 0) Cover at (-5.50, 6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-5, 6, 0) Cover at (-4.50, 6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, 6, 0) Cover at (-3.50, 6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (3, 6, 0) Cover at (3.50, 6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, 6, 0) Cover at (6.50, 6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, 6, 0) Cover at (7.50, 6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, 6, 0) Cover at (8.50, 6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-9, 8, 0) Cover at (-8.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, 8, 0) Cover at (-7.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-7, 8, 0) Cover at (-6.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, 8, 0) Cover at (-5.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-5, 8, 0) Cover at (-4.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, 8, 0) Cover at (-3.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (3, 8, 0) Cover at (3.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (4, 8, 0) Cover at (4.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (5, 8, 0) Cover at (5.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, 8, 0) Cover at (6.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, 8, 0) Cover at (7.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, 8, 0) Cover at (8.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-9, 10, 0) Cover at (-8.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, 10, 0) Cover at (-7.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-7, 10, 0) Cover at (-6.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, 10, 0) Cover at (-5.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-5, 10, 0) Cover at (-4.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, 10, 0) Cover at (-3.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (3, 10, 0) Cover at (3.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (4, 10, 0) Cover at (4.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (5, 10, 0) Cover at (5.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, 10, 0) Cover at (6.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, 10, 0) Cover at (7.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, 10, 0) Cover at (8.50, 10.50, 0.00) size (1.00, 1.00)
+ PROP Corruption source at (0.00, 1.00, 0.00) objective=True artwork=Artwork
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER CfBush_1x1 (-10, -9, 0) at (-9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CfBush_1x1 (9, -9, 0) at (9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (-8, -8, 0) at (-7.50, -7.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (4, -8, 0) at (4.50, -7.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (-8, 4, 0) at (-7.50, 4.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (4, 4, 0) at (4.50, 4.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER CfBush_1x1 (-10, 11, 0) at (-9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER CfBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER Field fence (-9, -7, 0) at (-8.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-4, -7, 0) at (-3.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (3, -7, 0) at (3.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (8, -7, 0) at (8.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-9, 5, 0) at (-8.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-4, 5, 0) at (-3.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (3, 5, 0) at (3.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (8, 5, 0) at (8.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Corruption source base at (0.00, 1.30, 0.00) offset (0.00, 0.00) size (1.12, 0.60) enabled=True active=True
+
+ROOM CursedSwamp ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=14 Environment=True
+Theme=CursedSwamp Areas=4 Props=0
+ AREA Water matching pond Water at (-5.50, -3.00, 0.00) size (6.75, 5.75)
+ AREA Water matching pond Water at (7.00, -3.00, 0.00) size (5.75, 5.75)
+ AREA Water matching pond Water at (-5.00, 8.50, 0.00) size (5.75, 4.75)
+ AREA Water matching pond Water at (6.00, 9.50, 0.00) size (5.75, 4.75)
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER SwBush_1x1 (-10, -9, 0) at (-9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SwBush_1x1 (10, -9, 0) at (10.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SwBush_1x1 (-9, -8, 0) at (-8.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SwBush_1x1 (9, -8, 0) at (9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SwStatue_1x1 (0, 1, 0) at (0.00, 1.45, 0.00) offset (0.00, 0.00) size (1.17, 0.90) enabled=True active=True
+ BLOCKER SwDeadTree_1x1 (9, 2, 0) at (9.50, 2.20, 0.00) offset (0.00, 0.00) size (0.91, 0.40) enabled=True active=True
+ BLOCKER SwBush_1x1 (-9, 11, 0) at (-8.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SwBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SwBush_1x1 (-10, 12, 0) at (-9.50, 12.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SwBush_1x1 (10, 12, 0) at (10.50, 12.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+
+ROOM DefiledTemple ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=48 Environment=True
+Theme=DefiledTemple Areas=0 Props=0
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER DtGate_1x1 (0, 9, 0) at (0.00, 9.40, 0.00) offset (0.00, 0.00) size (3.28, 0.80) enabled=True active=True
+ BLOCKER DtBush_1x1 (-10, -9, 0) at (-9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DtBush_1x1 (9, -9, 0) at (9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DtBush_1x1 (-9, -8, 0) at (-8.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DtBush_1x1 (8, -8, 0) at (8.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DtBrokenColumn_1x1 (-4, -7, 0) at (-3.50, -6.71, 0.00) offset (0.00, 0.00) size (0.66, 0.58) enabled=True active=True
+ BLOCKER DtBrokenColumn_1x1 (3, -7, 0) at (3.50, -6.71, 0.00) offset (0.00, 0.00) size (0.66, 0.58) enabled=True active=True
+ BLOCKER DtColumn_1x1 (-10, -6, 0) at (-9.50, -5.68, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER DtColumn_1x1 (9, -6, 0) at (9.50, -5.68, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER DtBrazier_1x1 (0, -1, 0) at (0.00, -0.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER DtPillar_1x1 (0, 1, 0) at (0.00, 1.33, 0.00) offset (0.00, 0.00) size (1.17, 0.65) enabled=True active=True
+ BLOCKER DtColumn_1x1 (-10, 2, 0) at (-9.50, 2.33, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER DtBrazier_1x1 (-3, 2, 0) at (-3.00, 2.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER DtBrazier_1x1 (3, 2, 0) at (3.00, 2.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER DtColumn_1x1 (9, 2, 0) at (9.50, 2.33, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER DtBrazier_1x1 (0, 5, 0) at (0.00, 5.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER DtColumn_1x1 (-10, 7, 0) at (-9.50, 7.33, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER DtColumn_1x1 (9, 7, 0) at (9.50, 7.33, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER DtAmber_1x1 (-5, 8, 0) at (-4.50, 8.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER DtAmber_1x1 (4, 8, 0) at (4.50, 8.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER DtBush_1x1 (-9, 10, 0) at (-8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DtBush_1x1 (8, 10, 0) at (8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DtBush_1x1 (-10, 11, 0) at (-9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DtBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER Masonry (-5, 9, 0) at (-4.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 10, 0) at (-4.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 9, 0) at (-3.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 11, 0) at (-4.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 10, 0) at (-3.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 9, 0) at (-2.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 12, 0) at (-4.50, 12.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 11, 0) at (-3.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 10, 0) at (-2.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 11, 0) at (-2.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 9, 0) at (2.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 10, 0) at (2.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 9, 0) at (3.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 11, 0) at (2.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 10, 0) at (3.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 9, 0) at (4.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 11, 0) at (3.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 10, 0) at (4.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 11, 0) at (4.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 12, 0) at (4.50, 12.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+
+ROOM DesecratedCemetery ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=64 Environment=True
+Theme=DesecratedCemetery Areas=0 Props=0
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER DcArch_1x1 left pier at (-10.25, 7.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER DcArch_1x1 right pier at (-8.75, 7.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER DcArch_1x1 left pier at (8.75, 7.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER DcArch_1x1 right pier at (10.25, 7.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER DcGate_1x1 (0, 9, 0) at (0.00, 9.40, 0.00) offset (0.00, 0.00) size (3.28, 0.80) enabled=True active=True
+ BLOCKER DcBush_1x1 (-8, -9, 0) at (-7.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DcBush_1x1 (7, -9, 0) at (7.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DcBrokenColumn_1x1 (-5, -7, 0) at (-4.50, -6.71, 0.00) offset (0.00, 0.00) size (0.66, 0.58) enabled=True active=True
+ BLOCKER DcBrokenColumn_1x1 (5, -7, 0) at (5.50, -6.71, 0.00) offset (0.00, 0.00) size (0.66, 0.58) enabled=True active=True
+ BLOCKER DcBush_1x1 (-10, -5, 0) at (-9.50, -4.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DcBrokenGrave_1x1 (-8, -5, 0) at (-7.50, -4.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (-6, -5, 0) at (-5.50, -4.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcBush_1x1 (5, -5, 0) at (5.50, -4.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DcBrokenGrave_1x1 (7, -5, 0) at (7.50, -4.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (9, -5, 0) at (9.50, -4.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (-9, -4, 0) at (-8.50, -3.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (6, -4, 0) at (6.50, -3.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (-7, -3, 0) at (-6.50, -2.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (8, -3, 0) at (8.50, -2.80, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcFlame_1x1 (-3, 1, 0) at (-2.50, 1.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER DcAltar_1x1 (0, 1, 0) at (0.00, 1.45, 0.00) offset (0.00, 0.00) size (1.33, 0.90) enabled=True active=True
+ BLOCKER DcFlame_1x1 (2, 1, 0) at (2.50, 1.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER DcBush_1x1 (-10, 3, 0) at (-9.50, 3.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DcBrokenGrave_1x1 (-8, 3, 0) at (-7.50, 3.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (-6, 3, 0) at (-5.50, 3.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcBush_1x1 (5, 3, 0) at (5.50, 3.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DcBrokenGrave_1x1 (7, 3, 0) at (7.50, 3.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (9, 3, 0) at (9.50, 3.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (-9, 4, 0) at (-8.50, 4.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (6, 4, 0) at (6.50, 4.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (-7, 5, 0) at (-6.50, 5.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (8, 5, 0) at (8.50, 5.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcBrokenGrave_1x1 (-2, 7, 0) at (-1.50, 7.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcGrave_1x1 (1, 7, 0) at (1.50, 7.20, 0.00) offset (0.00, 0.00) size (0.84, 0.40) enabled=True active=True
+ BLOCKER DcBush_1x1 (-8, 10, 0) at (-7.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DcBush_1x1 (7, 10, 0) at (7.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER DcDeadTree_1x1 (-10, -8, 0) at (-9.50, -7.80, 0.00) offset (0.00, 0.00) size (0.91, 0.40) enabled=True active=True
+ BLOCKER DcDeadTree_1x1 (9, -8, 0) at (9.50, -7.80, 0.00) offset (0.00, 0.00) size (0.91, 0.40) enabled=True active=True
+ BLOCKER DcDeadTree_1x1 (-10, 9, 0) at (-9.50, 9.20, 0.00) offset (0.00, 0.00) size (0.91, 0.40) enabled=True active=True
+ BLOCKER DcDeadTree_1x1 (9, 9, 0) at (9.50, 9.20, 0.00) offset (0.00, 0.00) size (0.91, 0.40) enabled=True active=True
+ BLOCKER Masonry (-5, 9, 0) at (-4.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 10, 0) at (-4.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 9, 0) at (-3.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 11, 0) at (-4.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 10, 0) at (-3.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 9, 0) at (-2.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 12, 0) at (-4.50, 12.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, 11, 0) at (-3.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 10, 0) at (-2.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, 11, 0) at (-2.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 9, 0) at (2.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 10, 0) at (2.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 9, 0) at (3.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (2, 11, 0) at (2.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 10, 0) at (3.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 9, 0) at (4.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 11, 0) at (3.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 10, 0) at (4.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 11, 0) at (4.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 12, 0) at (4.50, 12.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+
+ROOM InfectedFields ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=81 Environment=True
+Theme=InfectedFields Areas=57 Props=2
+ AREA Cover matching wheat (-9, -7, 0) Cover at (-8.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, -7, 0) Cover at (-7.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-7, -7, 0) Cover at (-6.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, -7, 0) Cover at (-5.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, -7, 0) Cover at (-3.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (5, -7, 0) Cover at (5.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, -7, 0) Cover at (6.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, -7, 0) Cover at (7.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (9, -7, 0) Cover at (9.50, -6.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-9, -5, 0) Cover at (-8.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, -5, 0) Cover at (-7.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, -5, 0) Cover at (-5.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-5, -5, 0) Cover at (-4.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, -5, 0) Cover at (-3.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (5, -5, 0) Cover at (5.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, -5, 0) Cover at (7.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, -5, 0) Cover at (8.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (9, -5, 0) Cover at (9.50, -4.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (1, -3, 0) Cover at (1.50, -2.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (2, -3, 0) Cover at (2.50, -2.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (3, -3, 0) Cover at (3.50, -2.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (4, -3, 0) Cover at (4.50, -2.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-2, -1, 0) Cover at (-1.50, -0.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (0, -1, 0) Cover at (0.50, -0.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (1, -1, 0) Cover at (1.50, -0.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (2, -1, 0) Cover at (2.50, -0.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (4, -1, 0) Cover at (4.50, -0.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-10, 1, 0) Cover at (-9.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-9, 1, 0) Cover at (-8.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, 1, 0) Cover at (-7.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-2, 1, 0) Cover at (-1.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-1, 1, 0) Cover at (-0.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (0, 1, 0) Cover at (0.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (1, 1, 0) Cover at (1.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, 1, 0) Cover at (7.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, 1, 0) Cover at (8.50, 1.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-10, 3, 0) Cover at (-9.50, 3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, 3, 0) Cover at (-7.50, 3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, 3, 0) Cover at (8.50, 3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (9, 3, 0) Cover at (9.50, 3.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, 7, 0) Cover at (-7.50, 7.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-7, 7, 0) Cover at (-6.50, 7.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, 7, 0) Cover at (-5.50, 7.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-5, 7, 0) Cover at (-4.50, 7.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, 7, 0) Cover at (-3.50, 7.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (5, 8, 0) Cover at (5.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, 8, 0) Cover at (6.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, 8, 0) Cover at (7.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, 8, 0) Cover at (8.50, 8.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-8, 9, 0) Cover at (-7.50, 9.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-7, 9, 0) Cover at (-6.50, 9.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-6, 9, 0) Cover at (-5.50, 9.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (-4, 9, 0) Cover at (-3.50, 9.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (5, 10, 0) Cover at (5.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (6, 10, 0) Cover at (6.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (7, 10, 0) Cover at (7.50, 10.50, 0.00) size (1.00, 1.00)
+ AREA Cover matching wheat (8, 10, 0) Cover at (8.50, 10.50, 0.00) size (1.00, 1.00)
+ PROP Breakable field fence at (-8.50, 0.00, 0.00) objective=False artwork=NULL
+ PROP Breakable field fence at (8.50, 0.00, 0.00) objective=False artwork=NULL
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER IfSickBush_1x1 (-10, -9, 0) at (-9.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (-3, -7, 0) at (-2.50, -6.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (-10, -5, 0) at (-9.50, -4.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (-2, 9, 0) at (-1.50, 9.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER 01_tILESET_NEcro_and_deco_277 (3, 9, 0) at (3.50, 9.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER IfBush_1x1 (-9, 10, 0) at (-8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER IfCrate_1x1 (-3, 10, 0) at (-2.50, 10.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER IfCrate_1x1 (3, 10, 0) at (3.50, 10.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER IfBush_1x1 (-10, 11, 0) at (-9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER IfSickBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER IfBush_1x1 (-9, -8, 0) at (-8.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER IfBush_1x1 (8, 10, 0) at (8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER Field fence (-8, -9, 0) at (-7.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-8, -8, 0) at (-7.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-7, -9, 0) at (-6.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-7, -8, 0) at (-6.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-9, -8, 0) at (-8.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-6, -9, 0) at (-5.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-6, -8, 0) at (-5.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-5, -9, 0) at (-4.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-5, -8, 0) at (-4.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-4, -9, 0) at (-3.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-4, -8, 0) at (-3.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (5, -9, 0) at (5.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (5, -8, 0) at (5.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (6, -9, 0) at (6.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (6, -8, 0) at (6.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (7, -9, 0) at (7.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (7, -8, 0) at (7.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (8, -9, 0) at (8.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (8, -8, 0) at (8.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (9, -9, 0) at (9.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (9, -8, 0) at (9.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (0, -5, 0) at (0.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (0, -4, 0) at (0.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (1, -5, 0) at (1.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (1, -4, 0) at (1.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (2, -5, 0) at (2.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (2, -4, 0) at (2.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (3, -5, 0) at (3.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (3, -4, 0) at (3.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (4, -5, 0) at (4.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (4, -4, 0) at (4.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-2, -3, 0) at (-1.50, -2.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-2, -2, 0) at (-1.50, -1.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-1, -3, 0) at (-0.50, -2.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-1, -2, 0) at (-0.50, -1.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-10, -1, 0) at (-9.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-10, 0, 0) at (-9.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-9, -1, 0) at (-8.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-9, 0, 0) at (-8.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-8, -1, 0) at (-7.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-8, 0, 0) at (-7.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (7, -1, 0) at (7.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (7, 0, 0) at (7.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (8, -1, 0) at (8.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (8, 0, 0) at (8.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (9, -1, 0) at (9.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (9, 0, 0) at (9.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-8, 5, 0) at (-7.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-8, 6, 0) at (-7.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-7, 5, 0) at (-6.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-7, 6, 0) at (-6.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-6, 5, 0) at (-5.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-6, 6, 0) at (-5.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-5, 5, 0) at (-4.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-5, 6, 0) at (-4.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-4, 5, 0) at (-3.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (-4, 6, 0) at (-3.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (5, 6, 0) at (5.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (5, 7, 0) at (5.50, 7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (6, 6, 0) at (6.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (6, 7, 0) at (6.50, 7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (7, 6, 0) at (7.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (7, 7, 0) at (7.50, 7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (8, 6, 0) at (8.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+ BLOCKER Field fence (8, 7, 0) at (8.50, 7.50, 0.00) offset (0.00, 0.00) size (1.00, 0.60) enabled=True active=True
+
+ROOM OldQuarry ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=129 Environment=True
+Theme=OldQuarry Areas=0 Props=0
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER OqPier_1x1 (9, 7, 0) at (9.50, 7.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (-10, -8, 0) at (-9.50, -7.55, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqSplitRock_1x1 (-8, -8, 0) at (-7.50, -7.66, 0.00) offset (0.00, 0.00) size (1.43, 0.68) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (-6, -8, 0) at (-5.50, -7.55, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqCrate_1x1 (8, -8, 0) at (8.50, -7.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqCrate_1x1 (9, -8, 0) at (9.50, -7.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqSplitRock_1x1 (3, -7, 0) at (3.50, -6.66, 0.00) offset (0.00, 0.00) size (1.43, 0.68) enabled=True active=True
+ BLOCKER OqSplitRock_1x1 (5, -7, 0) at (5.50, -6.66, 0.00) offset (0.00, 0.00) size (1.43, 0.68) enabled=True active=True
+ BLOCKER OqBush_1x1 (8, -7, 0) at (8.50, -6.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OqCutStone_1x1 (-10, -6, 0) at (-9.50, -5.72, 0.00) offset (0.00, 0.00) size (1.28, 0.56) enabled=True active=True
+ BLOCKER OqCutStone_1x1 (-8, -6, 0) at (-7.50, -5.72, 0.00) offset (0.00, 0.00) size (1.28, 0.56) enabled=True active=True
+ BLOCKER OqCutStone_1x1 (-6, -6, 0) at (-5.50, -5.72, 0.00) offset (0.00, 0.00) size (1.28, 0.56) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (3, -5, 0) at (3.50, -4.55, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqOreRock_1x1 (5, -5, 0) at (5.50, -4.56, 0.00) offset (0.00, 0.00) size (1.28, 0.87) enabled=True active=True
+ BLOCKER OqCrate_1x1 (-8, -4, 0) at (-7.50, -3.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqCrate_1x1 (-7, -4, 0) at (-6.50, -3.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqBarrel_1x1 (-9, -3, 0) at (-8.50, -2.73, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqColumn_1x1 (-1, -1, 0) at (-0.50, -0.68, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER OqCrate_1x1 (4, 1, 0) at (4.50, 1.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqCrate_1x1 (5, 1, 0) at (5.50, 1.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (7, 1, 0) at (7.50, 1.45, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqColumn_1x1 (1, 3, 0) at (1.50, 3.33, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER OqOreRock_1x1 (7, 3, 0) at (7.50, 3.44, 0.00) offset (0.00, 0.00) size (1.28, 0.87) enabled=True active=True
+ BLOCKER OqColumn_1x1 (-2, 5, 0) at (-1.50, 5.33, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (-10, 6, 0) at (-9.50, 6.45, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqSplitRock_1x1 (-8, 6, 0) at (-7.50, 6.34, 0.00) offset (0.00, 0.00) size (1.43, 0.68) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (-6, 6, 0) at (-5.50, 6.45, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqBarrel_1x1 (8, 6, 0) at (8.50, 6.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqCrate_1x1 (6, 7, 0) at (6.50, 7.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqCrate_1x1 (7, 7, 0) at (7.50, 7.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (-10, 8, 0) at (-9.50, 8.45, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (-8, 8, 0) at (-7.50, 8.45, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqOreRock_1x1 (-6, 8, 0) at (-5.50, 8.44, 0.00) offset (0.00, 0.00) size (1.28, 0.87) enabled=True active=True
+ BLOCKER OqBush_1x1 (-9, 10, 0) at (-8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OqCrate_1x1 (-8, 10, 0) at (-7.50, 10.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqCrate_1x1 (-7, 10, 0) at (-6.50, 10.28, 0.00) offset (0.00, 0.00) size (0.85, 0.55) enabled=True active=True
+ BLOCKER OqTallRock_1x1 (4, 10, 0) at (4.50, 10.45, 0.00) offset (0.00, 0.00) size (1.38, 0.90) enabled=True active=True
+ BLOCKER OqSplitRock_1x1 (6, 10, 0) at (6.50, 10.34, 0.00) offset (0.00, 0.00) size (1.43, 0.68) enabled=True active=True
+ BLOCKER OqOreRock_1x1 (8, 10, 0) at (8.50, 10.44, 0.00) offset (0.00, 0.00) size (1.28, 0.87) enabled=True active=True
+ BLOCKER OqBush_1x1 (9, 10, 0) at (9.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OqBush_1x1 (-10, 11, 0) at (-9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OqBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OqBush_1x1 (-10, -6, 0) at (-9.50, -5.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OqBush_1x1 (-8, -8, 0) at (-7.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OqBush_1x1 (9, -8, 0) at (9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER Masonry (-10, -9, 0) at (-9.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -8, 0) at (-9.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -9, 0) at (-8.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -7, 0) at (-9.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -8, 0) at (-8.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -9, 0) at (-7.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -7, 0) at (-8.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -8, 0) at (-7.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -9, 0) at (-6.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -7, 0) at (-7.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -8, 0) at (-6.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, -9, 0) at (-5.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -7, 0) at (-6.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, -8, 0) at (-5.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, -9, 0) at (-4.50, -8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, -7, 0) at (-5.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, -8, 0) at (-4.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, -7, 0) at (-4.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, -8, 0) at (3.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, -7, 0) at (3.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, -8, 0) at (4.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, -6, 0) at (3.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, -7, 0) at (4.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, -8, 0) at (5.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, -6, 0) at (4.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, -7, 0) at (5.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -8, 0) at (6.50, -7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, -6, 0) at (5.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -7, 0) at (6.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -6, 0) at (6.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -5, 0) at (6.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -4, 0) at (6.50, -3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -1, 0) at (7.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 0, 0) at (7.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -1, 0) at (8.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 1, 0) at (7.50, 1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 0, 0) at (8.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -1, 0) at (9.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 1, 0) at (8.50, 1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 0, 0) at (9.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 1, 0) at (9.50, 1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 2, 0) at (9.50, 2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 3, 0) at (9.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 4, 0) at (9.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 5, 0) at (9.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 6, 0) at (9.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 4, 0) at (-9.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 5, 0) at (-9.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 4, 0) at (-8.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 6, 0) at (-9.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 5, 0) at (-8.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 4, 0) at (-7.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 6, 0) at (-8.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 5, 0) at (-7.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 4, 0) at (-6.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 6, 0) at (-7.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 5, 0) at (-6.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 4, 0) at (-5.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 6, 0) at (-6.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 5, 0) at (-5.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 6, 0) at (-5.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 7, 0) at (-5.50, 7.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 8, 0) at (4.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 9, 0) at (4.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, 8, 0) at (5.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 10, 0) at (4.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, 9, 0) at (5.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 8, 0) at (6.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, 10, 0) at (5.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 9, 0) at (6.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 8, 0) at (7.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 10, 0) at (6.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 9, 0) at (7.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 8, 0) at (8.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 10, 0) at (7.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 9, 0) at (8.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 8, 0) at (9.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 10, 0) at (8.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 9, 0) at (9.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 10, 0) at (9.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+
+ROOM OvergrownRuins ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=86 Environment=True
+Theme=OvergrownRuins Areas=3 Props=2
+ AREA Tall grass cover Cover at (-7.00, 3.00, 0.00) size (3.00, 3.00)
+ AREA Tall grass cover Cover at (5.00, 8.00, 0.00) size (4.00, 3.00)
+ AREA Tall grass cover Cover at (6.00, -4.00, 0.00) size (3.00, 3.00)
+ PROP Breakable masonry at (5.00, 5.00, 0.00) objective=False artwork=NULL
+ PROP Breakable masonry at (-6.50, 10.00, 0.00) objective=False artwork=NULL
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER OrArch_1x1 left pier at (-4.25, -4.68, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER OrArch_1x1 right pier at (-2.75, -4.68, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER OrPier_1x1 (-6, -4, 0) at (-5.50, -3.68, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER OrArch_1x1 left pier at (3.75, 1.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER OrArch_1x1 right pier at (5.25, 1.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER OrPier_1x1 (7, 2, 0) at (7.50, 2.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER OrArch_1x1 left pier at (-7.25, 6.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER OrArch_1x1 right pier at (-5.75, 6.33, 0.00) offset (0.00, 0.00) size (0.38, 0.65) enabled=True active=True
+ BLOCKER OrPier_1x1 (-9, 7, 0) at (-8.50, 7.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER OrBush_1x1 (-9, -9, 0) at (-8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (8, -9, 0) at (8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-10, -8, 0) at (-9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (9, -8, 0) at (9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-10, -5, 0) at (-9.50, -4.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-6, -5, 0) at (-5.50, -4.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-1, -5, 0) at (-0.50, -4.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBrokenColumn_1x1 (5, -5, 0) at (5.50, -4.71, 0.00) offset (0.00, 0.00) size (0.66, 0.58) enabled=True active=True
+ BLOCKER OrBush_1x1 (9, -5, 0) at (9.50, -4.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-9, -4, 0) at (-8.50, -3.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (8, -4, 0) at (8.50, -3.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-2, -3, 0) at (-1.50, -2.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-10, 0, 0) at (-9.50, 0.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrColumn_1x1 (-7, 0, 0) at (-6.50, 0.33, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER OrBush_1x1 (9, 0, 0) at (9.50, 0.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-9, 1, 0) at (-8.50, 1.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (2, 1, 0) at (2.50, 1.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (8, 1, 0) at (8.50, 1.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (6, 3, 0) at (6.50, 3.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (7, 3, 0) at (7.50, 3.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-10, 5, 0) at (-9.50, 5.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (9, 5, 0) at (9.50, 5.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-9, 6, 0) at (-8.50, 6.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (8, 6, 0) at (8.50, 6.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-5, 8, 0) at (-4.50, 8.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrColumn_1x1 (6, 8, 0) at (6.50, 8.33, 0.00) offset (0.00, 0.00) size (0.61, 0.65) enabled=True active=True
+ BLOCKER OrBush_1x1 (-9, 10, 0) at (-8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (8, 10, 0) at (8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-10, 11, 0) at (-9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-6, 5, 0) at (-5.50, 5.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (8, 4, 0) at (8.50, 4.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER OrBush_1x1 (-2, -6, 0) at (-1.50, -5.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER Masonry (-5, -3, 0) at (-4.50, -2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, -2, 0) at (-4.50, -1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, -3, 0) at (-3.50, -2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, -1, 0) at (-4.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, -2, 0) at (-3.50, -1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, -3, 0) at (-2.50, -2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 0, 0) at (-4.50, 0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-4, -1, 0) at (-3.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, -2, 0) at (-2.50, -1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-2, -3, 0) at (-1.50, -2.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-3, -1, 0) at (-2.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-2, -2, 0) at (-1.50, -1.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-2, -1, 0) at (-1.50, -0.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 3, 0) at (3.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 4, 0) at (3.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 3, 0) at (4.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (3, 5, 0) at (3.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 4, 0) at (4.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, 3, 0) at (5.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (4, 5, 0) at (4.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, 4, 0) at (5.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 3, 0) at (6.50, 3.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (5, 5, 0) at (5.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 4, 0) at (6.50, 4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 5, 0) at (6.50, 5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 6, 0) at (6.50, 6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 8, 0) at (-7.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 9, 0) at (-7.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 8, 0) at (-6.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 10, 0) at (-7.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 9, 0) at (-6.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 9, 0) at (-8.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 8, 0) at (-5.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 11, 0) at (-7.50, 11.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 10, 0) at (-6.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 9, 0) at (-5.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 8, 0) at (-4.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-6, 10, 0) at (-5.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 9, 0) at (-4.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-5, 10, 0) at (-4.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+
+ROOM RitualCircle ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=69 Environment=True
+Theme=RitualCircle Areas=1 Props=0
+ AREA Aura Aura at (0.00, 2.00, 0.00) size (6.00, 6.00)
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER RcBush_1x1 (-9, -9, 0) at (-8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RcBush_1x1 (8, -9, 0) at (8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RcBush_1x1 (-10, -8, 0) at (-9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RcBush_1x1 (9, -8, 0) at (9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RcBrazier_1x1 (-5, -1, 0) at (-4.50, -0.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER RcBrazier_1x1 (4, -1, 0) at (4.50, -0.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER RcBrazier_1x1 (-5, 5, 0) at (-4.50, 5.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER RcAltar_1x1 (0, 5, 0) at (0.00, 5.45, 0.00) offset (0.00, 0.00) size (3.03, 0.90) enabled=True active=True
+ BLOCKER RcBrazier_1x1 (4, 5, 0) at (4.50, 5.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER RcBush_1x1 (-10, 10, 0) at (-9.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RcBush_1x1 (9, 10, 0) at (9.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RcBush_1x1 (-9, 11, 0) at (-8.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RcBush_1x1 (8, 11, 0) at (8.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RcPier_1x1 (-10, 10, 0) at (-9.50, 10.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER RcPier_1x1 (9, 10, 0) at (9.50, 10.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER RcPier_1x1 (-10, -5, 0) at (-9.50, -4.68, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER RcPier_1x1 (9, -5, 0) at (9.50, -4.68, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER Masonry (-10, -7, 0) at (-9.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -6, 0) at (-9.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -7, 0) at (-8.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, -5, 0) at (-9.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -6, 0) at (-8.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -7, 0) at (-7.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, -5, 0) at (-8.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -6, 0) at (-7.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -7, 0) at (-6.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, -5, 0) at (-7.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -6, 0) at (-6.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, -5, 0) at (-6.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -7, 0) at (6.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -6, 0) at (6.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -7, 0) at (7.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, -5, 0) at (6.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -6, 0) at (7.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -7, 0) at (8.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, -5, 0) at (7.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -6, 0) at (8.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -7, 0) at (9.50, -6.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, -5, 0) at (8.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -6, 0) at (9.50, -5.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, -5, 0) at (9.50, -4.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 8, 0) at (-9.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 9, 0) at (-9.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 8, 0) at (-8.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-10, 10, 0) at (-9.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 9, 0) at (-8.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 8, 0) at (-7.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-9, 10, 0) at (-8.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 9, 0) at (-7.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 8, 0) at (-6.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-8, 10, 0) at (-7.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 9, 0) at (-6.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (-7, 10, 0) at (-6.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 8, 0) at (6.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 9, 0) at (6.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 8, 0) at (7.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (6, 10, 0) at (6.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 9, 0) at (7.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 8, 0) at (8.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (7, 10, 0) at (7.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 9, 0) at (8.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 8, 0) at (9.50, 8.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (8, 10, 0) at (8.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 9, 0) at (9.50, 9.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+ BLOCKER Masonry (9, 10, 0) at (9.50, 10.50, 0.00) offset (0.00, 0.00) size (1.00, 1.00) enabled=True active=True
+
+ROOM RuinedManor ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(-0.20, 6.02, 0.00) Entries=4 Obstacles=66 Environment=True
+Theme=RuinedManor Areas=0 Props=0
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER RmManor_1x1 (0, 8, 0) at (0.25, 7.91, 0.00) offset (0.00, 0.00) size (13.75, 2.44) enabled=True active=True
+ BLOCKER RmBush_1x1 (-9, -9, 0) at (-8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RmBush_1x1 (8, -9, 0) at (8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RmBush_1x1 (-10, -8, 0) at (-9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RmBush_1x1 (9, -8, 0) at (9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-9, -6, 0) at (-8.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-8, -6, 0) at (-7.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-7, -6, 0) at (-6.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-6, -6, 0) at (-5.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-5, -6, 0) at (-4.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (5, -6, 0) at (5.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (6, -6, 0) at (6.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (7, -6, 0) at (7.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (8, -6, 0) at (8.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (9, -6, 0) at (9.50, -5.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-9, -5, 0) at (-8.50, -4.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmTorch_1x1 (-5, -5, 0) at (-4.50, -4.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER RmTorch_1x1 (4, -5, 0) at (4.50, -4.85, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER RmHedge_1x1 (9, -5, 0) at (9.50, -4.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-9, -4, 0) at (-8.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-8, -4, 0) at (-7.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-7, -4, 0) at (-6.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-6, -4, 0) at (-5.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-5, -4, 0) at (-4.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (5, -4, 0) at (5.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (6, -4, 0) at (6.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (7, -4, 0) at (7.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (8, -4, 0) at (8.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (9, -4, 0) at (9.50, -3.63, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmBench_1x1 (-11, -3, 0) at (-10.50, -2.80, 0.00) offset (0.00, 0.00) size (1.46, 0.40) enabled=True active=True
+ BLOCKER RmBench_1x1 (9, -3, 0) at (9.50, -2.80, 0.00) offset (0.00, 0.00) size (1.46, 0.40) enabled=True active=True
+ BLOCKER RmStatue_1x1 (0, 1, 0) at (0.00, 1.45, 0.00) offset (0.00, 0.00) size (1.43, 0.90) enabled=True active=True
+ BLOCKER RmBench_1x1 (-11, 2, 0) at (-10.50, 2.20, 0.00) offset (0.00, 0.00) size (1.46, 0.40) enabled=True active=True
+ BLOCKER RmBench_1x1 (9, 2, 0) at (9.50, 2.20, 0.00) offset (0.00, 0.00) size (1.46, 0.40) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-9, 3, 0) at (-8.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-8, 3, 0) at (-7.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-7, 3, 0) at (-6.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-6, 3, 0) at (-5.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-5, 3, 0) at (-4.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (5, 3, 0) at (5.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (6, 3, 0) at (6.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (7, 3, 0) at (7.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (8, 3, 0) at (8.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (9, 3, 0) at (9.50, 3.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-9, 4, 0) at (-8.50, 4.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmTorch_1x1 (-5, 4, 0) at (-4.50, 4.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER RmTorch_1x1 (4, 4, 0) at (4.50, 4.15, 0.00) offset (0.00, 0.00) size (0.50, 0.30) enabled=True active=True
+ BLOCKER RmHedge_1x1 (9, 4, 0) at (9.50, 4.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-9, 5, 0) at (-8.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-8, 5, 0) at (-7.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-7, 5, 0) at (-6.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-6, 5, 0) at (-5.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (-5, 5, 0) at (-4.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (5, 5, 0) at (5.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (6, 5, 0) at (6.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (7, 5, 0) at (7.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (8, 5, 0) at (8.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmHedge_1x1 (9, 5, 0) at (9.50, 5.38, 0.00) offset (0.00, 0.00) size (0.84, 0.75) enabled=True active=True
+ BLOCKER RmBush_1x1 (-9, 10, 0) at (-8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RmBush_1x1 (8, 10, 0) at (8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RmBush_1x1 (-10, 11, 0) at (-9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER RmBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+
+ROOM SanctuaryRuins ArenaRoom=True selected-in-game=True
+Arrival=(0.00, -6.50, 0.00) Portal=(0.00, 7.00, 0.00) Entries=4 Obstacles=19 Environment=True
+Theme=SanctuaryRuins Areas=5 Props=4
+ AREA Aura Aura at (0.00, 2.00, 0.00) size (6.00, 6.00)
+ AREA Water matching pond Water at (-7.00, -4.00, 0.00) size (5.75, 5.75)
+ AREA Water matching pond Water at (7.50, -4.00, 0.00) size (4.75, 5.75)
+ AREA Water matching pond Water at (-7.00, 9.50, 0.00) size (5.75, 4.75)
+ AREA Water matching pond Water at (7.50, 9.50, 0.00) size (4.75, 4.75)
+ PROP Breakable masonry at (-3.50, -2.78, 0.00) objective=False artwork=NULL
+ PROP Breakable masonry at (3.50, -2.78, 0.00) objective=False artwork=NULL
+ PROP Breakable masonry at (-4.50, 3.22, 0.00) objective=False artwork=NULL
+ PROP Breakable masonry at (4.50, 3.22, 0.00) objective=False artwork=NULL
+ BLOCKER West stone boundary at (-12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER East stone boundary at (12.50, 2.00, 0.00) offset (0.00, 0.00) size (1.00, 30.00) enabled=True active=True
+ BLOCKER South stone boundary at (0.00, -9.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER North stone boundary at (0.00, 14.50, 0.00) offset (0.00, 0.00) size (26.00, 1.00) enabled=True active=True
+ BLOCKER SrBush_1x1 (-9, -9, 0) at (-8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SrBush_1x1 (8, -9, 0) at (8.50, -8.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SrBush_1x1 (-10, -8, 0) at (-9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SrBush_1x1 (9, -8, 0) at (9.50, -7.85, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SrShrine_1x1 (0, 1, 0) at (0.00, 1.45, 0.00) offset (0.00, 0.00) size (2.50, 0.90) enabled=True active=True
+ BLOCKER SrBush_1x1 (-9, 10, 0) at (-8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SrBush_1x1 (8, 10, 0) at (8.50, 10.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SrBush_1x1 (-10, 11, 0) at (-9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SrBush_1x1 (9, 11, 0) at (9.50, 11.15, 0.00) offset (0.00, 0.00) size (0.75, 0.30) enabled=True active=True
+ BLOCKER SrColumn_1x1 (-4, -4, 0) at (-3.50, -3.68, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER SrColumn_1x1 (3, -4, 0) at (3.50, -3.68, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER SrColumn_1x1 (-5, 2, 0) at (-4.50, 2.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER SrColumn_1x1 (4, 2, 0) at (4.50, 2.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER SrColumn_1x1 (-4, 7, 0) at (-3.50, 7.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True
+ BLOCKER SrColumn_1x1 (3, 7, 0) at (3.50, 7.33, 0.00) offset (0.00, 0.00) size (0.75, 0.65) enabled=True active=True

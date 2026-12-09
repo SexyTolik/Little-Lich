@@ -1,0 +1,70 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+using UnityEngine.SceneManagement;
+using Object=UnityEngine.Object;
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class RoomAmbientVerification
+    {
+        const string Key="LittleLich.Reworked.Profile";
+        static RoomAmbientVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/ambient-test-request.txt";if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating||EditorApplication.isPlaying)return;
+            try{File.ReadAllText(request);File.Delete(request);}catch(IOException){return;}
+            SessionState.SetString("AmbientProfile",PlayerPrefs.GetString(Key));SessionState.SetBool("AmbientProfileExists",PlayerPrefs.HasKey(Key));SessionState.SetBool("AmbientTest",true);
+            new PlayerProfile{Version=PlayerProfile.CurrentVersion,TutorialCompleted=true}.Save();EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("AmbientTest",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode){var go=new GameObject("Temporary ambient validation");Object.DontDestroyOnLoad(go);go.AddComponent<RoomAmbientProbe>().Run();}
+            if(state==PlayModeStateChange.EnteredEditMode){if(SessionState.GetBool("AmbientProfileExists",false))PlayerPrefs.SetString(Key,SessionState.GetString("AmbientProfile",""));else PlayerPrefs.DeleteKey(Key);PlayerPrefs.Save();SessionState.SetBool("AmbientTest",false);File.WriteAllText("Temp/ambient-test-restored.txt","Profile restored; returned to Edit Mode");}
+        }
+    }
+    public sealed class RoomAmbientProbe:MonoBehaviour
+    {
+        readonly List<string> report=new();readonly List<string> errors=new();int checks;string room;
+        public void Run(){Application.runInBackground=true;Application.logMessageReceived+=Log;StartCoroutine(Guard());}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception)errors.Add(room+": "+message+"\n"+trace);}
+        void Check(bool value,string label){if(!value)throw new Exception(room+" "+label);checks++;report.Add("PASS "+room+" | "+label);File.WriteAllText("Temp/ambient-test-progress.txt",room+" checks="+checks);}
+        IEnumerator Guard()
+        {
+            var tests=Tests();bool success=true;while(true){object next=null;bool more;try{more=tests.MoveNext();if(more)next=tests.Current;}catch(Exception e){report.Add("FAIL "+e);success=false;break;}if(!more)break;yield return next;}
+            Application.logMessageReceived-=Log;File.WriteAllLines("Documentation/Reworked/RoomAnimations/verification.txt",new[]{"RESULT "+(success&&errors.Count==0?"PASS":"FAIL")+" checks="+checks+" errors="+errors.Count}.Concat(report).Concat(errors));EditorApplication.isPlaying=false;
+        }
+        IEnumerator Tests()
+        {
+            SceneManager.LoadScene("ReworkedArena");float end=Time.realtimeSinceStartup+30;ArenaSession s;
+            while(!(s=FindFirstObjectByType<ArenaSession>())||!s.Rooms||!s.Rooms.Current){if(Time.realtimeSinceStartup>end)throw new Exception("Arena startup timeout");yield return null;}
+            s.Waves.ResetProgress();s.Shadow.LeaveRoom();s.SetPhase(ArenaPhase.Intermission);s.Player.GetComponent<ArenaPlayerInput>().enabled=false;s.Player.Vitals.Initialize(10000,100);
+            foreach(var u in s.Units.Where(u=>u&&u!=s.Player).ToArray()){s.Unregister(u);u.gameObject.SetActive(false);Destroy(u.gameObject);}
+            var observed=new HashSet<string>();
+            foreach(var prefab in s.Balance.Rooms)
+            {
+                room=prefab.name;s.Rooms.LoadRoom(prefab);yield return null;
+                var tiles=new List<(Tilemap map,Vector3Int cell,RoomAnimatedTile tile,HashSet<int> frames)>();
+                foreach(var map in s.Rooms.Current.GetComponentsInChildren<Tilemap>())foreach(var cell in map.cellBounds.allPositionsWithin)
+                {
+                    var tile=map.GetTile<RoomAnimatedTile>(cell);if(!tile)continue;
+                    Check(tile.Frames.Length==3&&tile.Frames.All(f=>f),"three imported frames: "+tile.name);
+                    if(!tiles.Any(t=>t.tile==tile)){tiles.Add((map,cell,tile,new HashSet<int>()));observed.Add(AssetDatabase.GetAssetPath(tile.Frames[0]));}
+                }
+                end=Time.realtimeSinceStartup+1.6f;
+                while(Time.realtimeSinceStartup<end&&tiles.Count>0){foreach(var t in tiles)t.frames.Add(t.map.GetAnimationFrame(t.cell));yield return new WaitForSecondsRealtime(.04f);}
+                foreach(var t in tiles)Check(new HashSet<int>(t.frames.Where(f=>f>=0)).SetEquals(new[]{0,1,2}),"engine played frames 0,1,2: "+t.tile.name+" ("+string.Join(",",t.frames)+")");
+                var before=tiles.Select(t=>t.map.GetAnimationFrame(t.cell)).ToArray();Time.timeScale=0;yield return new WaitForSecondsRealtime(.3f);
+                Check(tiles.Select((t,i)=>t.map.GetAnimationFrame(t.cell)==before[i]).All(v=>v),"animation pauses with game time");Time.timeScale=1;
+                report.Add("ROOM "+room+" animated tile types="+tiles.Count);
+            }
+            room="Summary";Check(observed.Count==6,"all six visual variants animated in rooms");Check(errors.Count==0,"no runtime errors");
+        }
+    }
+}

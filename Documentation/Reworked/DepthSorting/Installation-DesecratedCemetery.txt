@@ -1,0 +1,11 @@
+01 Ground base: Ground / 0 / Individual
+02 Earth and grave plots: Ground / 30 / Individual
+03 Altar foundation: Ground / 50 / Individual
+04 Walls and ruins: World / 0 / Individual
+05 Cemetery objects: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Blighted earth: Ground / 45 / Individual
+03 Corruption cracks: Ground / 46 / Individual
+04 Dead trees behind ruins: World / 0 / Individual
+Tile composition hash unchanged: B1EDF488B39E4A3F0EAD29CB097250E25754F468AF1323D3620DE6542B6CDE04
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

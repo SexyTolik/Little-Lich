@@ -1,0 +1,101 @@
+PASS 100 FAIL 0 runtime errors 0
+PASS Startup | arena initialized
+PASS Startup | all 13 authored prefabs found
+PASS AbandonedCemetery | room is available in normal run catalog
+PASS AbandonedCemetery | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS AbandonedCemetery | arriving minions have separate formation positions
+PASS AbandonedCemetery | all arriving minions can reach player
+PASS AbandonedCemetery | isolated spell target resolved correctly
+PASS AbandonedCemetery | isolated weapon spell deals damage; HP 10 -> 0
+PASS AbandonedFortress | room is available in normal run catalog
+PASS AbandonedFortress | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS AbandonedFortress | arriving minions have separate formation positions
+PASS AbandonedFortress | all arriving minions can reach player
+PASS AbandonedFortress | isolated spell target resolved correctly
+PASS AbandonedFortress | isolated weapon spell deals damage; HP 10 -> 0
+PASS AbandonedFortress | visually empty corridor allows walking; actual endpoint (-5.86, -0.97, 0.00)
+PASS AbandonedFortress | visible lower-left wall blocks walking; actual endpoint (-6.97, -6.24, 0.00)
+PASS AncientNecropolis | room is available in normal run catalog
+PASS AncientNecropolis | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS AncientNecropolis | arriving minions have separate formation positions
+PASS AncientNecropolis | all arriving minions can reach player
+PASS AncientNecropolis | isolated spell target resolved correctly
+PASS AncientNecropolis | isolated weapon spell deals damage; HP 10 -> 0
+PASS CorruptedFields | room is available in normal run catalog
+PASS CorruptedFields | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS CorruptedFields | arriving minions have separate formation positions
+PASS CorruptedFields | all arriving minions can reach player
+PASS CorruptedFields | isolated spell target resolved correctly
+PASS CorruptedFields | isolated weapon spell deals damage; HP 10 -> 0
+PASS CorruptedFields | legacy projectile damages mandatory source through collider ownership
+PASS CorruptedFields | weapon projectile damages mandatory source through collider ownership
+PASS CursedSwamp | room is available in normal run catalog
+PASS CursedSwamp | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS CursedSwamp | arriving minions have separate formation positions
+PASS CursedSwamp | all arriving minions can reach player
+PASS CursedSwamp | isolated spell target resolved correctly
+PASS CursedSwamp | isolated weapon spell deals damage; HP 10 -> 0
+PASS CursedSwamp | pond applies slow to all allegiances at (-5.50, -3.00, 0.00)
+PASS CursedSwamp | pond applies slow to all allegiances at (7.00, -3.00, 0.00)
+PASS CursedSwamp | pond applies slow to all allegiances at (-5.00, 8.50, 0.00)
+PASS CursedSwamp | pond applies slow to all allegiances at (6.00, 9.50, 0.00)
+PASS CursedSwamp | previously missed visible water slows player at (4.50, 10.50)
+PASS DefiledTemple | room is available in normal run catalog
+PASS DefiledTemple | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS DefiledTemple | arriving minions have separate formation positions
+PASS DefiledTemple | all arriving minions can reach player
+PASS DefiledTemple | isolated spell target resolved correctly
+PASS DefiledTemple | isolated weapon spell deals damage; HP 10 -> 0
+PASS DesecratedCemetery | room is available in normal run catalog
+PASS DesecratedCemetery | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS DesecratedCemetery | arriving minions have separate formation positions
+PASS DesecratedCemetery | all arriving minions can reach player
+PASS DesecratedCemetery | isolated spell target resolved correctly
+PASS DesecratedCemetery | isolated weapon spell deals damage; HP 10 -> 0
+PASS InfectedFields | room is available in normal run catalog
+PASS InfectedFields | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.55, -5.39);(-0.65, -4.90);(-0.28, -4.48)
+PASS InfectedFields | arriving minions have separate formation positions
+PASS InfectedFields | all arriving minions can reach player
+PASS InfectedFields | isolated spell target resolved correctly
+PASS InfectedFields | isolated weapon spell deals damage; HP 10 -> 0
+PASS OldQuarry | room is available in normal run catalog
+PASS OldQuarry | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS OldQuarry | arriving minions have separate formation positions
+PASS OldQuarry | all arriving minions can reach player
+PASS OldQuarry | isolated spell target resolved correctly
+PASS OldQuarry | isolated weapon spell deals damage; HP 10 -> 0
+PASS OvergrownRuins | room is available in normal run catalog
+PASS OvergrownRuins | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(0.18, -4.34);(0.83, -4.34)
+PASS OvergrownRuins | arriving minions have separate formation positions
+PASS OvergrownRuins | all arriving minions can reach player
+PASS OvergrownRuins | isolated spell target resolved correctly
+PASS OvergrownRuins | isolated weapon spell deals damage; HP 10 -> 0
+PASS RitualCircle | room is available in normal run catalog
+PASS RitualCircle | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS RitualCircle | arriving minions have separate formation positions
+PASS RitualCircle | all arriving minions can reach player
+PASS RitualCircle | isolated spell target resolved correctly
+PASS RitualCircle | isolated weapon spell deals damage; HP 10 -> 0
+PASS RuinedManor | room is available in normal run catalog
+PASS RuinedManor | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS RuinedManor | arriving minions have separate formation positions
+PASS RuinedManor | all arriving minions can reach player
+PASS RuinedManor | isolated spell target resolved correctly
+PASS RuinedManor | isolated weapon spell deals damage; HP 10 -> 0
+PASS RuinedManor | visible manor facade blocks line of sight
+PASS RuinedManor | manor AI searches last seen location without seeing through building
+PASS SanctuaryRuins | room is available in normal run catalog
+PASS SanctuaryRuins | full minion formation arrives outside blockers: (-0.65, -5.50);(0.00, -5.50);(0.65, -4.90);(-0.65, -4.90);(0.00, -4.90)
+PASS SanctuaryRuins | arriving minions have separate formation positions
+PASS SanctuaryRuins | all arriving minions can reach player
+PASS SanctuaryRuins | isolated spell target resolved correctly
+PASS SanctuaryRuins | isolated weapon spell deals damage; HP 10 -> 0
+PASS SanctuaryRuins | pond applies slow to all allegiances at (-7.00, -4.00, 0.00)
+PASS SanctuaryRuins | pond applies slow to all allegiances at (7.50, -4.00, 0.00)
+PASS SanctuaryRuins | pond applies slow to all allegiances at (-7.00, 9.50, 0.00)
+PASS SanctuaryRuins | pond applies slow to all allegiances at (7.50, 9.50, 0.00)
+PASS SanctuaryRuins | previously missed visible water slows player at (-8.50, -5.50)
+PASS Normal room selection | initial selector respects room unlock thresholds
+PASS Normal room selection | normal late-wave selector reaches all 13 rooms: AncientNecropolis,CursedSwamp,AbandonedFortress,SanctuaryRuins,DesecratedCemetery,DefiledTemple,AbandonedCemetery,CorruptedFields,RuinedManor,InfectedFields,OvergrownRuins,RitualCircle,OldQuarry
+PASS Normal room selection | normal selector avoids immediate repeats
+PASS Summary | no runtime errors or exceptions

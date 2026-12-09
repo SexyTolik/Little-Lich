@@ -1,0 +1,180 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace LittleLich.Reworked.Editor
+{
+    // Temporary integration probe; retained outside Assets as a reproducible record after validation.
+    [InitializeOnLoad]
+    public static class GameTestLabProbe
+    {
+        static GameTestLabProbe(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            if(!File.Exists("Temp/game-test-lab-probe.txt")||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete("Temp/game-test-lab-probe.txt");
+            SessionState.SetString("LabProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            SessionState.SetBool("LabProbe",true);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("LabProbe",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Lab integration probe").AddComponent<GameTestLabProbeRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("LabProbe",false);
+                bool unchanged=SessionState.GetString("LabProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","");
+                File.AppendAllText("Documentation/Reworked/GameTestLab/Verification.txt","\nProfile unchanged after leaving Play Mode: "+unchanged+"\n");
+            }
+        }
+    }
+    public sealed class GameTestLabProbeRunner : MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool condition,string description){checks++;if(!condition)throw new Exception("FAILED: "+description);report.AppendLine("PASS "+description);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/GameTestLab/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+        IEnumerator Run()
+        {
+            GameTestLab lab=null;
+            for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"lab initialized");var session=lab.Session;var hud=session.GetComponent<GameTestLabHud>();
+            string profile=SessionState.GetString("LabProfileBefore","");
+            Check(session.IsContentLab&&!session.Training,"content lab without tutorial");
+            Check(session.Waves.Wave==0&&session.Waves.Pending==0,"no automatic waves");
+            Check(lab.Rooms.Length==13,"all thirteen rooms");
+            Check(lab.Weapons.Length==session.Balance.Weapons.Distinct().Count(),"full weapon catalog");
+            Check(session.Shadow!=null&&session.CanAct,"real gameplay systems initialized");
+            lab.SetFreezeAI(true);
+            foreach(var room in lab.Rooms)
+            {
+                lab.SelectRoom(Array.IndexOf(lab.Rooms,room));yield return null;
+                Check(session.Rooms.Current.name.StartsWith(room.name),"room "+room.name);
+                Check(session.Player.Vitals.Alive&&session.CanAct,"room playable "+room.name);
+                Check(session.Navigation.Obstacles.All(x=>x),"room obstacle references "+room.name);
+            }
+            lab.SelectRoom(0);yield return null;
+            hud.ShowTab(0);yield return new WaitForEndOfFrame();Capture("Preview-Rooms.png");
+            lab.InfiniteMana=true;yield return null;
+            foreach(var weapon in lab.Weapons)
+            {
+                lab.Equip(weapon);lab.Refill();lab.ResetCooldowns();yield return null;
+                Check(lab.Equipment.Current==weapon&&session.Player.HeldWeapon.sprite==weapon.Sprite,"equip "+weapon.name);
+                Check((weapon.Primary||weapon.MeleeDamage>0)&&(weapon.Secondary||weapon.Spell),"attack definitions or legacy attacks "+weapon.name);
+                lab.StopCombat();var target=lab.Spawn(lab.Enemies[0],Allegiance.Enemy,(Vector2)session.Player.transform.position+Vector2.up)[0];target.Vitals.Initialize(10000);
+                session.Player.Aim(target.transform.position-session.Player.transform.position);lab.Equipment.Melee();
+                Check(lab.Equipment.PrimaryRemaining>0,"primary attack started "+weapon.name);yield return new WaitForSecondsRealtime(.5f);
+                lab.StopCombat();target=lab.Spawn(lab.Enemies[0],Allegiance.Enemy,(Vector2)session.Player.transform.position+Vector2.up)[0];target.Vitals.Initialize(10000);session.Player.Aim(target.transform.position-session.Player.transform.position);
+                lab.ResetCooldowns();Check(lab.Equipment.Cast(),"secondary attack started "+weapon.name);yield return new WaitForSecondsRealtime(.7f);
+                Check(session.Player.Vitals.Alive,"attack execution "+weapon.name);
+            }
+            lab.StopCombat();yield return null;
+            foreach(var definition in lab.Enemies)
+            {
+                var unit=lab.Spawn(definition,Allegiance.Enemy,(Vector2)session.Player.transform.position+Vector2.up*2)[0];yield return null;
+                Check(unit.Definition==definition&&unit.Team==Allegiance.Enemy&&unit.Vitals.Health>0,"enemy "+definition.name);
+                Check(!unit.GetComponent<UnitBrain>().enabled,"enemy AI frozen "+definition.name);
+                lab.StopCombat();yield return null;
+            }
+            foreach(var definition in lab.Minions)
+            {
+                var unit=lab.Spawn(definition,Allegiance.Minion,(Vector2)session.Player.transform.position+Vector2.up*2)[0];yield return null;
+                Check(unit.Definition==definition&&unit.Team==Allegiance.Minion&&unit.Vitals.Health>0,"minion "+definition.name);
+                lab.Session.Summoning.EquipReward(0,definition);lab.Session.Summoning.EquipReward(1,definition);
+                Check(session.Summoning.Slots[0]==definition&&session.Summoning.Slots[1]==definition,"summon slots "+definition.name);
+                float hp=unit.Vitals.MaxHealth;lab.SetMinionModifiers(definition,2,2,2);
+                Check(Mathf.Abs(unit.Vitals.MaxHealth-hp*2)<.1f,"existing minion progression "+definition.name);
+                var next=lab.Spawn(definition,Allegiance.Minion,(Vector2)session.Player.transform.position+Vector2.up*2)[0];
+                Check(Mathf.Abs(next.Vitals.MaxHealth-unit.Vitals.MaxHealth)<.1f,"new minion progression "+definition.name);
+                lab.SetMinionModifiers(definition,1,1,1);lab.ClearUnits(Allegiance.Minion);yield return null;
+            }
+            lab.GodMode=true;lab.InfiniteMana=true;yield return null;
+            float health=session.Player.Vitals.Health;session.Player.Vitals.Damage(100000);
+            Check(session.Player.Vitals.Health==health,"god mode prevents damage");
+            Check(session.Player.Vitals.SpendMana(100000)&&session.Player.Vitals.CanAfford(100000),"unlimited mana bypasses cost");
+            lab.InfiniteMana=false;yield return null;
+            Check(!session.Player.Vitals.SpendMana(100000),"normal mana cost restored");
+            lab.DamageParty();Check(session.Player.Vitals.Health<session.Player.Vitals.MaxHealth,"damage party control");lab.Refill();
+            Check(session.Player.Vitals.Health==session.Player.Vitals.MaxHealth,"refill control");
+            lab.NoCooldowns=true;lab.Equipment.Melee();yield return null;
+            Check(lab.Equipment.PrimaryRemaining==0,"no cooldown control");lab.NoCooldowns=false;
+            foreach(var upgrade in session.Balance.MetaUpgrades.Upgrades)
+            {
+                lab.SetMeta(upgrade.Stat,upgrade.MaxLevel);Check(lab.Profile.UpgradeLevel(upgrade.Stat)==upgrade.MaxLevel,"max meta "+upgrade.Stat);
+                lab.SetMeta(upgrade.Stat,0);Check(lab.Profile.UpgradeLevel(upgrade.Stat)==0,"reset meta "+upgrade.Stat);
+            }
+            Check(Mathf.Abs(session.Player.Vitals.MaxHealth-session.Balance.Health)<.1f,"meta health reset correct");
+            var minion=lab.Spawn(lab.Minions[0],Allegiance.Minion,(Vector2)session.Player.transform.position+Vector2.up)[0];float minionHealth=minion.Vitals.MaxHealth;
+            foreach(var upgrade in lab.Upgrades)
+            {
+                lab.ApplyUpgrade(upgrade);Check(session.Run.Stacks.Any(x=>x.Kind==upgrade.Kind),"run upgrade "+upgrade.name);
+                if(upgrade.Unique){int count=session.Run.Stacks.First(x=>x.Kind==upgrade.Kind).Count;lab.ApplyUpgrade(upgrade);Check(session.Run.Stacks.First(x=>x.Kind==upgrade.Kind).Count==count,"unique guard "+upgrade.name);}
+            }
+            lab.ResetRunUpgrades();Check(session.Run.Stacks.Count==0&&Mathf.Abs(minion.Vitals.MaxHealth-minionHealth)<.1f,"run reset restores minion HP");
+            lab.KeepArmy=true;lab.SelectRoom(1);yield return null;Check(session.Units.Contains(minion)&&minion.Vitals.Alive,"room switch keeps army");
+            lab.KeepArmy=false;lab.SelectRoom(0);yield return null;Check(!minion,"room switch clears army when requested");lab.KeepArmy=true;
+            lab.MakeCorpses();yield return new WaitForSecondsRealtime(.8f);Check(session.Units.Count(x=>x&&x.Corpse)>=5,"corpses for real summoning");
+            foreach(var definition in lab.Minions)
+            {
+                lab.ClearUnits(Allegiance.Minion);lab.MakeCorpses();lab.Refill();lab.InfiniteMana=true;yield return null;
+                session.Summoning.EquipReward(0,definition);session.Summoning.ResetCooldowns();
+                Check(session.Summoning.Summon(0),"real summon "+definition.name);yield return null;
+            }
+            lab.ClearUnits(Allegiance.Minion);
+            lab.StopCombat();yield return null;
+            lab.Session.Wallet.Add(1000);lab.OpenRewards();yield return null;Check(session.Shadow.IsModal,"real reward wheel opens");
+            lab.CloseRewards();yield return null;Check(!session.Shadow.IsModal&&Time.timeScale>0,"reward wheel closes and resumes");
+            lab.StartWave(3);yield return new WaitForSecondsRealtime(1.5f);
+            Check(session.Waves.Wave==3&&(session.Waves.Alive>0||session.Waves.Pending>0),"actual selected wave spawns");
+            lab.StopCombat();yield return null;Check(session.Waves.Pending==0&&session.Waves.Alive==0&&!session.Units.Any(x=>x&&x.Team==Allegiance.Enemy),"stop wave cleans enemies");
+            lab.SetFreezeAI(false);var live=lab.Spawn(lab.Enemies[0],Allegiance.Enemy,(Vector2)session.Player.transform.position+Vector2.up*2)[0];yield return null;
+            Check(live.GetComponent<UnitBrain>().enabled,"AI resumes");lab.StopCombat();lab.SetFreezeAI(true);yield return null;
+            for(int tab=0;tab<5;tab++)
+            {
+                hud.Tabs[tab].onClick.Invoke();yield return null;Canvas.ForceUpdateCanvases();
+                Check(hud.ActiveTab==tab&&hud.Content.childCount>0,"UI tab "+tab);
+                Check(hud.Scroll.content.rect.height>hud.Scroll.viewport.rect.height,"scroll content bounds "+tab);
+            }
+            hud.SetVisible(false);Check(Mathf.Approximately(Camera.main.rect.width,1),"F1 full viewport");hud.SetVisible(true);Check(Camera.main.rect.width<.9f,"panel reserves viewport");
+            lab.TestDefeat();yield return null;Check(session.Phase==ArenaPhase.Defeated,"defeat path");lab.Refill();yield return null;Check(session.Player.Vitals.Alive&&session.CanAct,"recover from defeat");lab.GodMode=true;
+            Check(PlayerPrefs.GetString("LittleLich.Reworked.Profile","")==profile,"normal profile unchanged after meta/rewards/defeat");
+            lab.SelectRoom(0);lab.SpawnNearPlayer(lab.Enemies[0],Allegiance.Enemy);lab.SpawnNearPlayer(lab.Minions[0],Allegiance.Minion);hud.ShowTab(0);yield return new WaitForSecondsRealtime(.5f);
+            yield return new WaitForEndOfFrame();Capture("Preview-Rooms.png");
+            hud.ShowTab(3);yield return new WaitForEndOfFrame();Capture("Preview-Progression.png");
+            lab.StopCombat();hud.ShowTab(2);yield return new WaitForEndOfFrame();Capture("Preview-Units.png");
+            Check(errors.Count==0,"no runtime exceptions");
+        }
+        static void Capture(string name)
+        {
+            var camera=Camera.main;var rect=camera.rect;camera.rect=new Rect(0,0,1,1);
+            var canvases=FindObjectsByType<Canvas>(FindObjectsSortMode.None).Where(x=>x.renderMode==RenderMode.ScreenSpaceOverlay).ToArray();
+            foreach(var canvas in canvases){canvas.renderMode=RenderMode.ScreenSpaceCamera;canvas.worldCamera=camera;canvas.planeDistance=1;}
+            Canvas.ForceUpdateCanvases();var texture=new RenderTexture(1600,900,24);camera.targetTexture=texture;camera.Render();RenderTexture.active=texture;
+            var pixels=new Texture2D(1600,900,TextureFormat.RGB24,false);pixels.ReadPixels(new Rect(0,0,1600,900),0,0);pixels.Apply();
+            File.WriteAllBytes("Documentation/Reworked/GameTestLab/"+name,pixels.EncodeToPNG());
+            camera.targetTexture=null;RenderTexture.active=null;Destroy(texture);Destroy(pixels);
+            foreach(var canvas in canvases)canvas.renderMode=RenderMode.ScreenSpaceOverlay;camera.rect=rect;
+        }
+    }
+}

@@ -24,6 +24,11 @@ namespace LittleLich.Reworked
             graphics.color = Color.Lerp(new Color(.5f, .17f, .85f), new Color(.88f, .65f, 1),
                 .5f + .5f * Mathf.Sin(Time.time * 3));
         }
+        public void ConfigureSorting()
+        {
+            graphics.sortingLayerID=0;graphics.sortingOrder=85;
+            RoomVisualSorting.Assign(graphics,session,RoomVisualSorting.World);
+        }
         public bool InRange => gameObject.activeInHierarchy&&session.CanAct&&Vector2.Distance(session.Player.transform.position,transform.position)<=1.5f;
         public bool Interact(){if(!InRange)return false;rooms.EnterPortal();return true;}
     }

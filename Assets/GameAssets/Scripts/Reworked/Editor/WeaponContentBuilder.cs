@@ -12,8 +12,8 @@ namespace LittleLich.Reworked.Editor
         {
             Directory.CreateDirectory(Root+"/Attacks");AssetDatabase.Refresh();WeaponAtlasSource.Validate();
             var atlas=AssetDatabase.LoadAllAssetsAtPath(WeaponAtlasSource.Path).OfType<Sprite>().ToDictionary(x=>x.name);
-            var fire=AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/GFX/Sprites/Weaphons/Projectiles.png").OfType<Sprite>().First(x=>x.name=="fireBall1");
-            var death=AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/GFX/Sprites/Weaphons/Projectiles.png").OfType<Sprite>().First(x=>x.name=="deathBall1");
+            var fire=AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/Reworked/GFX/Sprites/Weapons/Projectiles.png").OfType<Sprite>().First(x=>x.name=="fireBall1");
+            var death=AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/Reworked/GFX/Sprites/Weapons/Projectiles.png").OfType<Sprite>().First(x=>x.name=="deathBall1");
             var blue=new Color(.35f,.8f,1);var red=new Color(1,.25f,.3f);var purple=new Color(.7f,.4f,1);var gold=new Color(1,.8f,.3f);var green=new Color(.5f,1,.3f);
             var weapons=new StaffDefinition[12];
             weapons[0]=Weapon("CrystalShard","Осколок кристалла","Weap_oskolokManaKristala",atlas,

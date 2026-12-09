@@ -1,0 +1,290 @@
+PASS lab ready
+PASS valid navigation obstacles AbandonedCemetery
+PASS flat stone below living units AbandonedCemetery (-7, -7, 0)
+PASS stone does not mask the character AbandonedCemetery (-7, -7, 0)
+PASS flat stone below living units AbandonedCemetery (7, -7, 0)
+PASS stone does not mask the character AbandonedCemetery (7, -7, 0)
+PASS flat stone below living units AbandonedCemetery (5, -5, 0)
+PASS stone does not mask the character AbandonedCemetery (5, -5, 0)
+PASS flat stone below living units AbandonedCemetery (-9, 6, 0)
+PASS stone does not mask the character AbandonedCemetery (-9, 6, 0)
+PASS flat stone below living units AbandonedCemetery (9, 6, 0)
+PASS stone does not mask the character AbandonedCemetery (9, 6, 0)
+PASS flat stone below living units AbandonedCemetery (-4, 9, 0)
+PASS stone does not mask the character AbandonedCemetery (-4, 9, 0)
+PASS no trim-cell obstacle AbandonedCemetery (-9, -4, 0)
+PASS no trim-cell obstacle AbandonedCemetery (-8, -4, 0)
+PASS no trim-cell obstacle AbandonedCemetery (-7, -4, 0)
+PASS no trim-cell obstacle AbandonedCemetery (7, -4, 0)
+PASS no trim-cell obstacle AbandonedCemetery (8, -4, 0)
+PASS no trim-cell obstacle AbandonedCemetery (9, -4, 0)
+PASS no trim-cell obstacle AbandonedCemetery (-10, -3, 0)
+PASS no trim-cell obstacle AbandonedCemetery (10, -3, 0)
+PASS four outer arena boundaries retained AbandonedCemetery
+PASS valid navigation obstacles AbandonedFortress
+PASS flat stone below living units AbandonedFortress (2, -6, 0)
+PASS stone does not mask the character AbandonedFortress (2, -6, 0)
+PASS flat stone below living units AbandonedFortress (-7, 0, 0)
+PASS stone does not mask the character AbandonedFortress (-7, 0, 0)
+PASS flat stone below living units AbandonedFortress (-9, 5, 0)
+PASS stone does not mask the character AbandonedFortress (-9, 5, 0)
+PASS flat stone below living units AbandonedFortress (9, 5, 0)
+PASS stone does not mask the character AbandonedFortress (9, 5, 0)
+PASS flat stone below living units AbandonedFortress (-3, 6, 0)
+PASS stone does not mask the character AbandonedFortress (-3, 6, 0)
+PASS flat stone below living units AbandonedFortress (3, 6, 0)
+PASS stone does not mask the character AbandonedFortress (3, 6, 0)
+PASS flat stone below living units AbandonedFortress (-3, 9, 0)
+PASS stone does not mask the character AbandonedFortress (-3, 9, 0)
+PASS no trim-cell obstacle AbandonedFortress (-9, -5, 0)
+PASS no trim-cell obstacle AbandonedFortress (-8, -5, 0)
+PASS no trim-cell obstacle AbandonedFortress (-7, -5, 0)
+PASS no trim-cell obstacle AbandonedFortress (-6, -5, 0)
+PASS no trim-cell obstacle AbandonedFortress (6, -5, 0)
+PASS no trim-cell obstacle AbandonedFortress (7, -5, 0)
+PASS no trim-cell obstacle AbandonedFortress (8, -5, 0)
+PASS no trim-cell obstacle AbandonedFortress (9, -5, 0)
+PASS no trim-cell obstacle AbandonedFortress (-10, -4, 0)
+PASS no trim-cell obstacle AbandonedFortress (10, -4, 0)
+PASS no trim-cell obstacle AbandonedFortress (-3, 3, 0)
+PASS no trim-cell obstacle AbandonedFortress (-2, 3, 0)
+PASS no trim-cell obstacle AbandonedFortress (-1, 3, 0)
+PASS no trim-cell obstacle AbandonedFortress (-4, 5, 0)
+PASS no trim-cell obstacle AbandonedFortress (2, 5, 0)
+PASS no trim-cell obstacle AbandonedFortress (3, 5, 0)
+PASS no trim-cell obstacle AbandonedFortress (4, 6, 0)
+PASS no trim-cell obstacle AbandonedFortress (-9, 10, 0)
+PASS no trim-cell obstacle AbandonedFortress (-8, 10, 0)
+PASS no trim-cell obstacle AbandonedFortress (-7, 10, 0)
+PASS no trim-cell obstacle AbandonedFortress (-6, 10, 0)
+PASS no trim-cell obstacle AbandonedFortress (6, 10, 0)
+PASS no trim-cell obstacle AbandonedFortress (7, 10, 0)
+PASS no trim-cell obstacle AbandonedFortress (8, 10, 0)
+PASS no trim-cell obstacle AbandonedFortress (9, 10, 0)
+PASS no trim-cell obstacle AbandonedFortress (-10, 11, 0)
+PASS no trim-cell obstacle AbandonedFortress (10, 11, 0)
+PASS destructible references valid AbandonedFortress Breakable masonry
+PASS destructible blockers remain in navigation AbandonedFortress
+PASS destructible references valid AbandonedFortress Breakable masonry
+PASS destructible blockers remain in navigation AbandonedFortress
+PASS destructible references valid AbandonedFortress Breakable masonry
+PASS destructible blockers remain in navigation AbandonedFortress
+PASS destructible references valid AbandonedFortress Breakable masonry
+PASS destructible blockers remain in navigation AbandonedFortress
+PASS four outer arena boundaries retained AbandonedFortress
+PASS valid navigation obstacles AncientNecropolis
+PASS flat stone below living units AncientNecropolis (-3, -7, 0)
+PASS stone does not mask the character AncientNecropolis (-3, -7, 0)
+PASS flat stone below living units AncientNecropolis (2, -7, 0)
+PASS stone does not mask the character AncientNecropolis (2, -7, 0)
+PASS flat stone below living units AncientNecropolis (-6, -6, 0)
+PASS stone does not mask the character AncientNecropolis (-6, -6, 0)
+PASS flat stone below living units AncientNecropolis (5, -6, 0)
+PASS stone does not mask the character AncientNecropolis (5, -6, 0)
+PASS flat stone below living units AncientNecropolis (-6, 4, 0)
+PASS stone does not mask the character AncientNecropolis (-6, 4, 0)
+PASS flat stone below living units AncientNecropolis (5, 4, 0)
+PASS stone does not mask the character AncientNecropolis (5, 4, 0)
+PASS no trim-cell obstacle AncientNecropolis (-4, 11, 0)
+PASS no trim-cell obstacle AncientNecropolis (-3, 11, 0)
+PASS no trim-cell obstacle AncientNecropolis (2, 11, 0)
+PASS no trim-cell obstacle AncientNecropolis (3, 11, 0)
+PASS no trim-cell obstacle AncientNecropolis (-5, 12, 0)
+PASS no trim-cell obstacle AncientNecropolis (4, 12, 0)
+PASS four outer arena boundaries retained AncientNecropolis
+PASS valid navigation obstacles CorruptedFields
+PASS four outer arena boundaries retained CorruptedFields
+PASS valid navigation obstacles CursedSwamp
+PASS flat stone below living units CursedSwamp (3, -8, 0)
+PASS stone does not mask the character CursedSwamp (3, -8, 0)
+PASS flat stone below living units CursedSwamp (-6, 3, 0)
+PASS stone does not mask the character CursedSwamp (-6, 3, 0)
+PASS four outer arena boundaries retained CursedSwamp
+PASS valid navigation obstacles DefiledTemple
+PASS flat stone below living units DefiledTemple (6, -3, 0)
+PASS stone does not mask the character DefiledTemple (6, -3, 0)
+PASS flat stone below living units DefiledTemple (-7, -2, 0)
+PASS stone does not mask the character DefiledTemple (-7, -2, 0)
+PASS no trim-cell obstacle DefiledTemple (-4, 11, 0)
+PASS no trim-cell obstacle DefiledTemple (-3, 11, 0)
+PASS no trim-cell obstacle DefiledTemple (2, 11, 0)
+PASS no trim-cell obstacle DefiledTemple (3, 11, 0)
+PASS no trim-cell obstacle DefiledTemple (-5, 12, 0)
+PASS no trim-cell obstacle DefiledTemple (4, 12, 0)
+PASS four outer arena boundaries retained DefiledTemple
+PASS valid navigation obstacles DesecratedCemetery
+PASS flat stone below living units DesecratedCemetery (-7, -6, 0)
+PASS stone does not mask the character DesecratedCemetery (-7, -6, 0)
+PASS flat stone below living units DesecratedCemetery (8, -6, 0)
+PASS stone does not mask the character DesecratedCemetery (8, -6, 0)
+PASS flat stone below living units DesecratedCemetery (-7, 2, 0)
+PASS stone does not mask the character DesecratedCemetery (-7, 2, 0)
+PASS flat stone below living units DesecratedCemetery (8, 2, 0)
+PASS stone does not mask the character DesecratedCemetery (8, 2, 0)
+PASS no trim-cell obstacle DesecratedCemetery (-4, 11, 0)
+PASS no trim-cell obstacle DesecratedCemetery (-3, 11, 0)
+PASS no trim-cell obstacle DesecratedCemetery (2, 11, 0)
+PASS no trim-cell obstacle DesecratedCemetery (3, 11, 0)
+PASS no trim-cell obstacle DesecratedCemetery (-5, 12, 0)
+PASS no trim-cell obstacle DesecratedCemetery (4, 12, 0)
+PASS four outer arena boundaries retained DesecratedCemetery
+PASS valid navigation obstacles InfectedFields
+PASS destructible references valid InfectedFields Breakable field fence
+PASS destructible blockers remain in navigation InfectedFields
+PASS destructible references valid InfectedFields Breakable field fence
+PASS destructible blockers remain in navigation InfectedFields
+PASS four outer arena boundaries retained InfectedFields
+PASS valid navigation obstacles OldQuarry
+PASS flat stone below living units OldQuarry (1, -8, 0)
+PASS stone does not mask the character OldQuarry (1, -8, 0)
+PASS flat stone below living units OldQuarry (0, -7, 0)
+PASS stone does not mask the character OldQuarry (0, -7, 0)
+PASS flat stone below living units OldQuarry (3, -4, 0)
+PASS stone does not mask the character OldQuarry (3, -4, 0)
+PASS flat stone below living units OldQuarry (9, -4, 0)
+PASS stone does not mask the character OldQuarry (9, -4, 0)
+PASS flat stone below living units OldQuarry (-6, -3, 0)
+PASS stone does not mask the character OldQuarry (-6, -3, 0)
+PASS flat stone below living units OldQuarry (2, -3, 0)
+PASS stone does not mask the character OldQuarry (2, -3, 0)
+PASS flat stone below living units OldQuarry (8, -3, 0)
+PASS stone does not mask the character OldQuarry (8, -3, 0)
+PASS flat stone below living units OldQuarry (-7, -2, 0)
+PASS stone does not mask the character OldQuarry (-7, -2, 0)
+PASS flat stone below living units OldQuarry (-6, 1, 0)
+PASS stone does not mask the character OldQuarry (-6, 1, 0)
+PASS flat stone below living units OldQuarry (-7, 2, 0)
+PASS stone does not mask the character OldQuarry (-7, 2, 0)
+PASS flat stone below living units OldQuarry (8, 4, 0)
+PASS stone does not mask the character OldQuarry (8, 4, 0)
+PASS flat stone below living units OldQuarry (7, 5, 0)
+PASS stone does not mask the character OldQuarry (7, 5, 0)
+PASS flat stone below living units OldQuarry (-3, 9, 0)
+PASS stone does not mask the character OldQuarry (-3, 9, 0)
+PASS flat stone below living units OldQuarry (2, 9, 0)
+PASS stone does not mask the character OldQuarry (2, 9, 0)
+PASS flat stone below living units OldQuarry (-4, 10, 0)
+PASS stone does not mask the character OldQuarry (-4, 10, 0)
+PASS flat stone below living units OldQuarry (1, 10, 0)
+PASS stone does not mask the character OldQuarry (1, 10, 0)
+PASS no trim-cell obstacle OldQuarry (-10, -7, 0)
+PASS no trim-cell obstacle OldQuarry (-9, -7, 0)
+PASS no trim-cell obstacle OldQuarry (-8, -7, 0)
+PASS no trim-cell obstacle OldQuarry (-7, -7, 0)
+PASS no trim-cell obstacle OldQuarry (-6, -7, 0)
+PASS no trim-cell obstacle OldQuarry (-5, -7, 0)
+PASS no trim-cell obstacle OldQuarry (3, -6, 0)
+PASS no trim-cell obstacle OldQuarry (4, -6, 0)
+PASS no trim-cell obstacle OldQuarry (5, -6, 0)
+PASS no trim-cell obstacle OldQuarry (6, -4, 0)
+PASS no trim-cell obstacle OldQuarry (7, 1, 0)
+PASS no trim-cell obstacle OldQuarry (8, 1, 0)
+PASS no trim-cell obstacle OldQuarry (9, 2, 0)
+PASS no trim-cell obstacle OldQuarry (9, 5, 0)
+PASS no trim-cell obstacle OldQuarry (-10, 6, 0)
+PASS no trim-cell obstacle OldQuarry (-9, 6, 0)
+PASS no trim-cell obstacle OldQuarry (-8, 6, 0)
+PASS no trim-cell obstacle OldQuarry (-7, 6, 0)
+PASS no trim-cell obstacle OldQuarry (-6, 7, 0)
+PASS no trim-cell obstacle OldQuarry (4, 10, 0)
+PASS no trim-cell obstacle OldQuarry (5, 10, 0)
+PASS no trim-cell obstacle OldQuarry (6, 10, 0)
+PASS no trim-cell obstacle OldQuarry (7, 10, 0)
+PASS no trim-cell obstacle OldQuarry (8, 10, 0)
+PASS no trim-cell obstacle OldQuarry (9, 10, 0)
+PASS four outer arena boundaries retained OldQuarry
+PASS valid navigation obstacles OvergrownRuins
+PASS flat stone below living units OvergrownRuins (-3, -6, 0)
+PASS stone does not mask the character OvergrownRuins (-3, -6, 0)
+PASS flat stone below living units OvergrownRuins (-2, -6, 0)
+PASS stone does not mask the character OvergrownRuins (-2, -6, 0)
+PASS flat stone below living units OvergrownRuins (2, -3, 0)
+PASS stone does not mask the character OvergrownRuins (2, -3, 0)
+PASS flat stone below living units OvergrownRuins (5, 0, 0)
+PASS stone does not mask the character OvergrownRuins (5, 0, 0)
+PASS flat stone below living units OvergrownRuins (6, 0, 0)
+PASS stone does not mask the character OvergrownRuins (6, 0, 0)
+PASS flat stone below living units OvergrownRuins (-6, 5, 0)
+PASS stone does not mask the character OvergrownRuins (-6, 5, 0)
+PASS flat stone below living units OvergrownRuins (-5, 5, 0)
+PASS stone does not mask the character OvergrownRuins (-5, 5, 0)
+PASS flat stone below living units OvergrownRuins (-3, 8, 0)
+PASS stone does not mask the character OvergrownRuins (-3, 8, 0)
+PASS no trim-cell obstacle OvergrownRuins (-4, -1, 0)
+PASS no trim-cell obstacle OvergrownRuins (-3, -1, 0)
+PASS no trim-cell obstacle OvergrownRuins (-2, -1, 0)
+PASS no trim-cell obstacle OvergrownRuins (-5, 0, 0)
+PASS no trim-cell obstacle OvergrownRuins (3, 5, 0)
+PASS no trim-cell obstacle OvergrownRuins (4, 5, 0)
+PASS no trim-cell obstacle OvergrownRuins (5, 5, 0)
+PASS no trim-cell obstacle OvergrownRuins (6, 6, 0)
+PASS no trim-cell obstacle OvergrownRuins (-9, 9, 0)
+PASS no trim-cell obstacle OvergrownRuins (-7, 10, 0)
+PASS no trim-cell obstacle OvergrownRuins (-6, 10, 0)
+PASS no trim-cell obstacle OvergrownRuins (-5, 10, 0)
+PASS no trim-cell obstacle OvergrownRuins (-8, 11, 0)
+PASS destructible references valid OvergrownRuins Breakable masonry
+PASS destructible blockers remain in navigation OvergrownRuins
+PASS destructible references valid OvergrownRuins Breakable masonry
+PASS destructible blockers remain in navigation OvergrownRuins
+PASS four outer arena boundaries retained OvergrownRuins
+PASS valid navigation obstacles RitualCircle
+PASS flat stone below living units RitualCircle (-8, -8, 0)
+PASS stone does not mask the character RitualCircle (-8, -8, 0)
+PASS flat stone below living units RitualCircle (8, -8, 0)
+PASS stone does not mask the character RitualCircle (8, -8, 0)
+PASS flat stone below living units RitualCircle (-7, -3, 0)
+PASS stone does not mask the character RitualCircle (-7, -3, 0)
+PASS flat stone below living units RitualCircle (7, 1, 0)
+PASS stone does not mask the character RitualCircle (7, 1, 0)
+PASS flat stone below living units RitualCircle (-8, 7, 0)
+PASS stone does not mask the character RitualCircle (-8, 7, 0)
+PASS flat stone below living units RitualCircle (8, 7, 0)
+PASS stone does not mask the character RitualCircle (8, 7, 0)
+PASS no trim-cell obstacle RitualCircle (-9, -5, 0)
+PASS no trim-cell obstacle RitualCircle (-8, -5, 0)
+PASS no trim-cell obstacle RitualCircle (-7, -5, 0)
+PASS no trim-cell obstacle RitualCircle (6, -5, 0)
+PASS no trim-cell obstacle RitualCircle (7, -5, 0)
+PASS no trim-cell obstacle RitualCircle (8, -5, 0)
+PASS no trim-cell obstacle RitualCircle (-9, 10, 0)
+PASS no trim-cell obstacle RitualCircle (-8, 10, 0)
+PASS no trim-cell obstacle RitualCircle (-7, 10, 0)
+PASS no trim-cell obstacle RitualCircle (6, 10, 0)
+PASS no trim-cell obstacle RitualCircle (7, 10, 0)
+PASS no trim-cell obstacle RitualCircle (8, 10, 0)
+PASS four outer arena boundaries retained RitualCircle
+PASS valid navigation obstacles RuinedManor
+PASS four outer arena boundaries retained RuinedManor
+PASS valid navigation obstacles SanctuaryRuins
+PASS flat stone below living units SanctuaryRuins (1, -7, 0)
+PASS stone does not mask the character SanctuaryRuins (1, -7, 0)
+PASS flat stone below living units SanctuaryRuins (-2, 10, 0)
+PASS stone does not mask the character SanctuaryRuins (-2, 10, 0)
+PASS destructible references valid SanctuaryRuins Breakable masonry
+PASS destructible blockers remain in navigation SanctuaryRuins
+PASS destructible references valid SanctuaryRuins Breakable masonry
+PASS destructible blockers remain in navigation SanctuaryRuins
+PASS destructible references valid SanctuaryRuins Breakable masonry
+PASS destructible blockers remain in navigation SanctuaryRuins
+PASS destructible references valid SanctuaryRuins Breakable masonry
+PASS destructible blockers remain in navigation SanctuaryRuins
+PASS four outer arena boundaries retained SanctuaryRuins
+MOTION horizontal wall trim: (-8.60, -3.50) -> (-6.53, -3.50); speed 3
+PASS physics behaviour horizontal wall trim
+MOTION upper end cap: (-10.40, -2.50) -> (-8.59, -2.50); speed 3
+PASS physics behaviour upper end cap
+MOTION solid wall face: (-7.50, -3.30) -> (-7.50, -3.77); speed 3
+PASS physics behaviour solid wall face
+PASS AI direct route over horizontal trim is clear
+PASS AI direct route over end cap is clear
+PASS solid wall remains blocked for AI
+PEBBLE offset -0,2: 0/5920 wrong overlap pixels
+PASS small stone always below character, Y offset -0,2
+PEBBLE offset 0,2: 0/5040 wrong overlap pixels
+PASS small stone always below character, Y offset 0,2
+PASS no new runtime errors
+SUCCESS: 281 checks
+Runtime errors: 0
+
+Profile unchanged after Play Mode: True

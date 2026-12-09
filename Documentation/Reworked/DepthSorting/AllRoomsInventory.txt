@@ -1,0 +1,137 @@
+ROOM Concepts\AbandonedCemetery
+  01 Ground base cells 562 order 0 examples 01_tILESET_NEcro_and_deco_842, 01_tILESET_NEcro_and_deco_843, 01_tILESET_NEcro_and_deco_844, 01_tILESET_NEcro_and_deco_845, 01_tILESET_NEcro_and_deco_826, 01_tILESET_NEcro_and_deco_827, 01_tILESET_NEcro_and_deco_828, 01_tILESET_NEcro_and_deco_829, 01_tILESET_NEcro_and_deco_810, 01_tILESET_NEcro_and_deco_811, 01_tILESET_NEcro_and_deco_812, 01_tILESET_NEcro_and_deco_813, 01_tILESET_NEcro_and_deco_799, 01_tILESET_NEcro_and_deco_800, 01_tILESET_NEcro_and_deco_801, 01_tILESET_NEcro_and_deco_802
+  02 Terrain and water cells 100 order 1 examples CemEarth512_384_1x1, CemEarth576_384_1x1, CemEarth512_352_1x1, CemEarth576_352_1x1, CemEarth544_384_1x1, CemEarth544_352_1x1, CemEarth512_320_1x1, CemEarth576_320_1x1, CemEarth544_320_1x1
+  03 Paths and paving cells 16 order 2 examples CemPaving_1x1
+  04 Walls and buildings cells 230 order 0 examples 01_tILESET_NEcro_and_deco_850, 01_tILESET_NEcro_and_deco_851, 01_tILESET_NEcro_and_deco_853, 01_tILESET_NEcro_and_deco_834, 01_tILESET_NEcro_and_deco_836, 01_tILESET_NEcro_and_deco_837, 01_tILESET_NEcro_and_deco_818, 01_tILESET_NEcro_and_deco_820, 01_tILESET_NEcro_and_deco_821, 01_tILESET_NEcro_and_deco_789, 01_tILESET_NEcro_and_deco_792, 01_tILESET_NEcro_and_deco_854, 01_tILESET_NEcro_and_deco_852, 01_tILESET_NEcro_and_deco_838, 01_tILESET_NEcro_and_deco_784, 01_tILESET_NEcro_and_deco_783
+  05 Objects and planting cells 33 order 0 examples CemBush_1x1, CemStones_1x1, CemStump_1x1, CemFlame_1x1, CemBrokenGrave_1x1, CemGrave_1x1
+  06 Foreground cells 0 order 0 examples 
+  07 OffGrid cells 1 order 0 examples CemAltar_1x1
+ROOM Concepts\AbandonedFortress
+  01 Ground base cells 576 order -600 examples FortGrassA_1x1, FortGrassB_1x1
+  02 Terrain and water cells 54 order -570 examples FortEarth512_384_1x1, FortEarth576_384_1x1, FortEarth512_352_1x1, FortEarth576_352_1x1, FortEarth544_352_1x1, FortEarth544_384_1x1, FortEarth544_320_1x1, FortEarth576_320_1x1, FortEarth512_320_1x1
+  03 Paths and paving cells 0 order -550 examples 
+  04 Walls and buildings cells 292 order -30 examples FortMasonry_01_tILESET_NEcro_and_deco_850_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_851_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_853_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_834_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_836_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_837_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_818_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_820_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_821_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_789_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_792_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_854_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_854_fdd4b4fa, FortMasonry_01_tILESET_NEcro_and_deco_850_fdd4b4fa, FortMasonry_01_tILESET_NEcro_and_deco_838_71c9fb30, FortMasonry_01_tILESET_NEcro_and_deco_784_71c9fb30
+  05 Objects and planting cells 36 order -20 examples FortBush_1x1, 01_tILESET_NEcro_and_deco_274, 01_tILESET_NEcro_and_deco_275, 01_tILESET_NEcro_and_deco_214, 01_tILESET_NEcro_and_deco_215, FortStones_1x1, FortBrazier_1x1, FortBrokenColumn_1x1, 01_tILESET_NEcro_and_deco_277, FortCrate_1x1, 01_tILESET_NEcro_and_deco_216, 01_tILESET_NEcro_and_deco_276, FortColumn_1x1, FortRubble_1x1, CemBush_1x1
+  06 Foreground cells 0 order 210 examples 
+ROOM Concepts\AncientNecropolis
+  01 Ground base cells 576 order -600 examples NecGrassA_1x1, NecGrassB_1x1
+  02 Terrain and water cells 100 order -570 examples NecEarth512_384_1x1, NecEarth576_384_1x1, NecEarth512_352_1x1, NecEarth576_352_1x1, NecEarth544_384_1x1, NecEarth544_352_1x1, NecEarth512_320_1x1, NecEarth544_320_1x1, NecEarth576_320_1x1
+  03 Paths and paving cells 36 order -550 examples NecCourtBase_1x1
+  04 Walls and buildings cells 223 order -30 examples NecMasonry_01_tILESET_NEcro_and_deco_850_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_851_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_853_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_834_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_836_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_837_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_818_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_820_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_821_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_789_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_792_71c9fb30, NecMasonry_01_tILESET_NEcro_and_deco_854_71c9fb30, NecGate_1x1, NecMasonry_01_tILESET_NEcro_and_deco_854_fdd4b4fa, NecMasonry_01_tILESET_NEcro_and_deco_850_fdd4b4fa, NecMasonry_01_tILESET_NEcro_and_deco_838_71c9fb30
+  05 Objects and planting cells 42 order -20 examples NecBush_1x1, NecStones_1x1, NecBrokenGrave_1x1, NecGrave_1x1, NecFlame_1x1, NecAmberBrazier_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Ritual court paving cells 36 order -549 examples NecPaving_1x1
+  03 Ritual floor markings cells 1 order -548 examples NecSigil_1x1
+ROOM Concepts\CorruptedFields
+  Crystal cells 1 order -19 examples CfCrystal_1x1
+  01 Ground base cells 576 order -600 examples CfGrassA_1x1, CfGrassB_1x1
+  02 Terrain and soil cells 204 order -570 examples CfEarth512_384_1x1, CfEarth576_384_1x1, CfEarth512_352_1x1, CfEarth576_352_1x1, CfEarth544_384_1x1, CfEarth544_352_1x1, CfEarth512_320_1x1, CfEarth544_320_1x1, CfEarth576_320_1x1
+  03 Paths cells 0 order -550 examples 
+  04 Walls cells 202 order -30 examples CfMasonry_01_tILESET_NEcro_and_deco_850_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_851_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_853_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_834_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_836_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_837_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_818_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_820_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_821_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_789_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_792_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_857_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_779_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_841_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_782_71c9fb30, CfMasonry_01_tILESET_NEcro_and_deco_758_71c9fb30
+  05 Field objects cells 105 order -20 examples CfBush_1x1, 01_tILESET_NEcro_and_deco_139, 01_tILESET_NEcro_and_deco_463, 01_tILESET_NEcro_and_deco_277, CfFence_1x1, CfWheat_1x1, CfStubble_1x1, CfBadWheat_1x1, CfScarecrow_1x1, CfPlinth_1x1, 01_tILESET_NEcro_and_deco_140, 01_tILESET_NEcro_and_deco_138, 01_tILESET_NEcro_and_deco_217
+  06 Foreground cells 0 order 210 examples 
+  03 Blighted earth cells 84 order -555 examples CfSoil_1x1
+  03 Corruption cracks cells 12 order -545 examples CfCrackVertical_1x1, CfCrack_1x1
+ROOM Concepts\CursedSwamp
+  01 Ground base cells 576 order -600 examples SwGrassA_1x1, SwGrassB_1x1
+  02 Mud and islands cells 82 order -570 examples SwEarth512_384_1x1, SwEarth544_384_1x1, SwEarth576_384_1x1, SwEarth512_320_1x1, SwEarth544_352_1x1, SwEarth576_320_1x1, SwEarth544_320_1x1, SwEarth512_352_1x1
+  03 Paths cells 0 order -550 examples 
+  04 Walls cells 202 order -30 examples SwMasonry_01_tILESET_NEcro_and_deco_850_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_851_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_853_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_834_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_836_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_837_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_818_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_820_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_821_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_789_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_792_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_857_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_779_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_841_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_782_71c9fb30, SwMasonry_01_tILESET_NEcro_and_deco_758_71c9fb30
+  05 Swamp objects cells 35 order -20 examples SwBush_1x1, SwStones_1x1, SwReeds_1x1, SwGrass_1x1, SwStatue_1x1, SwDeadTree_1x1, SwRoots_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Water and banks cells 138 order -575 examples SwBank512_256_1x1, SwBank544_256_1x1, SwBank576_256_1x1, SwBank512_224_1x1, SwBank544_224_1x1, SwBank576_224_1x1, SwBank512_192_1x1, SwBank544_192_1x1, SwBank576_192_1x1
+  03 Water ripples cells 8 order -564 examples SwRipple_1x1
+  03 Lily pads cells 12 order -562 examples SwFlowerLily_1x1, SwLily_1x1
+ROOM Concepts\DefiledTemple
+  01 Ground base cells 576 order -600 examples DtGrassA_1x1, DtGrassB_1x1
+  02 Earth approach cells 38 order -570 examples DtEarth512_384_1x1, DtEarth576_384_1x1, DtEarth512_352_1x1, DtEarth576_352_1x1, DtEarth512_320_1x1, DtEarth576_320_1x1
+  03 Court base cells 56 order -550 examples DtCourtBase_1x1
+  04 Walls and gate cells 223 order -30 examples DtMasonry_01_tILESET_NEcro_and_deco_850_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_851_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_853_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_834_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_836_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_837_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_818_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_820_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_821_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_789_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_792_45cb0879, DtMasonry_01_tILESET_NEcro_and_deco_854_45cb0879, DtGate_1x1, DtMasonry_01_tILESET_NEcro_and_deco_854_489ecda8, DtMasonry_01_tILESET_NEcro_and_deco_850_489ecda8, DtMasonry_01_tILESET_NEcro_and_deco_838_45cb0879
+  05 Temple objects cells 32 order -20 examples DtBush_1x1, DtBrokenColumn_1x1, DtColumn_1x1, DtBanner_1x1, DtStones_1x1, DtBrazier_1x1, DtPillar_1x1, DtOffering_1x1, DtAmber_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Ritual court paving cells 56 order -549 examples DtPaving_1x1
+  03 Crimson ritual marking cells 1 order -548 examples DtSigil_1x1
+ROOM Concepts\DesecratedCemetery
+  01 Ground base cells 576 order -600 examples DcGrassA_1x1, DcGrassB_1x1
+  02 Earth and grave plots cells 130 order -570 examples DcEarth512_384_1x1, DcEarth576_384_1x1, DcEarth512_352_1x1, DcEarth576_352_1x1, DcEarth544_384_1x1, DcEarth544_352_1x1, DcEarth512_320_1x1, DcEarth576_320_1x1, DcEarth544_320_1x1
+  03 Altar foundation cells 4 order -550 examples DcPlinth_1x1
+  04 Walls and ruins cells 225 order -30 examples DcMasonry_01_tILESET_NEcro_and_deco_850_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_851_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_853_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_834_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_836_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_837_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_818_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_820_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_821_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_789_45cb0879, DcMasonry_01_tILESET_NEcro_and_deco_792_45cb0879, DcArch_1x1, DcMasonry_01_tILESET_NEcro_and_deco_854_45cb0879, DcGate_1x1, DcMasonry_01_tILESET_NEcro_and_deco_854_489ecda8, DcMasonry_01_tILESET_NEcro_and_deco_850_489ecda8
+  05 Cemetery objects cells 37 order -20 examples DcBush_1x1, DcBrokenColumn_1x1, DcStones_1x1, DcBrokenGrave_1x1, DcGrave_1x1, DcRoots_1x1, DcFlame_1x1, DcAltar_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Blighted earth cells 40 order -555 examples DcBlight_1x1
+  03 Corruption cracks cells 4 order -554 examples DcCrack_1x1
+  04 Dead trees behind ruins cells 4 order -31 examples DcDeadTree_1x1
+ROOM Concepts\InfectedFields
+  01 Ground base cells 576 order -600 examples IfGrassA_1x1, IfGrassB_1x1
+  02 Crop beds cells 116 order -570 examples IfEarth512_384_1x1, IfEarth544_384_1x1, IfEarth576_384_1x1, IfEarth512_352_1x1, IfEarth544_352_1x1, IfEarth576_352_1x1, IfEarth512_320_1x1, IfEarth544_320_1x1, IfEarth576_320_1x1
+  03 Paths cells 0 order -550 examples 
+  04 Walls cells 202 order -30 examples IfMasonry_01_tILESET_NEcro_and_deco_850_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_851_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_853_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_834_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_836_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_837_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_818_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_820_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_821_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_789_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_792_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_857_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_779_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_841_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_782_45cb0879, IfMasonry_01_tILESET_NEcro_and_deco_758_45cb0879
+  05 Crops and field objects cells 159 order -20 examples IfSickBush_1x1, 01_tILESET_NEcro_and_deco_464, 01_tILESET_NEcro_and_deco_465, 01_tILESET_NEcro_and_deco_466, IfFence_1x1, 01_tILESET_NEcro_and_deco_428, 01_tILESET_NEcro_and_deco_429, 01_tILESET_NEcro_and_deco_430, IfFungi_1x1, IfBadWheat_1x1, IfWheat_1x1, IfStubble_1x1, 01_tILESET_NEcro_and_deco_277, IfPumpkin_1x1, IfScarecrow_1x1, IfBush_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Corner blight cells 36 order -555 examples IfBlight_1x1
+  03 Corner cracks cells 4 order -554 examples IfCrack_1x1
+  Detail IfScarecrow 7 10 cells 1 order -19 examples IfScarecrow_1x1
+  Detail IfScarecrow 3 -1 cells 1 order -19 examples IfScarecrow_1x1
+  Detail IfBarrel 9 -5 cells 0 order -19 examples 
+  Detail IfBush -9 -8 cells 1 order -19 examples IfBush_1x1
+  Detail IfBush 8 10 cells 1 order -19 examples IfBush_1x1
+  Detail IfBush 8 -8 cells 0 order -19 examples 
+ROOM Concepts\OldQuarry
+  01 Ground base cells 576 order -600 examples OqGrassA_1x1, OqGrassB_1x1
+  02 Working yard earth cells 49 order -570 examples OqEarth512_384_1x1, OqEarth544_352_1x1, OqEarth576_384_1x1, OqEarth512_352_1x1, OqEarth576_352_1x1, OqEarth512_320_1x1, OqEarth576_320_1x1
+  03 Quarry bedrock cells 87 order -550 examples OqBedrock_1x1
+  04 Walls and retaining masonry cells 283 order -19 examples OqMasonry_01_tILESET_NEcro_and_deco_850_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_851_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_853_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_834_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_836_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_837_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_818_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_820_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_821_45cb0879, OqMasonry_01_tILESET_NEcro_and_deco_789_45cb0879, 01_tILESET_NEcro_and_deco_850, 01_tILESET_NEcro_and_deco_852, 01_tILESET_NEcro_and_deco_853, OqMasonry_01_tILESET_NEcro_and_deco_792_45cb0879, 01_tILESET_NEcro_and_deco_783, 01_tILESET_NEcro_and_deco_873
+  05 Boulders and quarry objects cells 57 order -20 examples OqTallRock_1x1, OqSplitRock_1x1, OqChips_1x1, OqCrate_1x1, OqRubble_1x1, OqBush_1x1, OqCutStone_1x1, OqOreRock_1x1, OqBarrel_1x1, OqSmallRock_1x1, OqColumn_1x1
+  06 Foreground cells 0 order 210 examples 
+  Detail OqBush -10 -6 cells 1 order -19 examples OqBush_1x1
+  Detail OqBush -8 -8 cells 1 order -19 examples OqBush_1x1
+  Detail OqBush 9 -8 cells 1 order -19 examples OqBush_1x1
+ROOM Concepts\OvergrownRuins
+  01 Ground base cells 576 order -600 examples OrGrassA_1x1, OrGrassB_1x1
+  02 Earth clearings cells 129 order -570 examples OrEarth512_384_1x1, OrEarth544_384_1x1, OrEarth576_384_1x1, OrEarth544_352_1x1, OrEarth512_352_1x1, OrEarth576_352_1x1, OrEarth512_320_1x1, OrEarth576_320_1x1, OrEarth544_320_1x1
+  03 Paths cells 0 order -550 examples 
+  04 Walls and arches cells 248 order -30 examples OrMasonry_01_tILESET_NEcro_and_deco_850_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_851_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_853_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_834_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_836_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_837_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_818_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_820_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_821_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_789_45cb0879, OrMasonry_01_tILESET_NEcro_and_deco_792_45cb0879, OrArch_1x1, OrPier_1x1, OrMasonry_01_tILESET_NEcro_and_deco_850_9f8b7095, OrMasonry_01_tILESET_NEcro_and_deco_854_9f8b7095, OrMasonry_01_tILESET_NEcro_and_deco_834_9f8b7095
+  05 Ruin objects and growth cells 55 order -20 examples OrBush_1x1, OrLowBush_1x1, OrWeeds_1x1, OrChips_1x1, OrRubble_1x1, OrBrokenColumn_1x1, OrFungi_1x1, OrStones_1x1, OrColumn_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Moss and forest floor cells 171 order -560 examples OrMoss_1x1, OrMossB_1x1
+  Detail OrBush -6 5 cells 1 order -19 examples OrBush_1x1
+  Detail OrBush 8 4 cells 1 order -19 examples OrBush_1x1
+  Detail OrBush -2 -6 cells 1 order -19 examples OrBush_1x1
+ROOM Concepts\RitualCircle
+  01 Ground base cells 576 order -600 examples RcGrassA_1x1, RcGrassB_1x1
+  02 Southern approach cells 14 order -570 examples RcEarth512_384_1x1, RcEarth576_384_1x1, RcEarth512_352_1x1, RcEarth576_352_1x1, RcEarth512_320_1x1, RcEarth576_320_1x1
+  03 Court base cells 82 order -550 examples RcCourtBase_1x1
+  04 Walls and corner ruins cells 250 order -30 examples RcMasonry_01_tILESET_NEcro_and_deco_850_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_851_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_853_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_834_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_836_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_837_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_818_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_820_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_821_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_789_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_792_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_854_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_854_489ecda8, RcMasonry_01_tILESET_NEcro_and_deco_850_489ecda8, RcMasonry_01_tILESET_NEcro_and_deco_838_45cb0879, RcMasonry_01_tILESET_NEcro_and_deco_784_45cb0879
+  05 Altar and ritual objects cells 22 order -20 examples RcBush_1x1, RcRubble_1x1, RcChips_1x1, RcBrazier_1x1, RcBanner_1x1, RcAltar_1x1, RcNorthBanner_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Ritual court paving cells 82 order -549 examples RcPaving_1x1
+  03 Crimson ritual circle cells 1 order -548 examples RcSigil_1x1
+  Detail RcPier -10 10 cells 2 order -29 examples RcPier_1x1, 01_tILESET_NEcro_and_deco_685
+  Detail RcPier 9 10 cells 2 order -29 examples RcPier_1x1, 01_tILESET_NEcro_and_deco_685
+  Detail RcPier -10 -5 cells 2 order -29 examples RcPier_1x1, 01_tILESET_NEcro_and_deco_685
+  Detail RcPier 9 -5 cells 2 order -29 examples RcPier_1x1, 01_tILESET_NEcro_and_deco_685
+ROOM Concepts\RuinedManor
+  01 Ground base cells 576 order -600 examples RmGrassA_1x1, RmGrassB_1x1
+  02 Garden paths cells 72 order -570 examples RmEarth512_384_1x1, RmEarth576_384_1x1, RmEarth512_352_1x1, RmEarth576_352_1x1, RmEarth544_384_1x1, RmEarth544_352_1x1, RmEarth512_320_1x1, RmEarth544_320_1x1, RmEarth576_320_1x1
+  03 Court base cells 26 order -550 examples RmCourtBase_1x1
+  04 Manor and perimeter cells 203 order -30 examples RmMasonry_01_tILESET_NEcro_and_deco_850_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_851_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_853_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_834_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_836_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_837_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_818_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_820_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_821_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_789_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_792_45cb0879, RmManor_1x1, RmMasonry_01_tILESET_NEcro_and_deco_857_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_779_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_841_45cb0879, RmMasonry_01_tILESET_NEcro_and_deco_782_45cb0879
+  05 Garden objects cells 66 order -20 examples RmBush_1x1, RmHedge_1x1, RmFlowers_1x1, RmTorch_1x1, RmBench_1x1, RmStatue_1x1, RmReeds_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Fountain court paving cells 26 order -549 examples RmPaving_1x1
+  03 Fountain basin cells 30 order -545 examples RmRim_1x1, RmWater_1x1
+  03 Water plants cells 4 order -544 examples RmFlowerLily_1x1, RmRipple_1x1, RmLily_1x1
+  03 Statue foundation cells 2 order -543 examples RmPlinth_1x1
+  03 Garden bed -9 3 cells 15 order -560 examples RmGardenFloor_1x1
+  03 Garden bed 5 3 cells 15 order -560 examples RmGardenFloor_1x1
+  03 Garden bed -9 -6 cells 15 order -560 examples RmGardenFloor_1x1
+  03 Garden bed 5 -6 cells 15 order -560 examples RmGardenFloor_1x1
+ROOM Concepts\SanctuaryRuins
+  01 Ground base cells 576 order -600 examples SrGrassA_1x1, SrGrassB_1x1
+  02 Sanctuary approach cells 34 order -570 examples SrEarth512_384_1x1, SrEarth576_384_1x1, SrEarth512_352_1x1, SrEarth576_352_1x1, SrEarth512_320_1x1, SrEarth576_320_1x1
+  03 Court base cells 30 order -550 examples SrCourtBase_1x1
+  04 Stone perimeter cells 202 order -30 examples SrMasonry_01_tILESET_NEcro_and_deco_850_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_851_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_853_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_834_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_836_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_837_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_818_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_820_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_821_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_789_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_792_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_857_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_779_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_841_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_782_45cb0879, SrMasonry_01_tILESET_NEcro_and_deco_758_45cb0879
+  05 Shrine and crystals cells 35 order -20 examples SrBush_1x1, SrReeds_1x1, SrRubble_1x1, SrBlueCrystal_1x1, SrColumn_1x1, SrPurpleCrystal_1x1, SrShrine_1x1
+  06 Foreground cells 0 order 210 examples 
+  03 Water and banks cells 121 order -565 examples SrBank512_256_1x1, SrBank544_256_1x1, SrBank576_256_1x1, SrBank512_224_1x1, SrBank544_224_1x1, SrBank576_224_1x1, SrBank512_192_1x1, SrBank544_192_1x1, SrBank576_192_1x1
+  03 Water plants cells 16 order -564 examples SrFlowerLily_1x1, SrRipple_1x1, SrLily_1x1
+  03 Sanctuary paving cells 30 order -549 examples SrPaving_1x1

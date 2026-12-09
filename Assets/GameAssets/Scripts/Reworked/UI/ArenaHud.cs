@@ -89,7 +89,7 @@ namespace LittleLich.Reworked
             HealthValue.text = ReworkedText.Format("ui.bar", hp.Health, hp.MaxHealth);
             ManaValue.text = ReworkedText.Format("ui.bar", hp.Mana, hp.MaxMana);
             Vitals.text = Session.Wallet.Coins.ToString();
-            Wave.text = Session.Training ? ReworkedText.Format("tutorial.room",Session.Tutorial.Room+1) : ReworkedText.Format("ui.wave", Session.Waves.Wave);
+            Wave.text = Session.Ritual?ReworkedText.Get("ritual.title"):Session.Training ? ReworkedText.Format("tutorial.room",Session.Tutorial.Room+1) : ReworkedText.Format("ui.wave", Session.Waves.Wave);
             if (lastSouls >= 0 && Session.Wallet.Coins > lastSouls)
                 Pulse(Vitals.transform, soulScale, ref soulTween);
             if (lastWave >= 0 && Session.Waves.Wave > lastWave)
@@ -97,10 +97,10 @@ namespace LittleLich.Reworked
             lastSouls = Session.Wallet.Coins;
             lastWave = Session.Waves.Wave;
             int enemies=Session.Waves.Alive;
-            if(Session.Training){enemies=0;foreach(var unit in Session.Units)if(unit&&unit.Team==Allegiance.Enemy&&unit.Vitals.Alive)enemies++;}
+            if(Session.Training||Session.Ritual){enemies=0;foreach(var unit in Session.Units)if(unit&&unit.Team==Allegiance.Enemy&&unit.Vitals.Alive)enemies++;}
             Enemies.text = ReworkedText.Format("ui.enemies", enemies);
             int roomPending=Session.Rooms&&Session.Rooms.Current.Environment?Session.Rooms.Current.Environment.RemainingReinforcements:0;
-            Incoming.text = ReworkedText.Format("ui.incoming", Session.Waves.Pending+roomPending);
+            Incoming.text = Session.Ritual?ReworkedText.Get(Session.Ritual.Boss||Session.Ritual.Completed?"ritual.noReinforcements":"ritual.endless"):ReworkedText.Format("ui.incoming", Session.Waves.Pending+roomPending);
             Weapon.text = ReworkedText.Name(equipment.Current);
             WeaponIcon.sprite = equipment.Current ? equipment.Current.Sprite : null;
             WeaponIcon.enabled = WeaponIcon.sprite;
@@ -121,6 +121,15 @@ namespace LittleLich.Reworked
             }
 
             bool defeated = Session.Phase == ArenaPhase.Defeated;
+            if(Session.Ritual)
+            {
+                foreach(var retry in new[]{PauseRestart,DefeatRestart})if(retry)
+                {
+                    var label=retry.GetComponentInChildren<TMP_Text>();var localized=label?label.GetComponent<LocalizedLabel>():null;if(localized)localized.enabled=false;
+                    if(label){label.text=ReworkedText.Get("ritual.retry")+" · "+Session.Balance.Ascension.EntrySouls;label.enableAutoSizing=true;}
+                    retry.interactable=!Session.Ritual.Completed&&PlayerProfile.Load().Souls>=Session.Balance.Ascension.EntrySouls;
+                }
+            }
             bool showDefeat = defeated && (!Session.Effects || !Session.Effects.PlayerDeathGhost);
             bool openingDefeat = showDefeat && !Defeat.activeSelf;
             Show(Defeat, showDefeat);

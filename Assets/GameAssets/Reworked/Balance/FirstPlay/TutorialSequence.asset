@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assets::LittleLich.Reworked.TutorialSequence
   Lessons:
   - Id: lesson-1
-    Room: {fileID: 720042188904447518, guid: c68d1395a6d5c1a4bbb23f6181818be8, type: 3}
+    Room: {fileID: 4392222464830066263, guid: 1a91be6778e1c0542a3f24861db8a822, type: 3}
     Goal: 0
     Enemies:
     - {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
@@ -22,7 +22,7 @@ MonoBehaviour:
     Zombies: 0
     Skeletons: 0
   - Id: lesson-2
-    Room: {fileID: 720042188904447518, guid: 31f53e36fab1d8c4bba0c77b08511e45, type: 3}
+    Room: {fileID: 4392222464830066263, guid: 1a91be6778e1c0542a3f24861db8a822, type: 3}
     Goal: 1
     Enemies:
     - {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
@@ -31,7 +31,7 @@ MonoBehaviour:
     Zombies: 0
     Skeletons: 0
   - Id: lesson-3
-    Room: {fileID: 720042188904447518, guid: a0cd73067e97130468a3faf6dca0d1b6, type: 3}
+    Room: {fileID: 4392222464830066263, guid: 1a91be6778e1c0542a3f24861db8a822, type: 3}
     Goal: 2
     Enemies:
     - {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
@@ -40,7 +40,7 @@ MonoBehaviour:
     Zombies: 1
     Skeletons: 0
   - Id: lesson-4
-    Room: {fileID: 720042188904447518, guid: 8e201ab75fac62e46a5dfb74478dfecd, type: 3}
+    Room: {fileID: 4392222464830066263, guid: 1a91be6778e1c0542a3f24861db8a822, type: 3}
     Goal: 3
     Enemies:
     - {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}
@@ -50,7 +50,7 @@ MonoBehaviour:
     Zombies: 1
     Skeletons: 0
   - Id: lesson-5
-    Room: {fileID: 720042188904447518, guid: 652b1f5e81aa07f4f97c6dc713b992a7, type: 3}
+    Room: {fileID: 4392222464830066263, guid: 1a91be6778e1c0542a3f24861db8a822, type: 3}
     Goal: 4
     Enemies:
     - {fileID: 11400000, guid: 60dd746528799d14e862cb3f1f356b59, type: 2}

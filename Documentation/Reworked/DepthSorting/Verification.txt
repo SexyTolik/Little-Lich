@@ -1,0 +1,234 @@
+PASS lab ready
+PASS cemetery uses opt-in sorting
+PASS player sorting group active
+PASS native Y sorting
+PASS individual tiles 04 Walls and buildings
+PASS individual tiles 05 Objects and planting
+PASS individual tiles 07 OffGrid
+Camera axis (0.00, 1.00, 0.00) mode CustomAxis
+PASS target tile CemGrave_1x1
+TARGET CemGrave_1x1 pivot (-4.50, 5.00, 0.00) tile centre (-4.50, 5.50, 0.00)
+Group World/0 at (-4.50, 5.20, 0.00) map World/0
+OVERLAP CemGrave_1x1 front=False: wrong 0/4494
+SILHOUETTE CemGrave_1x1 front=False: highlighted pixels 4494
+PASS silhouette only where hidden CemGrave_1x1 front=False
+Group World/0 at (-4.50, 4.80, 0.00) map World/0
+OVERLAP CemGrave_1x1 front=True: wrong 0/3780
+SILHOUETTE CemGrave_1x1 front=True: highlighted pixels 0
+PASS silhouette only where hidden CemGrave_1x1 front=True
+PASS target tile CemArch_1x1
+TARGET CemArch_1x1 pivot (-7.50, 8.00, 0.00) tile centre (-7.50, 8.50, 0.00)
+Group World/0 at (-8.15, 8.20, 0.00) map World/0
+OVERLAP CemArch_1x1 front=False: wrong 0/4119
+SILHOUETTE CemArch_1x1 front=False: highlighted pixels 4119
+PASS silhouette only where hidden CemArch_1x1 front=False
+Group World/0 at (-8.15, 7.80, 0.00) map World/0
+OVERLAP CemArch_1x1 front=True: wrong 0/3542
+SILHOUETTE CemArch_1x1 front=True: highlighted pixels 0
+PASS silhouette only where hidden CemArch_1x1 front=True
+PASS target tile CemAltar_1x1
+TARGET CemAltar_1x1 pivot (0.02, 1.00, 0.00) tile centre (0.02, 1.50, 0.00)
+Group World/0 at (0.02, 1.20, 0.00) map World/0
+OVERLAP CemAltar_1x1 front=False: wrong 0/4494
+SILHOUETTE CemAltar_1x1 front=False: highlighted pixels 4494
+PASS silhouette only where hidden CemAltar_1x1 front=False
+Group World/0 at (0.02, 0.80, 0.00) map World/0
+OVERLAP CemAltar_1x1 front=True: wrong 0/3780
+SILHOUETTE CemAltar_1x1 front=True: highlighted pixels 0
+PASS silhouette only where hidden CemAltar_1x1 front=True
+PASS target tile CemBush_1x1
+TARGET CemBush_1x1 pivot (-9.50, -9.00, 0.00) tile centre (-9.50, -8.50, 0.00)
+Group World/0 at (-9.50, -8.80, 0.00) map World/0
+OVERLAP CemBush_1x1 front=False: wrong 0/3423
+SILHOUETTE CemBush_1x1 front=False: highlighted pixels 3423
+PASS silhouette only where hidden CemBush_1x1 front=False
+Group World/0 at (-9.50, -9.20, 0.00) map World/0
+OVERLAP CemBush_1x1 front=True: wrong 0/3604
+SILHOUETTE CemBush_1x1 front=True: highlighted pixels 0
+PASS silhouette only where hidden CemBush_1x1 front=True
+Native overlap failures: 0
+PASS all native front/behind overlap cases
+PASS new unit sorted VillagerData
+PASS new unit sorted MinerData
+PASS new unit sorted ArcherData
+PASS new unit sorted KnightData
+PASS new unit sorted Brigadier
+PASS new unit sorted MageBlu
+PASS new unit sorted CoolArcher
+PASS new unit sorted MageRed
+PASS new unit sorted ZombieData
+PASS new unit sorted SceletonData
+PASS new unit sorted GhoulData
+PASS new unit sorted Boomer
+PASS new unit sorted CoolerSceleton
+PASS new unit sorted T700
+PASS weapon behind body when facing up
+PASS weapon in front when facing down
+PASS legacy room restored
+PASS legacy camera sorting restored
+PASS pooled cemetery sorting restored
+PASS grouped weapon up Apprentice
+PASS grouped weapon down Apprentice
+PASS grouped weapon up AncientScepter
+PASS grouped weapon down AncientScepter
+PASS grouped weapon up ArthurSword
+PASS grouped weapon down ArthurSword
+PASS grouped weapon up BloodDagger
+PASS grouped weapon down BloodDagger
+PASS grouped weapon up CrystalShard
+PASS grouped weapon down CrystalShard
+PASS grouped weapon up CursedWand
+PASS grouped weapon down CursedWand
+PASS grouped weapon up DeadGrimoire
+PASS grouped weapon down DeadGrimoire
+PASS grouped weapon up MageStaff
+PASS grouped weapon down MageStaff
+PASS grouped weapon up MetalStaff
+PASS grouped weapon down MetalStaff
+PASS grouped weapon up ObsidianStaff
+PASS grouped weapon down ObsidianStaff
+PASS grouped weapon up RuneSword
+PASS grouped weapon down RuneSword
+PASS grouped weapon up ScaryStaff
+PASS grouped weapon down ScaryStaff
+PASS grouped weapon up StoneSword
+PASS grouped weapon down StoneSword
+PASS dropped weapon stays on ground
+PASS shockwave stays below units
+PASS pooled VFX restores legacy layer outside cemetery
+PASS room uses depth sorting AbandonedCemetery
+PASS world tilemap settings AbandonedCemetery/04 Walls and buildings
+PASS world tilemap settings AbandonedCemetery/05 Objects and planting
+PASS world tilemap settings AbandonedCemetery/07 OffGrid
+PASS world tilemap settings AbandonedCemetery/Isolated CemGrave_1x1
+PASS world tilemap settings AbandonedCemetery/Isolated CemArch_1x1
+PASS world tilemap settings AbandonedCemetery/Isolated CemAltar_1x1
+PASS world tilemap settings AbandonedCemetery/Isolated CemBush_1x1
+PASS tall object available AbandonedCemetery
+ROOM OVERLAP AbandonedCemetery CemAltar_1x1 front=False: 0/4494 wrong pixels
+PASS front/behind tall object AbandonedCemetery front=False
+ROOM OVERLAP AbandonedCemetery CemAltar_1x1 front=True: 0/3780 wrong pixels
+PASS front/behind tall object AbandonedCemetery front=True
+PASS room uses depth sorting AbandonedFortress
+PASS world tilemap settings AbandonedFortress/04 Walls and buildings
+PASS world tilemap settings AbandonedFortress/05 Objects and planting
+PASS tall object available AbandonedFortress
+ROOM OVERLAP AbandonedFortress FortArch_1x1 front=False: 0/200 wrong pixels
+PASS front/behind tall object AbandonedFortress front=False
+ROOM OVERLAP AbandonedFortress FortArch_1x1 front=True: 0/455 wrong pixels
+PASS front/behind tall object AbandonedFortress front=True
+PASS room uses depth sorting AncientNecropolis
+PASS world tilemap settings AncientNecropolis/04 Walls and buildings
+PASS world tilemap settings AncientNecropolis/05 Objects and planting
+PASS tall object available AncientNecropolis
+ROOM OVERLAP AncientNecropolis NecGate_1x1 front=False: 0/4154 wrong pixels
+PASS front/behind tall object AncientNecropolis front=False
+ROOM OVERLAP AncientNecropolis NecGate_1x1 front=True: 0/2742 wrong pixels
+PASS front/behind tall object AncientNecropolis front=True
+PASS aura below characters AncientNecropolis
+PASS room uses depth sorting CorruptedFields
+PASS world tilemap settings CorruptedFields/Crystal
+PASS world tilemap settings CorruptedFields/04 Walls
+PASS world tilemap settings CorruptedFields/05 Field objects
+PASS tall object available CorruptedFields
+ROOM OVERLAP CorruptedFields CfScarecrow_1x1 front=False: 0/4220 wrong pixels
+PASS front/behind tall object CorruptedFields front=False
+ROOM OVERLAP CorruptedFields CfScarecrow_1x1 front=True: 0/3144 wrong pixels
+PASS front/behind tall object CorruptedFields front=True
+PASS hovering cloud above arena props
+PASS room uses depth sorting CursedSwamp
+PASS world tilemap settings CursedSwamp/04 Walls
+PASS world tilemap settings CursedSwamp/05 Swamp objects
+PASS tall object available CursedSwamp
+ROOM OVERLAP CursedSwamp SwDeadTree_1x1 front=False: 0/4033 wrong pixels
+PASS front/behind tall object CursedSwamp front=False
+ROOM OVERLAP CursedSwamp SwDeadTree_1x1 front=True: 0/3511 wrong pixels
+PASS front/behind tall object CursedSwamp front=True
+PASS room uses depth sorting DefiledTemple
+PASS world tilemap settings DefiledTemple/04 Walls and gate
+PASS world tilemap settings DefiledTemple/05 Temple objects
+PASS tall object available DefiledTemple
+ROOM OVERLAP DefiledTemple DtGate_1x1 front=False: 0/4154 wrong pixels
+PASS front/behind tall object DefiledTemple front=False
+ROOM OVERLAP DefiledTemple DtGate_1x1 front=True: 0/2742 wrong pixels
+PASS front/behind tall object DefiledTemple front=True
+PASS room uses depth sorting DesecratedCemetery
+PASS world tilemap settings DesecratedCemetery/04 Walls and ruins
+PASS world tilemap settings DesecratedCemetery/05 Cemetery objects
+PASS world tilemap settings DesecratedCemetery/04 Dead trees behind ruins
+PASS tall object available DesecratedCemetery
+ROOM OVERLAP DesecratedCemetery DcAltar_1x1 front=False: 0/4494 wrong pixels
+PASS front/behind tall object DesecratedCemetery front=False
+ROOM OVERLAP DesecratedCemetery DcAltar_1x1 front=True: 0/3780 wrong pixels
+PASS front/behind tall object DesecratedCemetery front=True
+PASS room uses depth sorting InfectedFields
+PASS world tilemap settings InfectedFields/04 Walls
+PASS world tilemap settings InfectedFields/05 Crops and field objects
+PASS world tilemap settings InfectedFields/Detail IfScarecrow 7 10
+PASS world tilemap settings InfectedFields/Detail IfScarecrow 3 -1
+PASS world tilemap settings InfectedFields/Detail IfBarrel 9 -5
+PASS world tilemap settings InfectedFields/Detail IfBush -9 -8
+PASS world tilemap settings InfectedFields/Detail IfBush 8 10
+PASS world tilemap settings InfectedFields/Detail IfBush 8 -8
+PASS tall object available InfectedFields
+ROOM OVERLAP InfectedFields IfScarecrow_1x1 front=False: 0/4220 wrong pixels
+PASS front/behind tall object InfectedFields front=False
+ROOM OVERLAP InfectedFields IfScarecrow_1x1 front=True: 0/3144 wrong pixels
+PASS front/behind tall object InfectedFields front=True
+PASS room uses depth sorting OldQuarry
+PASS world tilemap settings OldQuarry/04 Walls and retaining masonry
+PASS world tilemap settings OldQuarry/05 Boulders and quarry objects
+PASS world tilemap settings OldQuarry/Detail OqBush -10 -6
+PASS world tilemap settings OldQuarry/Detail OqBush -8 -8
+PASS world tilemap settings OldQuarry/Detail OqBush 9 -8
+PASS tall object available OldQuarry
+ROOM OVERLAP OldQuarry OqColumn_1x1 front=False: 0/4332 wrong pixels
+PASS front/behind tall object OldQuarry front=False
+ROOM OVERLAP OldQuarry OqColumn_1x1 front=True: 0/3686 wrong pixels
+PASS front/behind tall object OldQuarry front=True
+PASS room uses depth sorting OvergrownRuins
+PASS world tilemap settings OvergrownRuins/04 Walls and arches
+PASS world tilemap settings OvergrownRuins/05 Ruin objects and growth
+PASS world tilemap settings OvergrownRuins/Detail OrBush -6 5
+PASS world tilemap settings OvergrownRuins/Detail OrBush 8 4
+PASS world tilemap settings OvergrownRuins/Detail OrBush -2 -6
+PASS tall object available OvergrownRuins
+ROOM OVERLAP OvergrownRuins OrColumn_1x1 front=False: 0/4332 wrong pixels
+PASS front/behind tall object OvergrownRuins front=False
+ROOM OVERLAP OvergrownRuins OrColumn_1x1 front=True: 0/3686 wrong pixels
+PASS front/behind tall object OvergrownRuins front=True
+PASS room uses depth sorting RitualCircle
+PASS world tilemap settings RitualCircle/04 Walls and corner ruins
+PASS world tilemap settings RitualCircle/05 Altar and ritual objects
+PASS world tilemap settings RitualCircle/Detail RcPier -10 10
+PASS world tilemap settings RitualCircle/Detail RcPier 9 10
+PASS world tilemap settings RitualCircle/Detail RcPier -10 -5
+PASS world tilemap settings RitualCircle/Detail RcPier 9 -5
+PASS tall object available RitualCircle
+ROOM OVERLAP RitualCircle RcAltar_1x1 front=False: 0/4494 wrong pixels
+PASS front/behind tall object RitualCircle front=False
+ROOM OVERLAP RitualCircle RcAltar_1x1 front=True: 0/3780 wrong pixels
+PASS front/behind tall object RitualCircle front=True
+PASS aura below characters RitualCircle
+PASS room uses depth sorting RuinedManor
+PASS world tilemap settings RuinedManor/04 Manor and perimeter
+PASS world tilemap settings RuinedManor/05 Garden objects
+PASS tall object available RuinedManor
+ROOM OVERLAP RuinedManor RmManor_1x1 front=False: 0/4494 wrong pixels
+PASS front/behind tall object RuinedManor front=False
+ROOM OVERLAP RuinedManor RmManor_1x1 front=True: 0/3780 wrong pixels
+PASS front/behind tall object RuinedManor front=True
+PASS room uses depth sorting SanctuaryRuins
+PASS world tilemap settings SanctuaryRuins/04 Stone perimeter
+PASS world tilemap settings SanctuaryRuins/05 Shrine and crystals
+PASS tall object available SanctuaryRuins
+ROOM OVERLAP SanctuaryRuins SrShrine_1x1 front=False: 0/4494 wrong pixels
+PASS front/behind tall object SanctuaryRuins front=False
+ROOM OVERLAP SanctuaryRuins SrShrine_1x1 front=True: 0/3780 wrong pixels
+PASS front/behind tall object SanctuaryRuins front=True
+PASS aura below characters SanctuaryRuins
+PASS no new runtime errors
+SUCCESS: 174 checks
+Runtime errors: 0
+
+Profile unchanged after Play Mode: True

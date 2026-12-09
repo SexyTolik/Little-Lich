@@ -32,5 +32,7 @@ MonoBehaviour:
   CorruptionStartRadius: 1.5
   CorruptionGrowth: 0.18
   CorruptionMaxRadius: 8
+  CorruptionCloudSpeed: 2
+  CorruptionCloudDiameter: 4
   CorruptionDamagePerSecond: 3
   CorruptionWarningSeconds: 3

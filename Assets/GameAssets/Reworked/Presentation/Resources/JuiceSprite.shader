@@ -9,6 +9,7 @@ Shader "Little Lich/Juice Sprite"
         [PerRendererData] _AlphaTex ("External Alpha", 2D) = "white" {}
         [PerRendererData] _EnableExternalAlpha ("Enable External Alpha", Float) = 0
         [PerRendererData] _Reaction ("Axis, Stretch, Flash", Vector) = (1,0,0,0)
+        [PerRendererData] _HitFlash ("Damage flash", Color) = (0,0,0,0)
     }
     SubShader
     {
@@ -25,6 +26,7 @@ Shader "Little Lich/Juice Sprite"
             #pragma multi_compile _ ETC1_EXTERNAL_ALPHA
             #include "UnitySprites.cginc"
             float4 _Reaction;
+            fixed4 _HitFlash;
 
             v2f JuiceVert(appdata_t v)
             {
@@ -39,7 +41,8 @@ Shader "Little Lich/Juice Sprite"
             {
                 fixed4 color = SampleSpriteTexture(input.texcoord) * input.color;
                 fixed3 impactColor = saturate(color.rgb * 1.35 + fixed3(.34, .10, .06));
-                color.rgb = lerp(color.rgb, impactColor, _Reaction.w) * color.a;
+                color.rgb = lerp(color.rgb, impactColor, _Reaction.w);
+                color.rgb = lerp(color.rgb,_HitFlash.rgb,_HitFlash.a)*color.a;
                 return color;
             }
             ENDCG

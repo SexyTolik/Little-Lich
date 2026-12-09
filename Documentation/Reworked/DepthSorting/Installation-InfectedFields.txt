@@ -1,0 +1,16 @@
+01 Ground base: Ground / 0 / Individual
+02 Crop beds: Ground / 30 / Individual
+03 Paths: Ground / 50 / Individual
+04 Walls: World / 0 / Individual
+05 Crops and field objects: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Corner blight: Ground / 45 / Individual
+03 Corner cracks: Ground / 46 / Individual
+Detail IfScarecrow 7 10: World / 0 / Individual
+Detail IfScarecrow 3 -1: World / 0 / Individual
+Detail IfBarrel 9 -5: World / 0 / Individual
+Detail IfBush -9 -8: World / 0 / Individual
+Detail IfBush 8 10: World / 0 / Individual
+Detail IfBush 8 -8: World / 0 / Individual
+Tile composition hash unchanged: 00C77E03CA8D905CAFA958FF034EA64E4EEB07B1BD383D3952D7B379FF2B6503
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

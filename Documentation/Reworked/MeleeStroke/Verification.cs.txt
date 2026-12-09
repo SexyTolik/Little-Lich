@@ -1,0 +1,177 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class MeleeStrokeVerification
+    {
+        static MeleeStrokeVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/melee-stroke-verify.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(request);SessionState.SetBool("VerifyMeleeStroke",true);
+            var balance=AssetDatabase.LoadAssetAtPath<GameBalance>("Assets/GameAssets/Reworked/Balance/GameBalance.asset");
+            balance.Feedback.PlayerSlashSeconds=.12f;balance.Feedback.PlayerRangeOpacity=.8f;
+            EditorUtility.SetDirty(balance);AssetDatabase.SaveAssetIfDirty(balance);
+            SessionState.SetString("MeleeStrokeProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.LogEntries").GetMethod("Clear",BindingFlags.Public|BindingFlags.Static).Invoke(null,null);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("VerifyMeleeStroke",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary melee stroke verification").AddComponent<MeleeStrokeVerificationRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("VerifyMeleeStroke",false);
+                File.AppendAllText("Documentation/Reworked/MeleeStroke/Verification.txt","\nProfile unchanged after Play Mode: "+(SessionState.GetString("MeleeStrokeProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","")));
+            }
+        }
+    }
+    public sealed class MeleeStrokeVerificationRunner:MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool value,string message){checks++;if(!value)throw new Exception("FAILED: "+message);report.AppendLine("PASS "+message);}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        IEnumerator Start()
+        {
+            float captureBefore=Time.captureDeltaTime;Time.captureDeltaTime=1f/120;
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            Time.captureDeltaTime=captureBefore;
+            foreach(var shot in shots){File.WriteAllBytes("Documentation/Reworked/MeleeStroke/"+shot.Name+".png",shot.Image.EncodeToPNG());Destroy(shot.Image);}shots.Clear();
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/MeleeStroke/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+
+
+
+
+
+
+        GameTestLab lab;ArenaSession session;UnitActor player;
+        readonly List<(string Name,Texture2D Image)> shots=new();
+        PlayerMeleeTrail Trail()=>session.Effects.Root.GetComponentsInChildren<PlayerMeleeTrail>().Single();
+        Mesh Mesh(PlayerMeleeTrail trail)=>trail.GetComponent<MeshFilter>().sharedMesh;
+        void Shot(string name){shots.Add((name,ScreenCapture.CaptureScreenshotAsTexture()));}
+        void Validate(PlayerMeleeTrail trail,Vector2 origin,Vector2 facing,float range,float angle=180)
+        {
+            var mesh=Mesh(trail);Check(mesh.vertexCount>0,"visible painted stroke");
+            var positions=mesh.vertices;var colors=mesh.colors32;float maxRadius=0;var shades=new HashSet<Color32>();
+            for(int i=0;i<positions.Length;i+=4)
+            {
+                Vector2 point=trail.transform.TransformPoint((positions[i]+positions[i+2])*.5f);Vector2 delta=point-origin;
+                if(delta.magnitude>range+.0001f)throw new Exception("range overflow");
+                if(angle<360&&Vector2.Dot(facing,delta)<-.0001f)throw new Exception("rear half painted");
+                if(!session.Navigation.ClearShot(origin,point))throw new Exception("painted through wall");
+                maxRadius=Mathf.Max(maxRadius,delta.magnitude);shades.Add(colors[i]);
+            }
+            Check(maxRadius>range-.11f,"painted leading edge reaches attack radius");
+            Check(shades.Count>=4,"stroke has ink, shade, body and light");
+            Check(trail.GetComponent<MeshRenderer>().sortingLayerName==RoomVisualSorting.Feedback,"correct effect sorting");
+        }
+        IEnumerator Run()
+        {
+            for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"lab ready");session=lab.Session;player=session.Player;var original=session.Balance;
+            session.Balance=Instantiate(original);session.Feedback.ParticleAmount=0;session.Feedback.SoundVolume=0;session.Feedback.DamageNumbers=false;
+            session.Feedback.HeavyHitStopFrames=session.Feedback.FinisherHitStopFrames=0;
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;yield return null;
+            player.GetComponent<ArenaPlayerInput>().enabled=false;lab.SetFreezeAI(true);lab.GodMode=true;lab.InfiniteMana=true;
+            player.Vitals.UnlimitedMana=true;player.Body.simulated=false;player.transform.position=new Vector3(0,-6);player.Body.position=player.transform.position;Physics2D.SyncTransforms();
+            lab.GetComponent<GameTestLabHud>().SetVisible(false);yield return null;
+            var origin=(Vector2)player.transform.position;
+            var melee=lab.Weapons.Where(x=>x.Primary&&(x.Primary.Kind==WeaponAttackKind.Strike||x.Primary.Kind==WeaponAttackKind.Sweep||x.Primary.Kind==WeaponAttackKind.LifeStealThrust)).ToArray();
+            foreach(var staff in melee)
+            {
+                lab.Equip(staff);yield return null;yield return null;player.GetComponent<ArenaPlayerInput>().enabled=false;
+                for(int direction=0;direction<8;direction++)
+                {
+                    float radians=direction*Mathf.PI/4;Vector2 facing=new Vector2(Mathf.Cos(radians),Mathf.Sin(radians));player.Aim(facing);
+                    session.Effects.ClearRoom();lab.ResetCooldowns();var targets=new List<UnitActor>();
+                    foreach(var offset in new[]{facing*(staff.Primary.Range-.06f),facing*(staff.Primary.Range+.06f),-facing})
+                    {
+                        var enemy=session.Spawn(lab.Enemies[0],origin+offset,Allegiance.Enemy);enemy.GetComponent<UnitBrain>().enabled=false;enemy.Body.simulated=false;enemy.Vitals.Initialize(1000);targets.Add(enemy);
+                    }
+                    Physics2D.SyncTransforms();lab.Equipment.Melee();
+                    Check(targets[0].Vitals.Health<1000,"inside edge hit "+staff.name+" direction "+direction);
+                    Check(targets[1].Vitals.Health==1000&&targets[2].Vitals.Health==1000,"outside radius and rear safe "+staff.name+" direction "+direction);
+                    foreach(var enemy in targets){session.Unregister(enemy);Destroy(enemy.gameObject);}
+                    var trail=Trail();var poses=new HashSet<Mesh>();var shapes=new HashSet<string>();
+                    for(int tick=0;tick<32&&trail.gameObject.activeSelf;tick++)
+                    {
+                        yield return new WaitForEndOfFrame();if(!trail.gameObject.activeSelf)break;
+                        var mesh=Mesh(trail);if(!poses.Add(mesh))continue;
+                        if(staff==melee[0]&&direction==0)Shot("Slash-pose-"+(poses.Count-1));
+                        if(staff==melee[0]&&(direction==1||direction==2)&&poses.Count==2)Shot("Slash-direction-"+direction);
+                        if(staff.Primary.Kind==WeaponAttackKind.Sweep&&direction==0&&poses.Count==2)Shot("Sweep");
+                        Validate(trail,origin,facing,staff.Primary.Range);
+                        shapes.Add(string.Join("|",mesh.vertices.Select(x=>x.ToString("F4"))));
+                        report.AppendLine($"POSE {staff.name}, direction {direction}: {mesh.name}, {mesh.vertexCount/4} pixels");
+                    }
+                    Check(poses.Count==3&&shapes.Count==3,"three distinct animated poses "+staff.name+" direction "+direction);
+                    Check(!trail.gameObject.activeSelf,"stroke returns to pool");
+                    if(staff==melee[0]&&direction==0)Shot("Idle");
+                }
+            }
+            session.Effects.ClearRoom();player.Aim(Vector2.right);
+            foreach(float range in new[]{.75f,1.25f,2f,3.25f})
+            {
+                WeaponVfx.PlayerSlash(player,range,new Color(.6f,.4f,.9f));var trail=Trail();Validate(trail,origin,Vector2.right,range);
+                var position=trail.transform.position;var scale=trail.transform.localScale;
+                player.transform.position+=Vector3.right*.35f;player.Aim(Vector2.up);yield return new WaitForSeconds(.06f);
+                Check(trail.transform.position==position&&trail.transform.localScale==scale,"stroke stays at hit origin while player moves");
+                player.transform.position=origin;player.Body.position=origin;player.Aim(Vector2.right);yield return new WaitForSeconds(.14f);
+            }
+            WeaponVfx.PlayerSlash(player,2,Color.white);var paused=Trail();var first=Mesh(paused);var block=new MaterialPropertyBlock();paused.GetComponent<MeshRenderer>().GetPropertyBlock(block);float alpha=block.GetColor("_Color").a;
+            Time.timeScale=0;yield return new WaitForSecondsRealtime(.2f);paused.GetComponent<MeshRenderer>().GetPropertyBlock(block);
+            Check(paused.gameObject.activeSelf&&Mesh(paused)==first&&block.GetColor("_Color").a==alpha,"pause freezes pose and fade");Time.timeScale=1;yield return new WaitForSeconds(.16f);
+            WeaponVfx.PlayerSlash(player,2,Color.white);var reusable=Trail();var reusedFrames=new HashSet<int>();
+            while(reusable.gameObject.activeSelf){reusedFrames.Add(Mesh(reusable).GetInstanceID());yield return null;}
+            Check(reusedFrames.Count==3,"three cached mesh resources");
+            for(int i=0;i<10;i++)
+            {
+                WeaponVfx.PlayerSlash(player,2,Color.white);Check(Trail()==reusable,"pooled stroke reused "+i);
+                while(reusable.gameObject.activeSelf){Check(reusedFrames.Contains(Mesh(reusable).GetInstanceID()),"cached mesh reused");yield return null;}
+            }
+            session.Effects.ClearRoom();yield return null;
+            Check(!session.Effects.Root.GetComponentsInChildren<PlayerMeleeTrail>(true).Any(),"room cleanup removes cached and active strokes");
+            var saved=session.Navigation.Obstacles;var wall=new GameObject("Temporary stroke obstruction").AddComponent<BoxCollider2D>();wall.transform.position=origin+Vector2.right*.9f;wall.size=new Vector2(.1f,1.2f);Physics2D.SyncTransforms();session.Navigation.Obstacles=saved.Append(wall).ToArray();
+            WeaponVfx.PlayerSlash(player,2,Color.white);var clipped=Trail();var posesBehindWall=new HashSet<Mesh>();
+            while(clipped.gameObject.activeSelf)
+            {
+                yield return new WaitForEndOfFrame();if(!clipped.gameObject.activeSelf||!posesBehindWall.Add(Mesh(clipped)))continue;
+                bool visible=true;var points=Mesh(clipped).vertices;
+                for(int i=0;i<points.Length;i+=4){Vector2 p=clipped.transform.TransformPoint((points[i]+points[i+2])*.5f);visible&=session.Navigation.ClearShot(origin,p);}
+                Check(visible,"all painted pixels clipped by obstruction");
+                if(posesBehindWall.Count==2)Shot("Wall-clipping");
+            }
+            Check(posesBehindWall.Count==3,"all three poses respect obstruction");session.Navigation.Obstacles=saved;Destroy(wall.gameObject);session.Effects.ClearRoom();yield return null;
+            for(int room=0;room<lab.Rooms.Length;room++)
+            {
+                lab.SelectRoom(room);yield return null;yield return null;player.GetComponent<ArenaPlayerInput>().enabled=false;
+                WeaponVfx.PlayerSlash(player,2,Color.white);Check(Trail().gameObject.activeSelf,"stroke works after loading "+lab.Rooms[room].name);session.Effects.ClearRoom();yield return null;
+            }
+            var clone=session.Balance;session.Balance=original;Destroy(clone);lab.GetComponent<GameTestLabHud>().SetVisible(true);
+            Check(errors.Count==0,"no new runtime errors");
+        }
+    }
+}

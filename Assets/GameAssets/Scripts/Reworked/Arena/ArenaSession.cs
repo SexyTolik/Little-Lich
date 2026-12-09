@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 
 namespace LittleLich.Reworked
 {
-    public enum ArenaPhase { Loadout, Intermission, Spawning, Combat, Defeated }
+    public enum ArenaPhase { Loadout, Intermission, Spawning, Combat, Defeated, Ascended }
 
     [DefaultExecutionOrder(-100)]
     public sealed class ArenaSession : MonoBehaviour
@@ -23,12 +23,13 @@ namespace LittleLich.Reworked
         public Sprite ArrowSprite;
         public AudioClip Music;
         public bool IsWeaponLab;
+        public bool IsContentLab;
 
         public ArenaPhase Phase { get; private set; } = ArenaPhase.Loadout;
         public bool Paused { get; private set; }
         public bool TutorialReading { get; private set; }
-        public void SetTutorialReading(bool reading){if(TutorialReading==reading)return;TutorialReading=reading;ApplyTimeScale();}
-        public bool CanAct => !TutorialReading && Phase != ArenaPhase.Loadout && Phase != ArenaPhase.Defeated && !Paused && !InventoryModal && (!Shadow || !Shadow.IsModal);
+        public void SetTutorialReading(bool reading){reading&=!Training;if(TutorialReading==reading)return;TutorialReading=reading;ApplyTimeScale();}
+        public bool CanAct => !TutorialReading && Phase != ArenaPhase.Loadout && Phase != ArenaPhase.Defeated && Phase!=ArenaPhase.Ascended && !Paused && (Training||!InventoryModal) && (Training||!Shadow || !Shadow.IsModal);
         public int Kills { get; private set; }
         public int BankedSouls { get; private set; }
         public string Message { get; private set; }
@@ -46,6 +47,7 @@ namespace LittleLich.Reworked
         public ArenaShop Shadow { get; private set; }
         public RoomDirector Rooms { get; private set; }
         public TutorialDirector Tutorial { get; private set; }
+        public AscensionRitual Ritual { get; private set; }
         public bool Training => Tutorial && Tutorial.Active;
         public RunUpgrades Run { get; } = new RunUpgrades();
         public bool InventoryModal { get; set; }
@@ -75,14 +77,18 @@ namespace LittleLich.Reworked
             }
 
             var profile = PlayerProfile.Load();
-            bool training = Balance && !IsWeaponLab && Balance.Tutorial && (!profile.TutorialCompleted || RunLaunch.ReplayTutorial);
+            bool ritual=!IsContentLab&&!IsWeaponLab&&RunLaunch.ConsumeRitual();
+            bool training = !ritual&&Balance && !IsWeaponLab && !IsContentLab && Balance.Tutorial && (!profile.TutorialCompleted || RunLaunch.ReplayTutorial);
             if (!training) ApplyMetaUpgrades(profile);
+            if(!training&&profile.Ascended)ApplyAscensionModifiers();
             Player.Initialize(this, null, Allegiance.Player, PlayerProgression);
             if (Balance && Balance.MetaUpgrades && !training)
             {
                 Player.Vitals.ManaRegen += MetaBonus(profile, MetaStat.ManaRegen);
                 Player.Vitals.HealthRegen = MetaBonus(profile, MetaStat.HealthRegen);
             }
+            if(!training&&profile.Ascended)ApplyAscensionRegen();
+            if(!training&&profile.Ascended)Player.gameObject.AddComponent<AscensionGlow>();
             Summoning.Initialize(this);
             Waves.Initialize(this);
             Navigation.Initialize();
@@ -113,7 +119,8 @@ namespace LittleLich.Reworked
                     Tutorial=gameObject.AddComponent<TutorialDirector>();
                     Tutorial.Initialize(this,Balance.Tutorial,RunLaunch.ReplayTutorial);
                 }
-                else Waves.StartWave();
+                else if(ritual){Ritual=gameObject.AddComponent<AscensionRitual>();Ritual.Initialize(this);}
+                else if(!IsContentLab) Waves.StartWave();
             }
             Refresh();
         }
@@ -190,8 +197,7 @@ namespace LittleLich.Reworked
             if (unit.Team == Allegiance.Enemy)
             {
                 if(!Training)Kills++;
-                Wallet.Add(unit.SoulReward);
-                if (unit.SoulReward > 0) Effects.Soul(unit.transform.position);
+                if(!Ritual||Ritual.CanEarnSouls){Wallet.Add(unit.SoulReward);if (unit.SoulReward > 0) Effects.Soul(unit.transform.position);}
                 if(unit.LastDamageSource&&unit.LastDamageSource.Team==Allegiance.Minion&&Run.ManaOnKill>0)Player.Vitals.RestoreMana(Run.ManaOnKill);
                 if(!Training)PlayerProgression.AddExperience(1);
                 var rewarded = new HashSet<ProgressionState>();
@@ -218,10 +224,31 @@ namespace LittleLich.Reworked
             var upgrade = Balance.MetaUpgrades.Find(stat);
             return upgrade == null ? 0 : upgrade.Bonus(profile.UpgradeLevel(stat));
         }
+        void ApplyAscensionModifiers()
+        {
+            if(!Balance||!Balance.Ascension)return;
+            float m=Balance.Ascension.StatMultiplier;var stats=PlayerProgression.Modifiers;
+            stats.Damage*=m;stats.Health*=m;stats.Mana*=m;stats.Speed*=m;
+            CorpseRadiusBonus=(Balance.CorpseRange+CorpseRadiusBonus)*m-Balance.CorpseRange;
+        }
+        void ApplyAscensionRegen()
+        {
+            var b=Balance.Ascension;if(!b)return;
+            Player.Vitals.ManaRegen=Player.Vitals.ManaRegen*b.StatMultiplier+b.AddedManaRegen;
+            Player.Vitals.HealthRegen=Player.Vitals.HealthRegen*b.StatMultiplier+b.AddedHealthRegen;
+        }
+        public void GrantAscension()
+        {
+            var profile=PlayerProfile.Load();if(profile.Ascended)return;
+            profile.Ascended=true;profile.Save();
+            var before=UnityEngine.JsonUtility.FromJson<StatModifiers>(UnityEngine.JsonUtility.ToJson(PlayerProgression.Modifiers));
+            ApplyAscensionModifiers();Player.Vitals.ApplyModifiers(before,PlayerProgression.Modifiers);ApplyAscensionRegen();
+            if(!Player.GetComponent<AscensionGlow>())Player.gameObject.AddComponent<AscensionGlow>();
+        }
 
         void BankSouls()
         {
-            if (banked || !Balance || IsWeaponLab || Training) return;
+            if (banked || !Balance || IsWeaponLab || Training || (Ritual&&!Ritual.CanEarnSouls)) return;
             banked = true;
             BankedSouls = Wallet.Coins;
             var profile=PlayerProfile.Load();if(BankedSouls>0)profile.MetaHelpPending=!profile.MetaHelpSeen;profile.Deposit(BankedSouls);
@@ -257,7 +284,7 @@ namespace LittleLich.Reworked
 
         public void TogglePause()
         {
-            if (Phase == ArenaPhase.Defeated || Phase == ArenaPhase.Loadout || (Shadow && Shadow.IsModal)) return;
+            if (Phase == ArenaPhase.Defeated || Phase == ArenaPhase.Loadout || Phase==ArenaPhase.Ascended || (Ritual&&Ritual.Completed) || (Shadow && Shadow.IsModal)) return;
             Paused = !Paused;
             ApplyTimeScale();
             Refresh();
@@ -287,7 +314,7 @@ namespace LittleLich.Reworked
         internal void ApplyTimeScale()
         {
             bool impact = Time.frameCount < hitStopThroughFrame && Time.unscaledTime < hitStopUntil;
-            bool frozen = TutorialReading || Paused || InventoryModal || (Shadow && Shadow.IsModal) || impact;
+            bool frozen = TutorialReading || Paused || (!Training&&(InventoryModal || (Shadow && Shadow.IsModal))) || impact;
             if (frozen)
             {
                 if (Time.timeScale > 0) resumeScale = Time.timeScale;
@@ -316,7 +343,8 @@ namespace LittleLich.Reworked
         }
 
         public void Refresh() => Changed?.Invoke();
-        public void Restart() { if(Training){Tutorial.RestartLesson();return;}Time.timeScale = 1; SceneManager.LoadScene(gameObject.scene.name); }
+        public void Restart() { if(Training){Tutorial.RestartLesson();return;}if(Ritual){if(!RunLaunch.BeginRitual(Balance))Menu();return;}Time.timeScale = 1; SceneManager.LoadScene(gameObject.scene.name); }
+        public void FinishAscension(){BankSouls();Time.timeScale=1;SceneManager.LoadScene("ReworkedMenu");}
         public void Menu() { EndRun(); Time.timeScale = 1; SceneManager.LoadScene("ReworkedMenu"); }
         void OnDestroy() => Time.timeScale = 1;
     }

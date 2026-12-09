@@ -1,0 +1,5 @@
+Edit Mode visual authoring only
+Tiles=1012; missing sprites=0
+Native sprite density: 16 PPU; no stretching
+Existing gameplay components, aura references and collider positions retained; gameplay, Play Mode and player builds not run.
+Prefab GUID=637bf2148eac1a54792fd9a770e2c35b

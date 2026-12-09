@@ -22,7 +22,7 @@ namespace LittleLich.Reworked.Editor
         static void Inventory()
         {
             var lines=new List<string>();
-            foreach(var path in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/GameAssets/GFX/Sprites/Tiles"}).Select(AssetDatabase.GUIDToAssetPath))
+            foreach(var path in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/GameAssets/Reworked/GFX/Sprites/Tiles"}).Select(AssetDatabase.GUIDToAssetPath))
             {
                 var sprites=AssetDatabase.LoadAllAssetsAtPath(path).OfType<Sprite>().ToArray();
                 lines.Add(path+" sprites="+sprites.Length+" dims="+string.Join(",",sprites.GroupBy(s=>s.rect.size).Select(g=>g.Key+":"+g.Count())));
@@ -56,13 +56,13 @@ namespace LittleLich.Reworked.Editor
         static void Create()
         {
             if(EditorApplication.isPlaying)throw new InvalidOperationException("Exit Play Mode first");
-            Directory.CreateDirectory(Root+"/Tiles");Directory.CreateDirectory(Root+"/Sprites");AssetDatabase.Refresh();entries.Clear();hashes.Clear();
-            foreach(var path in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/GameAssets/GFX/Sprites/Tiles"}).Select(AssetDatabase.GUIDToAssetPath).OrderBy(p=>p))
+            Directory.CreateDirectory(Root+"/Tiles");Directory.CreateDirectory("Assets/GameAssets/Reworked/GFX/Sprites/Environment/ConceptSlices");AssetDatabase.Refresh();entries.Clear();hashes.Clear();
+            foreach(var path in AssetDatabase.FindAssets("t:Texture2D",new[]{"Assets/GameAssets/Reworked/GFX/Sprites/Tiles"}).Select(AssetDatabase.GUIDToAssetPath).OrderBy(p=>p))
             {
                 var texture=AssetDatabase.LoadAssetAtPath<Texture2D>(path);ReadPixels(texture);string group="Legacy_"+System.IO.Path.GetFileNameWithoutExtension(path);
                 foreach(var sprite in AssetDatabase.LoadAllAssetsAtPath(path).OfType<Sprite>().OrderByDescending(s=>s.rect.y).ThenBy(s=>s.rect.x))Add(sprite,group,sprite.name,Matrix4x4.identity);
             }
-            var concept=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/Reworked/Environment/RoomConceptAtlas.png");ReadPixels(concept);
+            var concept=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/Reworked/GFX/Sprites/Environment/RoomConceptAtlas.png");ReadPixels(concept);
             // Hand-defined object boundaries: this sheet is not a uniform tile grid.
             Row(concept,"Ground",18,80,"18:80 104:80 190:80 277:80 365:80 450:80 537:80 623:80 713:80 800:80 888:80 976:80 1065:80 1153:80",true);
             Row(concept,"Ground",106,84,"18:80 104:80 190:80 277:80 365:80 450:80 537:80 623:80 712:80 800:80 888:80 976:80 1064:62",true);
@@ -89,8 +89,8 @@ namespace LittleLich.Reworked.Editor
             Row(concept,"GroundDecals",971,63,"826:60 890:44 940:50 994:50 1044:66 1116:60 1177:49");Row(concept,"Lights",951,105,"1243:54 1302:40 1348:44 1393:40");
             foreach(var source in new[]{"RoomRelics.png","RoomNature.png"})
             {
-                var texture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/Reworked/Environment/"+source);ReadPixels(texture);
-                foreach(var path in AssetDatabase.FindAssets("t:Sprite",new[]{"Assets/GameAssets/Reworked/Environment/Sprites"}).Select(AssetDatabase.GUIDToAssetPath))
+                var texture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/Reworked/GFX/Sprites/Environment/"+source);ReadPixels(texture);
+                foreach(var path in AssetDatabase.FindAssets("t:Sprite",new[]{"Assets/GameAssets/Reworked/GFX/Sprites/Environment/Sprites"}).Select(AssetDatabase.GUIDToAssetPath))
                 {var s=AssetDatabase.LoadAssetAtPath<Sprite>(path);if(s&&s.texture==texture)Add(s,"AdditionalArt",s.name,Matrix4x4.Scale(Vector3.one*.5f));}
             }
             AssetDatabase.StartAssetEditing();
@@ -108,7 +108,7 @@ namespace LittleLich.Reworked.Editor
             {
                 var data=column.Split(':');int x=int.Parse(data[0]),w=int.Parse(data[1]),h=height,y=source.height-top-height;
                 if(terrain&&group=="Ground"){x+=6;y+=6;w-=12;h-=12;}
-                var rect=new Rect(x,y,w,h);string name=group+"_"+x+"_"+top;string path=Root+"/Sprites/"+name+".asset";
+                var rect=new Rect(x,y,w,h);string name=group+"_"+x+"_"+top;string path="Assets/GameAssets/Reworked/GFX/Sprites/Environment/ConceptSlices/"+name+".asset";
                 if(Fingerprint(rect)==null)continue;var sprite=AssetDatabase.LoadAssetAtPath<Sprite>(path);
                 if(!sprite){sprite=Sprite.Create(source,rect,new Vector2(.5f,terrain?.5f:0),64,0,SpriteMeshType.FullRect);sprite.name=name;AssetDatabase.CreateAsset(sprite,path);}
                 Matrix4x4 transform=terrain?Matrix4x4.Scale(new Vector3(1/sprite.bounds.size.x,1/sprite.bounds.size.y,1)):Matrix4x4.Translate(new Vector3(0,-.5f,0));
@@ -147,14 +147,7 @@ namespace LittleLich.Reworked.Editor
             File.WriteAllLines("Temp/unified-tileset-verification.txt",new[]{"SUCCESS","Tiles="+count,"Groups="+entries.Select(e=>e.Group).Distinct().Count(),"GridPalette subasset verified","Grid: Rectangle, manual cells (1,1,0)","All tiles have sprites; collision disabled for manual room design"});
             OpenPalette();
         }
-        [MenuItem("Little Lich/Tileset/Open unified palette")]
-        public static void OpenPalette()
-        {
-            var saved=AssetDatabase.LoadAssetAtPath<GameObject>(Root+"/Little Lich - All Environment.prefab");
-            if(!saved)throw new InvalidOperationException("Unified palette has not been created");
-            Selection.activeObject=saved;EditorGUIUtility.PingObject(saved);EditorApplication.ExecuteMenuItem("Window/2D/Tile Palette");
-            FindType("UnityEditor.Tilemaps.GridPaintingState")?.GetProperty("palette",System.Reflection.BindingFlags.Public|System.Reflection.BindingFlags.Static)?.SetValue(null,saved);
-        }
+        public static void OpenPalette() => VisualAssetMigration.OpenCurrentTerrainPalette();
         static void MakeAtlas()
         {
             string path=Root+"/AllEnvironment.spriteatlas";
@@ -168,7 +161,6 @@ namespace LittleLich.Reworked.Editor
             UnityEditor.U2D.SpriteAtlasUtility.PackAtlases(new[]{atlas},EditorUserBuildSettings.activeBuildTarget,false);
             File.AppendAllText("Temp/unified-tileset-verification.txt","\nPacked atlas sprite count="+atlas.spriteCount);
         }
-        [MenuItem("Little Lich/Tileset/Verify unified palette")]
         public static void Verify()
         {
             if(EditorApplication.isPlaying)throw new InvalidOperationException("Exit Play Mode first");

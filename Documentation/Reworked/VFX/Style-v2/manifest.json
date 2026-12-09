@@ -1,0 +1,206 @@
+[
+  {
+    "Name": "ConversionRune",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\ConversionRune.png",
+    "Width": 48,
+    "Height": 48,
+    "SourceBounds": [
+      47,
+      58,
+      227,
+      226
+    ]
+  },
+  {
+    "Name": "CursedOrb",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\CursedOrb.png",
+    "Width": 24,
+    "Height": 24,
+    "SourceBounds": [
+      337,
+      104,
+      210,
+      141
+    ]
+  },
+  {
+    "Name": "GoldenBird",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\GoldenBird.png",
+    "Width": 24,
+    "Height": 24,
+    "SourceBounds": [
+      631,
+      80,
+      216,
+      182
+    ]
+  },
+  {
+    "Name": "Healing",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\Healing.png",
+    "Width": 24,
+    "Height": 24,
+    "SourceBounds": [
+      956,
+      71,
+      152,
+      205
+    ]
+  },
+  {
+    "Name": "Impact",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\Impact.png",
+    "Width": 24,
+    "Height": 24,
+    "SourceBounds": [
+      1229,
+      97,
+      182,
+      170
+    ]
+  },
+  {
+    "Name": "MetalPipe",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\MetalPipe.png",
+    "Width": 24,
+    "Height": 12,
+    "SourceBounds": [
+      1499,
+      133,
+      234,
+      82
+    ]
+  },
+  {
+    "Name": "ObsidianBolt",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\ObsidianBolt.png",
+    "Width": 24,
+    "Height": 20,
+    "SourceBounds": [
+      41,
+      371,
+      233,
+      164
+    ]
+  },
+  {
+    "Name": "ObsidianSpike",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\ObsidianSpike.png",
+    "Width": 24,
+    "Height": 32,
+    "SourceBounds": [
+      348,
+      328,
+      196,
+      225
+    ]
+  },
+  {
+    "Name": "PoisonOrb",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\PoisonOrb.png",
+    "Width": 24,
+    "Height": 24,
+    "SourceBounds": [
+      623,
+      374,
+      222,
+      141
+    ]
+  },
+  {
+    "Name": "Scarab",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\Scarab.png",
+    "Width": 24,
+    "Height": 24,
+    "SourceBounds": [
+      918,
+      353,
+      226,
+      188
+    ]
+  },
+  {
+    "Name": "Shockwave",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\Shockwave.png",
+    "Width": 64,
+    "Height": 64,
+    "SourceBounds": [
+      1210,
+      346,
+      221,
+      201
+    ]
+  },
+  {
+    "Name": "Slash",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\Slash.png",
+    "Width": 32,
+    "Height": 32,
+    "SourceBounds": [
+      1521,
+      335,
+      212,
+      225
+    ]
+  },
+  {
+    "Name": "SpectralOrb",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Weapons\\SpectralOrb.png",
+    "Width": 24,
+    "Height": 24,
+    "SourceBounds": [
+      36,
+      660,
+      225,
+      149
+    ]
+  },
+  {
+    "Name": "EnemyArrow",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Enemies\\EnemyArrow.png",
+    "Width": 24,
+    "Height": 12,
+    "SourceBounds": [
+      337,
+      698,
+      237,
+      81
+    ]
+  },
+  {
+    "Name": "EnemyCharge",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Enemies\\EnemyCharge.png",
+    "Width": 16,
+    "Height": 24,
+    "SourceBounds": [
+      667,
+      624,
+      154,
+      224
+    ]
+  },
+  {
+    "Name": "EnemyClaw",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Enemies\\EnemyClaw.png",
+    "Width": 32,
+    "Height": 24,
+    "SourceBounds": [
+      907,
+      655,
+      221,
+      168
+    ]
+  },
+  {
+    "Name": "EnemyFireball",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\GFX\\Sprites\\VFX\\Enemies\\EnemyFireball.png",
+    "Width": 24,
+    "Height": 20,
+    "SourceBounds": [
+      1193,
+      655,
+      253,
+      160
+    ]
+  }
+]

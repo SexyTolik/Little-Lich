@@ -87,6 +87,7 @@ namespace LittleLich.Reworked
             {
                 castFocus.enabled = elapsed < windup;
                 castFocus.sortingOrder = actor.Graphics ? actor.Graphics.sortingOrder + 2 : 450;
+                if(actor.Graphics)castFocus.sortingLayerID=actor.Graphics.sortingLayerID;
                 castFocus.transform.position = transform.position + (Vector3)(facing * .4f);
                 castFocus.transform.right = facing;
                 float diameter = Mathf.Max(castFocus.sprite.bounds.size.x, castFocus.sprite.bounds.size.y);

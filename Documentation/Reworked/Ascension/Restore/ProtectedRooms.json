@@ -1,0 +1,54 @@
+[
+  {
+    "Hash": "BB5D3D320ADAE74088CBDB8075DAC3A37F284A60C1DDD1442531FCAD2E650E5A",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AbandonedCemetery.prefab"
+  },
+  {
+    "Hash": "E6CD5F9A27B74DBFBA51CB8BB0C087A5046A5738CE5E25CAD50BFBD34B1A101B",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AbandonedFortress.prefab"
+  },
+  {
+    "Hash": "AF961C6FAC3F6C725D2C42CC8AA7BFA0F3087A828608FCA3AEC6E74F59DA0666",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AncientNecropolis.prefab"
+  },
+  {
+    "Hash": "1EE282C17FDC48B00B0A6A4818545969B7691A23FCC092C323C9E808F790EC1D",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\CorruptedFields.prefab"
+  },
+  {
+    "Hash": "BCAA70279CEE4BDBD0428E03DC0CC855EF9F93633AA55B223BA2AEEBE3EDD3C4",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\CursedSwamp.prefab"
+  },
+  {
+    "Hash": "4DCE1885609D4E2412A6DBC749DAC24AD8A307B49CF51433745F1EEC2044A689",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\DefiledTemple.prefab"
+  },
+  {
+    "Hash": "C060C36672288D31102A04CAAAB00741193FF7E4DFAC46F2814E4691384673F9",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\DesecratedCemetery.prefab"
+  },
+  {
+    "Hash": "70E0BA23EED3724FF15CCC13198C47CE79381DDFC11E567111C3AF86386AF0B9",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\InfectedFields.prefab"
+  },
+  {
+    "Hash": "8CD53A5DA9FD1ECB031E627EE4DC13DF9ACB4DB3A5B04FFB7963E68F3F6C2D89",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\OldQuarry.prefab"
+  },
+  {
+    "Hash": "8870CC6B5793B2463612FE2237CEE0366BABE12670F7FCB1F4D544E43591D2D2",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\OvergrownRuins.prefab"
+  },
+  {
+    "Hash": "8E11B1B61371120F02090017E1A5EB946D21AAC7C49AAF6CA222CCA9EA6DD77D",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\RitualCircle.prefab"
+  },
+  {
+    "Hash": "EA8957E3A2B64ABBA078A450439B8F43B0FAB9BB9B3424F595618732437E64A6",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\RuinedManor.prefab"
+  },
+  {
+    "Hash": "32CF16656F39BFFEB7167A8C972E14245D9A1B7A9B476EA109C4EA3627C4BB21",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\SanctuaryRuins.prefab"
+  }
+]

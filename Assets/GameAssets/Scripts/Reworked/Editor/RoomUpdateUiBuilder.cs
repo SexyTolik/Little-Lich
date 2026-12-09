@@ -34,7 +34,7 @@ namespace LittleLich.Reworked.Editor
                 if (!menu.Upgrades)
                 {
                     var home = menu.Home.transform;
-                    var lich = AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/GFX/Sprites/Mobs/NPCSheet(0.09)-Sheet.png")
+                    var lich = AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/Reworked/GFX/Sprites/Characters/NPCSheet(0.09)-Sheet.png")
                         .OfType<Sprite>().First(sprite => sprite.name == "ggBlue_f1");
                     var portrait = Icon(home, "LichUpgradePortrait", null, new Vector2(-426, -88), new Vector2(110, 110));
                     portrait.sprite = lich;

@@ -1,0 +1,14 @@
+01 Ground base: Ground / 0 / Individual
+02 Southern approach: Ground / 30 / Individual
+03 Court base: Ground / 50 / Individual
+04 Walls and corner ruins: World / 0 / Individual
+05 Altar and ritual objects: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Ritual court paving: Ground / 51 / Individual
+03 Crimson ritual circle: Ground / 52 / Individual
+Detail RcPier -10 10: World / 0 / Individual
+Detail RcPier 9 10: World / 0 / Individual
+Detail RcPier -10 -5: World / 0 / Individual
+Detail RcPier 9 -5: World / 0 / Individual
+Tile composition hash unchanged: F76E49FC121AF6B15ED95C06E79F9CFF6028C7861F9E945865DECDB8893A8777
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

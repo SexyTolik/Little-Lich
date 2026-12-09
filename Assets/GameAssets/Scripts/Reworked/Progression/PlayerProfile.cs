@@ -12,6 +12,7 @@ namespace LittleLich.Reworked
         public const int CurrentVersion = 2;
         public int Version;
         public bool TutorialCompleted, MetaHelpSeen;
+        public bool Ascended;
         public bool MetaHelpPending;
         public int TutorialRoom;
         public int Souls;
@@ -21,12 +22,17 @@ namespace LittleLich.Reworked
         static readonly int StatCount = Enum.GetValues(typeof(MetaStat)).Length;
         public int[] UpgradeLevels = new int[StatCount];
         public static event Action ProgressReset;
+        static object sandboxOwner;
+        static PlayerProfile sandbox;
+        internal static void BeginSandbox(object owner,PlayerProfile profile){sandboxOwner=owner;sandbox=profile;}
+        internal static void EndSandbox(object owner){if(ReferenceEquals(owner,sandboxOwner)){sandboxOwner=null;sandbox=null;}}
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void ResetEvents() => ProgressReset = null;
+        static void ResetEvents(){ProgressReset=null;sandboxOwner=null;sandbox=null;}
 
         public static void ResetProgress()
         {
+            if(sandboxOwner!=null){sandbox=new PlayerProfile{Version=CurrentVersion,TutorialCompleted=true};ProgressReset?.Invoke();return;}
             PlayerPrefs.DeleteKey(Key);
             PlayerPrefs.Save();
             ProgressReset?.Invoke();
@@ -34,6 +40,7 @@ namespace LittleLich.Reworked
 
         public static PlayerProfile Load()
         {
+            if(sandboxOwner!=null)return sandbox;
             var json = PlayerPrefs.GetString(Key);
             var profile = string.IsNullOrEmpty(json) ? null : JsonUtility.FromJson<PlayerProfile>(json);
             profile ??= new PlayerProfile { Version = CurrentVersion };
@@ -69,6 +76,7 @@ namespace LittleLich.Reworked
         public void Save()
         {
             Version = CurrentVersion;
+            if(sandboxOwner!=null){sandbox=this;return;}
             PlayerPrefs.SetString(Key, JsonUtility.ToJson(this));
             PlayerPrefs.Save();
         }

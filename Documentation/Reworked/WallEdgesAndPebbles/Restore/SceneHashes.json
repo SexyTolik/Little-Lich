@@ -1,0 +1,42 @@
+[
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMapTemplate.unity",
+    "Hash": "28CEECA1BE162C95134E7A27EC715DB77DD8E524586E31CBF86BE449C99F4550"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\DebugScene.unity",
+    "Hash": "B38DBBDDE1B1BBBFF200ADD013DB4715D8A141DC0CD60F9DCA1F6AB6C32EC3DD"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\GlobalMap.unity",
+    "Hash": "89CBD219B30E28F386415260F926C40FD914F48D0AA3DCD44DEC345191BCDB22"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\InfinityArena.unity",
+    "Hash": "0AFD1EC2AE332B8D2F8154782D47E4AE79A9789371D839AC16CBECE946E165E7"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Menu.unity",
+    "Hash": "CCD89C077289826945852F830C0D34289461677A560DA5DB40BE54FA404F6A68"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\ReworkedArena.unity",
+    "Hash": "382C49D2E97FDE094789A80DBD6927306F917B39C47FC85F77ADC66603AF10D3"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\ReworkedMenu.unity",
+    "Hash": "CA973D7BB577D357F856E2193E83FF036A48A87B91C8576591A4A2D7F1A41065"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\TestBattleLevel.unity",
+    "Hash": "D8767BFCE098B810735AB73579959462774CBE0E04BD290B560DDE49E1CE8392"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Editor\\GameTestLab.unity",
+    "Hash": "2C61F51441753A9947A7807DE5EBA0C104355B741F4111C4CD97213492DCEF79"
+  },
+  {
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Editor\\WeaponLab.unity",
+    "Hash": "EE5F08AC1226ADD9938AC3273BE01F6127B7A5DB7D6E38DADA9DEE38978A38E7"
+  }
+]

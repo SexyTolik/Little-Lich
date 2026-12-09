@@ -1,0 +1,11 @@
+01 Ground base: Ground / 0 / Individual
+02 Working yard earth: Ground / 30 / Individual
+03 Quarry bedrock: Ground / 50 / Individual
+04 Walls and retaining masonry: World / 0 / Individual
+05 Boulders and quarry objects: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+Detail OqBush -10 -6: World / 0 / Individual
+Detail OqBush -8 -8: World / 0 / Individual
+Detail OqBush 9 -8: World / 0 / Individual
+Tile composition hash unchanged: 2BF47434391AA08D5D0D5119DF8AFAF5497E440A18355D03D02990400E31E09E
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

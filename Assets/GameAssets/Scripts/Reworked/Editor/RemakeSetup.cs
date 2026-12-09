@@ -134,7 +134,7 @@ namespace LittleLich.Reworked.Editor
         {
             var floor = grid.Find("Floor").GetComponent<Tilemap>();
             var masonry = grid.Find("Masonry").GetComponent<Tilemap>();
-            var sprites = AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/GFX/Sprites/Tiles/TileAndMore(0.7).png")
+            var sprites = AssetDatabase.LoadAllAssetsAtPath("Assets/GameAssets/Reworked/GFX/Sprites/Tiles/TileAndMore(0.7).png")
                 .OfType<Sprite>().Where(sprite => sprite.rect.width == 16 && sprite.rect.height == 16)
                 .ToDictionary(sprite => Vector2Int.RoundToInt(sprite.rect.position));
             var grassA = AssetDatabase.LoadAssetAtPath<TileBase>(Root + "/Units/DarkGrassA.asset");

@@ -1,0 +1,350 @@
+MAP 01 Ground base anchor (0.50, 0.50, 0.00) transform 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ order -600 mode Individual
+  35 x 01_tILESET_NEcro_and_deco_842 example (-12, -10, 0): sprite 01_tILESET_NEcro_and_deco_842 rect (x:960.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_843 example (-11, -10, 0): sprite 01_tILESET_NEcro_and_deco_843 rect (x:976.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_844 example (-10, -10, 0): sprite 01_tILESET_NEcro_and_deco_844 rect (x:992.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_845 example (-9, -10, 0): sprite 01_tILESET_NEcro_and_deco_845 rect (x:1008.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_826 example (-12, -9, 0): sprite 01_tILESET_NEcro_and_deco_826 rect (x:960.00, y:304.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_827 example (-11, -9, 0): sprite 01_tILESET_NEcro_and_deco_827 rect (x:976.00, y:304.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_828 example (-10, -9, 0): sprite 01_tILESET_NEcro_and_deco_828 rect (x:992.00, y:304.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_829 example (-9, -9, 0): sprite 01_tILESET_NEcro_and_deco_829 rect (x:1008.00, y:304.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_810 example (-12, -8, 0): sprite 01_tILESET_NEcro_and_deco_810 rect (x:960.00, y:320.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_811 example (-11, -8, 0): sprite 01_tILESET_NEcro_and_deco_811 rect (x:976.00, y:320.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_812 example (-10, -8, 0): sprite 01_tILESET_NEcro_and_deco_812 rect (x:992.00, y:320.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_813 example (-9, -8, 0): sprite 01_tILESET_NEcro_and_deco_813 rect (x:1008.00, y:320.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_799 example (-12, -7, 0): sprite 01_tILESET_NEcro_and_deco_799 rect (x:960.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_800 example (-11, -7, 0): sprite 01_tILESET_NEcro_and_deco_800 rect (x:976.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_801 example (-10, -7, 0): sprite 01_tILESET_NEcro_and_deco_801 rect (x:992.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  35 x 01_tILESET_NEcro_and_deco_802 example (-9, -7, 0): sprite 01_tILESET_NEcro_and_deco_802 rect (x:1008.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x CemGrassAlt_1x1 example (0, 5, 0): sprite CemGrassAlt rect (x:976.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x CemGrass_1x1 example (1, 5, 0): sprite CemGrass rect (x:976.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+MAP 02 Terrain and water anchor (0.50, 0.50, 0.00) transform 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ order -570 mode Individual
+  4 x CemEarth512_384_1x1 example (-1, -9, 0): sprite CemEarth512_384 rect (x:512.00, y:448.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  4 x CemEarth576_384_1x1 example (0, -9, 0): sprite CemEarth576_384 rect (x:576.00, y:448.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  14 x CemEarth512_352_1x1 example (-1, -8, 0): sprite CemEarth512_352 rect (x:512.00, y:480.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  14 x CemEarth576_352_1x1 example (0, -8, 0): sprite CemEarth576_352 rect (x:576.00, y:480.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x CemEarth544_384_1x1 example (-2, -2, 0): sprite CemEarth544_384 rect (x:544.00, y:448.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  52 x CemEarth544_352_1x1 example (-1, -2, 0): sprite CemEarth544_352 rect (x:544.00, y:480.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  4 x CemEarth512_320_1x1 example (-5, 3, 0): sprite CemEarth512_320 rect (x:512.00, y:512.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  4 x CemEarth576_320_1x1 example (4, 3, 0): sprite CemEarth576_320 rect (x:576.00, y:512.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x CemEarth544_320_1x1 example (-2, 6, 0): sprite CemEarth544_320 rect (x:544.00, y:512.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+MAP 03 Paths and paving anchor (0.50, 0.50, 0.00) transform 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ order -550 mode Individual
+  16 x CemPaving_1x1 example (-2, 0, 0): sprite CemPaving rect (x:1040.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+MAP 04 Walls and buildings anchor (0.50, 0.50, 0.00) transform 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ order -30 mode Individual
+  2 x 01_tILESET_NEcro_and_deco_850 example (-13, -12, 0): sprite 01_tILESET_NEcro_and_deco_850 rect (x:16.00, y:272.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  24 x 01_tILESET_NEcro_and_deco_851 example (-12, -12, 0): sprite 01_tILESET_NEcro_and_deco_851 rect (x:32.00, y:272.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x 01_tILESET_NEcro_and_deco_853 example (12, -12, 0): sprite 01_tILESET_NEcro_and_deco_853 rect (x:80.00, y:272.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x 01_tILESET_NEcro_and_deco_834 example (-13, -11, 0): sprite 01_tILESET_NEcro_and_deco_834 rect (x:16.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  26 x 01_tILESET_NEcro_and_deco_836 example (-12, -11, 0): sprite 01_tILESET_NEcro_and_deco_836 rect (x:64.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x 01_tILESET_NEcro_and_deco_837 example (12, -11, 0): sprite 01_tILESET_NEcro_and_deco_837 rect (x:80.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x 01_tILESET_NEcro_and_deco_818 example (-13, -10, 0): sprite 01_tILESET_NEcro_and_deco_818 rect (x:16.00, y:304.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  26 x 01_tILESET_NEcro_and_deco_820 example (-12, -10, 0): sprite 01_tILESET_NEcro_and_deco_820 rect (x:64.00, y:304.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x 01_tILESET_NEcro_and_deco_821 example (12, -10, 0): sprite 01_tILESET_NEcro_and_deco_821 rect (x:80.00, y:304.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  24 x 01_tILESET_NEcro_and_deco_789 example (-13, -9, 0): sprite 01_tILESET_NEcro_and_deco_789 rect (x:16.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  24 x 01_tILESET_NEcro_and_deco_792 example (12, -9, 0): sprite 01_tILESET_NEcro_and_deco_792 rect (x:80.00, y:336.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  3 x 01_tILESET_NEcro_and_deco_854 example (-9, -6, 0): sprite 01_tILESET_NEcro_and_deco_854 rect (x:112.00, y:272.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  3 x 01_tILESET_NEcro_and_deco_852 example (7, -6, 0): sprite 01_tILESET_NEcro_and_deco_852 rect (x:64.00, y:272.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x 01_tILESET_NEcro_and_deco_838 example (-9, -5, 0): sprite 01_tILESET_NEcro_and_deco_838 rect (x:112.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x 01_tILESET_NEcro_and_deco_784 example (-7, -5, 0): sprite 01_tILESET_NEcro_and_deco_784 rect (x:128.00, y:352.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x 01_tILESET_NEcro_and_deco_783 example (7, -5, 0): sprite 01_tILESET_NEcro_and_deco_783 rect (x:112.00, y:352.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x 01_tILESET_NEcro_and_deco_760 example (-9, -4, 0): sprite 01_tILESET_NEcro_and_deco_760 rect (x:64.00, y:368.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x 01_tILESET_NEcro_and_deco_763 example (-7, -4, 0): sprite 01_tILESET_NEcro_and_deco_763 rect (x:128.00, y:368.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x 01_tILESET_NEcro_and_deco_762 example (7, -4, 0): sprite 01_tILESET_NEcro_and_deco_762 rect (x:112.00, y:368.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x 01_tILESET_NEcro_and_deco_764 example (-10, -3, 0): sprite 01_tILESET_NEcro_and_deco_764 rect (x:160.00, y:368.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  2 x CemArch_1x1 example (-8, 8, 0): sprite CemArch rect (x:33.00, y:67.00, width:30.00, height:37.00) pivot (15.00, 0.00) bounds Center: (0.00, 1.16, 0.00), Extents: (0.94, 1.16, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  24 x 01_tILESET_NEcro_and_deco_857 example (-12, 14, 0): sprite 01_tILESET_NEcro_and_deco_857 rect (x:208.00, y:272.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x 01_tILESET_NEcro_and_deco_779 example (-13, 15, 0): sprite 01_tILESET_NEcro_and_deco_779 rect (x:16.00, y:352.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  24 x 01_tILESET_NEcro_and_deco_841 example (-12, 15, 0): sprite 01_tILESET_NEcro_and_deco_841 rect (x:208.00, y:288.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x 01_tILESET_NEcro_and_deco_782 example (12, 15, 0): sprite 01_tILESET_NEcro_and_deco_782 rect (x:80.00, y:352.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x 01_tILESET_NEcro_and_deco_758 example (-13, 16, 0): sprite 01_tILESET_NEcro_and_deco_758 rect (x:16.00, y:368.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  24 x 01_tILESET_NEcro_and_deco_825 example (-12, 16, 0): sprite 01_tILESET_NEcro_and_deco_825 rect (x:208.00, y:304.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  1 x 01_tILESET_NEcro_and_deco_761 example (12, 16, 0): sprite 01_tILESET_NEcro_and_deco_761 rect (x:80.00, y:368.00, width:16.00, height:16.00) pivot (8.00, 8.00) bounds Center: (0.00, 0.00, 0.00), Extents: (0.50, 0.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+MAP 05 Objects and planting anchor (0.50, 0.50, 0.00) transform 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ order -20 mode Individual
+  8 x CemBush_1x1 example (-10, -9, 0): sprite CemBush rect (x:33.00, y:10.00, width:30.00, height:19.00) pivot (15.00, 0.00) bounds Center: (0.00, 0.59, 0.00), Extents: (0.94, 0.59, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  6 x CemStones_1x1 example (-7, -7, 0): sprite CemStones rect (x:98.00, y:9.00, width:23.00, height:15.00) pivot (11.50, 0.00) bounds Center: (0.00, 0.47, 0.00), Extents: (0.72, 0.47, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  3 x CemStump_1x1 example (3, -7, 0): sprite CemStump rect (x:67.00, y:10.00, width:25.00, height:20.00) pivot (12.50, 0.00) bounds Center: (0.00, 0.63, 0.00), Extents: (0.78, 0.63, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  8 x CemFlame_1x1 example (-2, -4, 0): sprite CemFlame rect (x:8.00, y:9.00, width:17.00, height:28.00) pivot (8.50, 0.00) bounds Center: (0.00, 0.88, 0.00), Extents: (0.53, 0.88, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  4 x CemBrokenGrave_1x1 example (-3, -3, 0): sprite CemBrokenGrave rect (x:103.00, y:67.00, width:18.00, height:24.00) pivot (9.00, 0.00) bounds Center: (0.00, 0.75, 0.00), Extents: (0.56, 0.75, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+  4 x CemGrave_1x1 example (-5, 5, 0): sprite CemGrave rect (x:71.00, y:67.00, width:18.00, height:26.00) pivot (9.00, 0.00) bounds Center: (0.00, 0.81, 0.00), Extents: (0.56, 0.81, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+
+MAP 06 Foreground anchor (0.50, 0.50, 0.00) transform 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ order 210 mode Individual
+MAP 07 OffGrid anchor (0.50, 0.50, 0.00) transform 1.00000	0.00000	0.00000	0.52000
+0.00000	1.00000	0.00000	0.00000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+ order 0 mode Chunk
+  1 x CemAltar_1x1 example (-1, 1, 0): sprite CemAltar rect (x:4.00, y:67.00, width:25.00, height:48.00) pivot (12.50, 0.00) bounds Center: (0.00, 1.50, 0.00), Extents: (0.78, 1.50, 0.10) cellmatrix 1.00000	0.00000	0.00000	0.00000
+0.00000	1.00000	0.00000	-0.50000
+0.00000	0.00000	1.00000	0.00000
+0.00000	0.00000	0.00000	1.00000
+

@@ -11,6 +11,7 @@ namespace LittleLich.Reworked
         ArenaRoom activePrefab;
         public ArenaRoom Current { get; private set; }
         public RoomPortal Portal { get; private set; }
+        public RoomVisualSorting VisualSorting {get;private set;}
 
         public void Initialize(ArenaSession owner)
         {
@@ -29,7 +30,8 @@ namespace LittleLich.Reworked
 
         public void Cleared()
         {
-            ShowExit(true);
+            if(session.Ritual)return;
+            ShowExit(!session.IsContentLab);
         }
         public void ShowExit(bool rewards)
         {
@@ -77,7 +79,7 @@ namespace LittleLich.Reworked
                 pool[activePrefab].Push(Current);
             }
             var previous=activePrefab;
-            var rooms = session.Balance.Rooms;
+            var rooms = session.Balance.Rooms.Where(x=>x&&(!session.Balance.Ascension||x!=session.Balance.Ascension.Temple)).ToArray();
             var eligible=rooms.Where(x=>x&&(!x.Environment||x.Environment.Balance.FirstRoom<=session.Waves.Wave+1)).ToArray();
             if(eligible.Length==0)eligible=new[]{rooms.OrderBy(x=>x.Environment?x.Environment.Balance.FirstRoom:1).First()};
             var choices=eligible.Where(x=>x!=previous).ToArray();if(choices.Length==0)choices=eligible;
@@ -91,6 +93,11 @@ namespace LittleLich.Reworked
             }
             Current = available.Count > 0 ? available.Pop() : Instantiate(activePrefab, transform);
             Current.gameObject.SetActive(true);
+            VisualSorting=Current.GetComponent<RoomVisualSorting>();
+            var camera=Camera.main?Camera.main.GetComponent<ArenaCamera>():null;
+            if(camera)camera.SetDepthSorting(VisualSorting);
+            foreach(var unit in session.Units)if(unit&&unit.VisualSorting)unit.VisualSorting.SetActive(VisualSorting);
+            Portal.ConfigureSorting();
             if(Current.Environment)Current.Environment.Initialize(session);
             session.SpawnPoints = Current.EnemyEntries;
             session.Navigation.Obstacles = Current.Obstacles;
@@ -99,14 +106,20 @@ namespace LittleLich.Reworked
             session.Navigation.Initialize();
             Vector2 arrival = Current.Arrival.position;
             int index = 0;
+            var formation=new List<Vector2>();
             foreach (var unit in session.Units)
             {
                 if (!unit || !unit.Vitals.Alive || unit.Team == Allegiance.Enemy) continue;
                 unit.Move(Vector2.zero);
                 if (unit.TryGetComponent<UnitBrain>(out var brain)) brain.ResetForRoom();
                 unit.Body.linearVelocity = Vector2.zero;
-                unit.Body.position = arrival + (unit.Team == Allegiance.Player ? Vector2.zero :
-                    new Vector2((index++ % 3 - 1) * .65f, 1 + index / 3 * .6f));
+                var point=arrival;
+                if(unit.Team!=Allegiance.Player)
+                {
+                    var preferred=arrival+new Vector2((index++ % 3-1)*.65f,1+index/3*.6f);
+                    point=session.Navigation.FormationPosition(preferred,arrival,formation);formation.Add(point);
+                }
+                unit.Body.position = point;
                 unit.transform.position = unit.Body.position;
             }
             Physics2D.SyncTransforms();

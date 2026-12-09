@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -12,10 +13,9 @@ namespace LittleLich.Reworked
         public Button Retry,AcknowledgeButton;
         public Sprite MarkerSprite;
         public TutorialArrowView ArrowPrefab;
-        public bool PauseForNewInstruction=true;
-        public float PanelWidth=600,PanelHeight=76,TopMargin=16,DeathFeedbackSeconds=.75f;
+        [HideInInspector] public bool PauseForNewInstruction;
+        public float PanelWidth=600,PanelHeight=76,TopMargin=16;
         readonly List<TutorialArrowView> arrows=new List<TutorialArrowView>(4);
-        readonly HashSet<string> read=new HashSet<string>();
         ArenaSession session;
         ArenaHud hud;
         WeaponInventoryView inventory;
@@ -29,8 +29,9 @@ namespace LittleLich.Reworked
         {
             hud=GetComponentInParent<ArenaHud>();session=hud.Session;
             inventory=hud.GetComponentInChildren<WeaponInventoryView>(true);result=hud.GetComponentInChildren<RewardResultView>(true);
-            Retry.onClick.AddListener(()=>session.Tutorial?.RestartLesson());AcknowledgeButton.onClick.AddListener(Acknowledge);
-            JuiceButton.Bind(transform,JuiceAudio.On(session.gameObject));
+            PauseForNewInstruction=false;Acknowledge();
+            Retry.gameObject.SetActive(false);AcknowledgeButton.gameObject.SetActive(false);
+            foreach(var graphic in GetComponentsInChildren<Graphic>(true))graphic.raycastTarget=false;
         }
         public void Acknowledge(){if(session)session.SetTutorialReading(false);}
         void Update()
@@ -39,39 +40,35 @@ namespace LittleLich.Reworked
             arrowCount=0;
             var tutorial=session.Tutorial;
             bool active=session.Training&&!session.Paused&&session.Player.Vitals.Alive;
-            bool modal=session.InventoryModal||session.Shadow.IsModal;
-            Panel.SetActive(active&&!modal);
-            if(marker)marker.enabled=active&&!modal&&tutorial.Goal==TutorialGoal.MoveAndAttack&&!tutorial.HasMoved;
+            bool modal=session.Shadow.IsModal;
+            Panel.SetActive(active);
+            if(marker)marker.enabled=active&&tutorial.Goal==TutorialGoal.MoveAndAttack&&!tutorial.HasMoved;
             if(!active){Acknowledge();HideUnusedArrows();return;}
-            if(modal){Acknowledge();ModalArrows();HideUnusedArrows();return;}
-            if(revision!=tutorial.LessonRevision){revision=tutorial.LessonRevision;read.Clear();instruction=null;}
-            string previous=revision==tutorial.LessonRevision?instruction:null;
+            if(revision!=tutorial.LessonRevision){revision=tutorial.LessonRevision;instruction=null;}
             string next=tutorial.HintKey;
             if(next=="tutorial.switchWeapon"&&(!inventory||!inventory.IsOpen))next="tutorial.inventory";
             if(next=="tutorial.wheel"&&inventory&&inventory.IsOpen)next="tutorial.closeInventory";
-            instruction=PauseForNewInstruction&&!string.IsNullOrEmpty(previous)&&next!=previous&&Time.unscaledTime-tutorial.LastEnemyDeathAt<DeathFeedbackSeconds?previous:next;
-            if(read.Add(instruction)&&PauseForNewInstruction)session.SetTutorialReading(true);
+            if(modal)next=session.Shadow.State==ArenaShop.Stage.Result?"tutorial.claimReward":session.Shadow.State==ArenaShop.Stage.ChoosingSlot?"tutorial.rewardSlot":session.Shadow.State==ArenaShop.Stage.Spinning?"tutorial.waitReward":"tutorial.wheel";
+            instruction=next;
             bool touch=session.Player.GetComponent<ArenaPlayerInput>().UsingTouch;
             Hint.text=ReworkedText.Get(instruction+(touch?".touch":""));
             Title.gameObject.SetActive(false);
-            AcknowledgeButton.gameObject.SetActive(Reading);Retry.gameObject.SetActive(!Reading&&tutorial.NeedsRetry);
-            bool action=Reading||Retry.gameObject.activeSelf;
+            AcknowledgeButton.gameObject.SetActive(false);Retry.gameObject.SetActive(false);
             var rect=(RectTransform)Panel.transform;var root=(RectTransform)transform;
             float available=root.rect.width-(inventory&&inventory.IsOpen?442:0);
             float width=Mathf.Min(PanelWidth,available-32);
             rect.anchorMin=rect.anchorMax=new Vector2(.5f,1);rect.pivot=new Vector2(.5f,1);
             rect.sizeDelta=new Vector2(width,PanelHeight);
             rect.anchoredPosition=new Vector2((available-root.rect.width)*.5f,-(available<1240?154:TopMargin));
-            Hint.rectTransform.sizeDelta=new Vector2(width-(action?128:32),PanelHeight-14);
-            Hint.rectTransform.anchoredPosition=new Vector2(action?-46:0,-PanelHeight*.5f);
-            foreach(var button in new[]{AcknowledgeButton,Retry})((RectTransform)button.transform).anchoredPosition=new Vector2(width*.5f-58,-PanelHeight*.5f);
-            PointAtLesson(tutorial,touch);
+            Hint.rectTransform.sizeDelta=new Vector2(width-32,PanelHeight-14);
+            Hint.rectTransform.anchoredPosition=new Vector2(0,-PanelHeight*.5f);
+            if(modal)ModalArrows();else PointAtLesson(tutorial,touch);
             HideUnusedArrows();
         }
         TutorialArrowView NextArrow()
         {
             if(!ArrowPrefab)return null;
-            if(arrowCount==arrows.Count)arrows.Add(Instantiate(ArrowPrefab,transform));
+            if(arrowCount==arrows.Count){var arrow=Instantiate(ArrowPrefab,transform);arrow.InstructionPanel=(RectTransform)Panel.transform;foreach(var graphic in arrow.GetComponentsInChildren<Graphic>(true))graphic.raycastTarget=false;arrows.Add(arrow);}
             return arrows[arrowCount++];
         }
         void World(Transform target,float offset=.9f){if(target)NextArrow()?.World(target,Vector3.up*offset);}
@@ -79,7 +76,7 @@ namespace LittleLich.Reworked
         void Enemy(){UnitActor best=null;float distance=float.MaxValue;foreach(var u in session.Units)if(u&&u.Team==Allegiance.Enemy&&u.Vitals.Alive){float d=Vector2.Distance(u.transform.position,session.Player.transform.position);if(d<distance){best=u;distance=d;}}if(best)World(best.transform);}
         void Corpses()
         {
-            int shown=0;foreach(var u in session.Units)if(u&&u.Corpse){World(u.transform,.45f);if(++shown>=2)break;}
+            foreach(var u in session.Units.Where(x=>x&&x.Corpse).OrderBy(x=>(x.transform.position-session.Player.transform.position).sqrMagnitude).Take(2))World(u.transform,.45f);
         }
         void ModalArrows()
         {
@@ -114,8 +111,10 @@ namespace LittleLich.Reworked
                     if(inventory)for(int i=0;i<equipment.Slots.Length;i++)if(i!=equipment.EquippedSlot&&equipment.Slots[i]){Ui(inventory.Slots[i]);break;}break;
                 case "tutorial.closeInventory":if(inventory)Ui(inventory.Close);break;
                 case "tutorial.wheel":Ui(hud.Wheel.Spin);break;
-                case "tutorial.portal":World(session.Rooms.Portal.transform,2.8f);if(touch)Ui(hud.Interact);break;
-                case "tutorial.retryNeeded":Ui(Retry);break;
+                case "tutorial.portal":
+                    if(session.Rooms.Current.GetComponent<TutorialCrypt>())World(session.Rooms.Current.PortalPoint,1);
+                    else {World(session.Rooms.Portal.transform,2.8f);if(touch)Ui(hud.Interact);}break;
+                case "tutorial.retryNeeded":Enemy();break;
             }
         }
         void HideUnusedArrows(){for(int i=arrowCount;i<arrows.Count;i++)if(arrows[i])arrows[i].gameObject.SetActive(false);}

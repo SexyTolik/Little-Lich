@@ -19,6 +19,7 @@ namespace LittleLich.Reworked
             var go = marker.gameObject;
             go.transform.localScale = Vector3.one * (Mathf.Max(.1f, attack.Radius) / glyphRadius);
             go.transform.SetParent(owner.Session.Effects.Root, true);
+            RoomVisualSorting.Assign(marker,owner.Session,RoomVisualSorting.GroundDetails);
             var rune = go.AddComponent<ConversionRune>();
             rune.source = owner;
             rune.expires = Time.time + Mathf.Max(.1f, attack.Duration);

@@ -1,0 +1,286 @@
+[
+  {
+    "Hash": "BB5D3D320ADAE74088CBDB8075DAC3A37F284A60C1DDD1442531FCAD2E650E5A",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AbandonedCemetery.prefab"
+  },
+  {
+    "Hash": "E6CD5F9A27B74DBFBA51CB8BB0C087A5046A5738CE5E25CAD50BFBD34B1A101B",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AbandonedFortress.prefab"
+  },
+  {
+    "Hash": "AF961C6FAC3F6C725D2C42CC8AA7BFA0F3087A828608FCA3AEC6E74F59DA0666",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\AncientNecropolis.prefab"
+  },
+  {
+    "Hash": "1EE282C17FDC48B00B0A6A4818545969B7691A23FCC092C323C9E808F790EC1D",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\CorruptedFields.prefab"
+  },
+  {
+    "Hash": "BCAA70279CEE4BDBD0428E03DC0CC855EF9F93633AA55B223BA2AEEBE3EDD3C4",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\CursedSwamp.prefab"
+  },
+  {
+    "Hash": "60EA343CEAD620CF70F5D3EFAA777AF8E78CC94D0B4590D91EFE451CEC2CDE75",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\DefiledTemple.prefab"
+  },
+  {
+    "Hash": "C060C36672288D31102A04CAAAB00741193FF7E4DFAC46F2814E4691384673F9",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\DesecratedCemetery.prefab"
+  },
+  {
+    "Hash": "70E0BA23EED3724FF15CCC13198C47CE79381DDFC11E567111C3AF86386AF0B9",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\InfectedFields.prefab"
+  },
+  {
+    "Hash": "8CD53A5DA9FD1ECB031E627EE4DC13DF9ACB4DB3A5B04FFB7963E68F3F6C2D89",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\OldQuarry.prefab"
+  },
+  {
+    "Hash": "8870CC6B5793B2463612FE2237CEE0366BABE12670F7FCB1F4D544E43591D2D2",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\OvergrownRuins.prefab"
+  },
+  {
+    "Hash": "8E11B1B61371120F02090017E1A5EB946D21AAC7C49AAF6CA222CCA9EA6DD77D",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\RitualCircle.prefab"
+  },
+  {
+    "Hash": "EA8957E3A2B64ABBA078A450439B8F43B0FAB9BB9B3424F595618732437E64A6",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\RuinedManor.prefab"
+  },
+  {
+    "Hash": "32CF16656F39BFFEB7167A8C972E14245D9A1B7A9B476EA109C4EA3627C4BB21",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Rooms\\Concepts\\SanctuaryRuins.prefab"
+  },
+  {
+    "Hash": "28CEECA1BE162C95134E7A27EC715DB77DD8E524586E31CBF86BE449C99F4550",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMapTemplate.unity"
+  },
+  {
+    "Hash": "B38DBBDDE1B1BBBFF200ADD013DB4715D8A141DC0CD60F9DCA1F6AB6C32EC3DD",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\DebugScene.unity"
+  },
+  {
+    "Hash": "89CBD219B30E28F386415260F926C40FD914F48D0AA3DCD44DEC345191BCDB22",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\GlobalMap.unity"
+  },
+  {
+    "Hash": "0AFD1EC2AE332B8D2F8154782D47E4AE79A9789371D839AC16CBECE946E165E7",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\InfinityArena.unity"
+  },
+  {
+    "Hash": "CCD89C077289826945852F830C0D34289461677A560DA5DB40BE54FA404F6A68",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Menu.unity"
+  },
+  {
+    "Hash": "382C49D2E97FDE094789A80DBD6927306F917B39C47FC85F77ADC66603AF10D3",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\ReworkedArena.unity"
+  },
+  {
+    "Hash": "CA973D7BB577D357F856E2193E83FF036A48A87B91C8576591A4A2D7F1A41065",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\ReworkedMenu.unity"
+  },
+  {
+    "Hash": "D8767BFCE098B810735AB73579959462774CBE0E04BD290B560DDE49E1CE8392",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\TestBattleLevel.unity"
+  },
+  {
+    "Hash": "7793BE073346B161DF118D0DCC539D9EBB47D2F1D5BB81F68D00B6FEFDE8A786",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMaps\\Castle.unity"
+  },
+  {
+    "Hash": "A7A92408F8A62399E5C24B661C369E3927E20F6DF88DA170EB1BBF511C595FBB",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMaps\\Fort0.unity"
+  },
+  {
+    "Hash": "28CEECA1BE162C95134E7A27EC715DB77DD8E524586E31CBF86BE449C99F4550",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMaps\\Fort1.unity"
+  },
+  {
+    "Hash": "B00121B848DC654CB1E7D31D8354E18A9590637149E397DFADA701DE4BA14B1D",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMaps\\Village0.unity"
+  },
+  {
+    "Hash": "28CEECA1BE162C95134E7A27EC715DB77DD8E524586E31CBF86BE449C99F4550",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMaps\\Village1.unity"
+  },
+  {
+    "Hash": "28CEECA1BE162C95134E7A27EC715DB77DD8E524586E31CBF86BE449C99F4550",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\BattleMaps\\Village2.unity"
+  },
+  {
+    "Hash": "2C61F51441753A9947A7807DE5EBA0C104355B741F4111C4CD97213492DCEF79",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Editor\\GameTestLab.unity"
+  },
+  {
+    "Hash": "EE5F08AC1226ADD9938AC3273BE01F6127B7A5DB7D6E38DADA9DEE38978A38E7",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\Scenes\\Editor\\WeaponLab.unity"
+  },
+  {
+    "Hash": "3E2EA47749DC907EBD8F0453F180E2A981A6CB528CB194F378850541AF988868",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Apprentice.asset"
+  },
+  {
+    "Hash": "0A1E699CBDA761D7E7F3E4E100C2FA9509D560FB99DADCAB4AF1AA7C0D8E0615",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\DeathBall.asset"
+  },
+  {
+    "Hash": "9F54BE654C61D16AF4DCBA5033A3BDAB048EF1639B531CE617F39DE514C60E2E",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\GreaterDeathBall.asset"
+  },
+  {
+    "Hash": "7516A0687C19FEF48DF7562DD49B99237FEB26625AB4A15C4EE5EA4B7EB3BBCF",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Ossuary.asset"
+  },
+  {
+    "Hash": "AD04422FD0EC15863906E1F4D351F91AB787CD6BA17F9FF0A9AFBA6EC5A960A8",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\SwiftDeathBall.asset"
+  },
+  {
+    "Hash": "55AC96AE2C70DD2094C80457ADD4B62BD516DAEABD86967EA98F466C96A82126",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Whisper.asset"
+  },
+  {
+    "Hash": "A1A815C6BFF21D3E55745E0513F099838249F9EFB3745AF7FB6FF4144B502FFC",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\AncientScepter.asset"
+  },
+  {
+    "Hash": "37F1DF79EDAD0FB5DAA4493417D5538372B9FAC8FD7E370206A066E1564D58EB",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\ArthurSword.asset"
+  },
+  {
+    "Hash": "3E60774B448160C3DBCB00288378B1DE621D031AEBFF401E7A515A89F49F868B",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\BloodDagger.asset"
+  },
+  {
+    "Hash": "D4E6628BDC80A8101C608EB9E5F6F0BD695F3F21D53E62F2E4C7756628D9725D",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\CrystalShard.asset"
+  },
+  {
+    "Hash": "9C05F9EAC9AF16C66216CA4BDEEE32CF8EBB9C88AA3994BBFE9649758595DE18",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\CursedWand.asset"
+  },
+  {
+    "Hash": "0B1DCDF31D7D550513675884A1A220D6D6E2CD0A5E7B5E5702DFDF23BA88622C",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\DeadGrimoire.asset"
+  },
+  {
+    "Hash": "53C0276545D2ACE21672C18866CA6F9109292A051AEAD26CC86F688F7E884223",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\MageStaff.asset"
+  },
+  {
+    "Hash": "9A5AB4853FC9BAA2A7A67F48A86F36A452FA070FB7AC3287B28C738F342D44A2",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\MetalStaff.asset"
+  },
+  {
+    "Hash": "A87520D85F1BEA0CC84433900D169DE413E0C153B28812C06C067ADF9746CDBC",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\ObsidianStaff.asset"
+  },
+  {
+    "Hash": "AEEB42F2F59E119A0815D116F8D7D2ED7A759EC3BF639A1B4D49EDC98CC901CB",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\RuneSword.asset"
+  },
+  {
+    "Hash": "4EA21E0691B49E64B5D644BFFB20A60F5D409789A9EE3AD988BEBC8DB8C8A9ED",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\ScaryStaff.asset"
+  },
+  {
+    "Hash": "281A49A609F3BD76BE96FC024B11172B32D3271C6F1786BCC316858BA0BCACFF",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\StoneSword.asset"
+  },
+  {
+    "Hash": "B1988623711558242B3EF896E627E2455ED977CDEA5B637CE344580B92728705",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\ArmyHeal.asset"
+  },
+  {
+    "Hash": "C38FD9E566CF7E40C4A9D0C39607539B5AD8D836D2ADC2944AF8936A71AB3D4C",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\ArthurOrbit.asset"
+  },
+  {
+    "Hash": "E5C8A4A738FCC6FE46E04401BB604E2D01B1680826FB4979D297E84CF3CC1FD2",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\ArthurStrike.asset"
+  },
+  {
+    "Hash": "BF9090121F1A6B2EFAA6D6E0A7A7FC6C6059D5DB9BCE64B42228992AD87C3E9B",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\BloodSweep.asset"
+  },
+  {
+    "Hash": "1BDDE55D68565420DA6DE4DE7D46F3D4C137D6329A5D7588C5960D332CCB0351",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\BloodThrust.asset"
+  },
+  {
+    "Hash": "51EE0865BECC9A0E5DF7E96164345EE28C019288467BB03D66434391B51833F8",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\CrystalLightning.asset"
+  },
+  {
+    "Hash": "B22FDA97B8E72CEFFF7047F374D69B515F279282B5E9D364ADE3638C938D289D",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\CrystalStrike.asset"
+  },
+  {
+    "Hash": "97A54EBB011BA3C7B16DA38C9E3305BFA3CF9AAD277B377E8C03A070D85FB1FD",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\CursedBall.asset"
+  },
+  {
+    "Hash": "3FDBD8A9E2F2642243BC01622AF1F4133999B330E2C1B9D244B1DEF4849BF624",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\GoldenBird.asset"
+  },
+  {
+    "Hash": "7AA8822686D673ABF97A5CA324746E9D869FE3B5A01E0512E66438D2FC5F1E6B",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\MageAnnihilation.asset"
+  },
+  {
+    "Hash": "5AF3F1D9323C1EE3EF13EE2CA5152E7A0006516889D2E028B8C0D1F5AEB8EBA3",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\MageChain.asset"
+  },
+  {
+    "Hash": "C45B0037DB761053ADB1B3F7557B564D539BE8DE025C65C2CF2B27713FA82B2D",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\MetalPipe.asset"
+  },
+  {
+    "Hash": "A41FE6652EC60A6BA93D2915F965C314684E94F3AB6AD551412FD5B8590E3A12",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\MetalStrike.asset"
+  },
+  {
+    "Hash": "29EE187C0E693D7F73CA770FE8EF24D888C80109A22F7BAD1FE39996AC47660B",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\ObsidianBolt.asset"
+  },
+  {
+    "Hash": "A3C01F53E601A3930BD1D487B78906805117A0255B3F438194BB861BAA8D11A4",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\ObsidianRing.asset"
+  },
+  {
+    "Hash": "AA49B3D9C6C6248582927A0D0B8AA6DF741FEB71E6BD2DE2D52F56D7E69699D3",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\PoisonBall.asset"
+  },
+  {
+    "Hash": "02046881342B58D846D115DCAB055E7D6A3AC72EED4C5865D881A3EFE4B8666E",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\PoisonVolley.asset"
+  },
+  {
+    "Hash": "C7BD62FA09117F2EBB3F9DCDFFA2B48CCDE8A08B493979BF93A58ACF74818F56",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\RuneConversion.asset"
+  },
+  {
+    "Hash": "AD2E5C1CF9C5AC4CEB8133655C10FD4655BE10875A7B1B8D0204E919307FE1B8",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\RuneThrust.asset"
+  },
+  {
+    "Hash": "1F7DF039EC14372D88530A8DCD6F7FB6CE5AF5F6E2CE4349800BA8E7431A88B5",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\Scarab.asset"
+  },
+  {
+    "Hash": "705D4597888F28012FC31010A5D75B6077A32A691EE51510CCE2C041463DBCAA",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\ScarabVolley.asset"
+  },
+  {
+    "Hash": "835F9BFEFDF2264118551F824F9C41CCE8BB79C87732B4F7ABE7833E77D4E84A",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\ScaryStrike.asset"
+  },
+  {
+    "Hash": "BB58B9E2F056DF5A814CB52EC1A6B1EF6695D1BA400C6088F823EAC991DAF929",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\StoneCrater.asset"
+  },
+  {
+    "Hash": "127246B8F0C673B1A99FB3D301D407DE1CE2C348F841F6BD5BA8BB0F86C28B15",
+    "Path": "C:\\UnityProjects\\Little-Lich\\Assets\\GameAssets\\Reworked\\Weapons\\Arsenal\\Attacks\\StoneStrike.asset"
+  }
+]

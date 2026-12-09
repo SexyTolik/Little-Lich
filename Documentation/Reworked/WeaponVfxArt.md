@@ -1,5 +1,7 @@
 # Weapon attack VFX
 
+Current visual revision (2026-12-02): all 17 weapon/enemy attack sprites now follow the accepted room art style. Active PNGs are in `Assets/GameAssets/Reworked/GFX/Sprites/VFX/Weapons` and `Assets/GameAssets/Reworked/GFX/Sprites/VFX/Enemies`. See [Style-v2/README.md](VFX/Style-v2/README.md) for the updated gallery, exact imagegen prompt and Edit Mode verification. The sections below document the original 2026-11-25 generation and checks; those gameplay checks were not rerun for the style revision.
+
 13 transparent pixel sprites generated with the built-in image generation tool (no CLI/API fallback). Originals copied into `Assets/GameAssets/Reworked/Presentation/VFX/Sprites`.
 
 Visual configuration: `Assets/GameAssets/Reworked/Presentation/Resources/WeaponVfxLibrary.asset`. Entries provide sprite, cosmetic world size and burst lifetime. Mine gameplay lifetime remains the attack's Duration; collision radius, damage, costs, cooldowns and speed are unchanged.

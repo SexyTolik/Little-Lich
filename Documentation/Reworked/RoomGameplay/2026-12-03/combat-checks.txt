@@ -1,0 +1,39 @@
+PASS 33 FAIL 5 runtime errors 0
+PASS Startup | arena initialized
+PASS Startup | all 13 authored prefabs found
+FAIL AbandonedCemetery | BLOCKED: visual prefab has no ArenaRoom; cannot enter normal gameplay
+PASS AbandonedFortress | room is available in normal run catalog
+PASS AbandonedFortress | isolated spell target resolved correctly
+PASS AbandonedFortress | isolated weapon spell deals damage; HP 10 -> 0
+FAIL AbandonedFortress | visually empty corridor allows walking; actual endpoint (-6.00, -3.73, 0.00)
+FAIL AbandonedFortress | visible lower-left wall blocks walking; actual endpoint (-7.00, -4.16, 0.00)
+PASS AncientNecropolis | room is available in normal run catalog
+PASS AncientNecropolis | isolated spell target resolved correctly
+PASS AncientNecropolis | isolated weapon spell deals damage; HP 10 -> 0
+PASS CorruptedFields | room is available in normal run catalog
+PASS CorruptedFields | isolated spell target resolved correctly
+PASS CorruptedFields | isolated weapon spell deals damage; HP 10 -> 0
+PASS CursedSwamp | room is available in normal run catalog
+PASS CursedSwamp | isolated spell target resolved correctly
+PASS CursedSwamp | isolated weapon spell deals damage; HP 10 -> 0
+FAIL DefiledTemple | BLOCKED: visual prefab has no ArenaRoom; cannot enter normal gameplay
+PASS DesecratedCemetery | room is available in normal run catalog
+PASS DesecratedCemetery | isolated spell target resolved correctly
+PASS DesecratedCemetery | isolated weapon spell deals damage; HP 10 -> 0
+PASS InfectedFields | room is available in normal run catalog
+PASS InfectedFields | isolated spell target resolved correctly
+PASS InfectedFields | isolated weapon spell deals damage; HP 10 -> 0
+FAIL OldQuarry | BLOCKED: visual prefab has no ArenaRoom; cannot enter normal gameplay
+PASS OvergrownRuins | room is available in normal run catalog
+PASS OvergrownRuins | isolated spell target resolved correctly
+PASS OvergrownRuins | isolated weapon spell deals damage; HP 10 -> 0
+PASS RitualCircle | room is available in normal run catalog
+PASS RitualCircle | isolated spell target resolved correctly
+PASS RitualCircle | isolated weapon spell deals damage; HP 10 -> 0
+PASS RuinedManor | room is available in normal run catalog
+PASS RuinedManor | isolated spell target resolved correctly
+PASS RuinedManor | isolated weapon spell deals damage; HP 10 -> 0
+PASS SanctuaryRuins | room is available in normal run catalog
+PASS SanctuaryRuins | isolated spell target resolved correctly
+PASS SanctuaryRuins | isolated weapon spell deals damage; HP 10 -> 0
+PASS Summary | no runtime errors or exceptions

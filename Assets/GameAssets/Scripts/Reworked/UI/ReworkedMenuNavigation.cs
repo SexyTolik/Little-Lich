@@ -228,6 +228,7 @@ namespace LittleLich.Reworked
             Time.timeScale = 1;
             SceneManager.LoadScene("ReworkedArena");
         }
+        public void LaunchRitual(){RunLaunch.BeginRitual(Balance);}
 
         void ReloadProfile()
         {

@@ -1,5 +1,5 @@
 menu.title|LITTLE LICH|LITTLE LICH
-menu.tagline|Survive the endless rooms|Выживи в бесконечных комнатах
+menu.tagline|Gather souls and complete your ascension|Собери души и соверши вознесение
 menu.bank|Stored souls  {0}|Душ в хранилище  {0}
 menu.loadout|Starting weapon  {0}\nSummon slots  {1}  /  {2}|Стартовое оружие  {0}\nСлоты призыва  {1}  /  {2}
 menu.play|Enter the arena|На арену
@@ -297,10 +297,10 @@ tutorial.switchWeapon|Choose another slot, or switch with 1 / 2 / 3.|Выбер�
 tutorial.switchWeapon.touch|Tap the second weapon slot to equip it.|Нажмите другой слот, чтобы сменить оружие.
 tutorial.closeInventory|I / Esc — close the inventory.|I / Esc — закройте инвентарь.
 tutorial.closeInventory.touch|Close the inventory with the highlighted button.|Закройте инвентарь отмеченной кнопкой.
-tutorial.portal|Approach the portal and press F to enter.|Подойдите к порталу и нажмите F.
-tutorial.portal.touch|Approach the portal and tap Enter.|Подойдите к порталу и нажмите «Войти».
-tutorial.retryNeeded|Not enough corpses. Retry this situation.|Не хватает трупов. Повторите ситуацию.
-tutorial.retryNeeded.touch|Not enough corpses. Retry this situation.|Не хватает трупов. Повторите ситуацию.
+tutorial.portal|The passage is open. Walk onwards.|Проход открыт. Двигайся дальше.
+tutorial.portal.touch|The passage is open. Walk onwards.|Проход открыт. Двигайся дальше.
+tutorial.retryNeeded|More bodies needed. Defeat the practice enemies.|Нужны новые трупы. Победи учебных противников.
+tutorial.retryNeeded.touch|More bodies needed. Defeat the practice enemies.|Нужны новые трупы. Победи учебных противников.
 tutorial.acknowledge|Got it|Понятно
 tutorial.retryShort|Retry|Повторить
 wheel.skip|Skip reward|Пропустить награду
@@ -342,3 +342,22 @@ room.InfectedFields|Infected fields|Заражённые поля
 room.AbandonedFortress|Abandoned fortress|Заброшенная крепость
 room.SanctuaryRuins|Sanctuary ruins|Руины святилища
 room.cemetery.altar|Necromantic altar|Алтарь некроманта
+ritual.start|Start ritual|Начать ритуал
+ritual.souls|souls|душ
+ritual.description|Ascend: hold the ritual circle, then defeat its guardian.|Вознесение: удержи круг и победи его хранителя.
+ritual.achievement|Ascended · permanent stat bonus unlocked|Вознесение пройдено · постоянное усиление получено
+ritual.title|Ascension ritual|Ритуал вознесения
+ritual.hold|Hold the ritual circle|Оставайся в ритуальном круге
+ritual.enter|Return to the circle · progress paused|Вернись в круг · прогресс приостановлен
+ritual.seconds|sec|сек
+ritual.guardian|Defeat the crowned guardian|Победи коронованного хранителя
+ritual.ascended|ASCENDED|ВОЗНЕСЕНИЕ
+ritual.endless|Endless reinforcements|Бесконечные подкрепления
+ritual.noReinforcements|No more reinforcements|Подкреплений больше нет
+ritual.retry|Retry ritual|Повторить ритуал
+tutorial.claimReward|Claim your reward to continue.|Забери награду, чтобы продолжить.
+tutorial.claimReward.touch|Claim your reward to continue.|Забери награду, чтобы продолжить.
+tutorial.rewardSlot|Choose a slot for the new minion.|Выбери слот для нового миньона.
+tutorial.rewardSlot.touch|Choose a slot for the new minion.|Выбери слот для нового миньона.
+tutorial.waitReward|The reward is being selected.|Сейчас определится награда.
+tutorial.waitReward.touch|The reward is being selected.|Сейчас определится награда.

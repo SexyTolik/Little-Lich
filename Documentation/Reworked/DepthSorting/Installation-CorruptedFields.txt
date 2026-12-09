@@ -1,0 +1,11 @@
+Crystal: World / 0 / Individual
+01 Ground base: Ground / 0 / Individual
+02 Terrain and soil: Ground / 30 / Individual
+03 Paths: Ground / 50 / Individual
+04 Walls: World / 0 / Individual
+05 Field objects: World / 0 / Individual
+06 Foreground: Foreground / 0 / Individual
+03 Blighted earth: Ground / 45 / Individual
+03 Corruption cracks: Ground / 55 / Individual
+Tile composition hash unchanged: D49CD78DFD2881606089051AA51F6966C004744EE76639271D79066058439437
+Layers: Ground=-4, GroundDetails=-3, World=-2, Foreground=-1, Default=0, Feedback=1

@@ -47,7 +47,7 @@ namespace LittleLich.Reworked
         {
             RunLaunch.ReplayTutorial=RunLaunch.ReturningFromReplay=false;new PlayerProfile{Version=PlayerProfile.CurrentVersion,TutorialCompleted=true}.Save();
             SceneManager.LoadScene("ReworkedArena");yield return new WaitUntil(()=>FindFirstObjectByType<ArenaSession>()?.Rooms?.Current!=null);yield return new WaitForSecondsRealtime(.3f);s=FindFirstObjectByType<ArenaSession>();Freeze();
-            Check(s.Balance.Rooms.Length==10,"ten new room prefabs replace the original room pool");
+            Check(s.Balance.Rooms.Length==Enum.GetValues(typeof(RoomTheme)).Length,"all authored room themes are included in the room pool");
             var hud=FindFirstObjectByType<ArenaHud>();hud.Canvas.enabled=false;var camera=Camera.main;camera.GetComponent<ArenaCamera>().enabled=false;camera.orthographicSize=14;camera.transform.position=new Vector3(0,2,-10);
             foreach(var prefab in s.Balance.Rooms)
             {
@@ -83,8 +83,10 @@ namespace LittleLich.Reworked
             room=Load(RoomTheme.DesecratedCemetery);s.Waves.ResetProgress();s.SetPhase(ArenaPhase.Combat);s.Waves.RecheckCompletion();Check(room.RemainingReinforcements>0&&s.Phase==ArenaPhase.Combat,"altar reserves reinforcements before normal clear");
             yield return new WaitForSeconds(room.Balance.SpawnInterval+.25f);Check(s.Waves.Alive==1&&room.RemainingReinforcements==room.Balance.ExtraEnemies-1,"altar spawns a counted enemy from a finite budget");
             enemy=s.Units.First(x=>x&&x.Team==Allegiance.Enemy);enemy.Vitals.Kill();Check(enemy.Corpse&&s.Waves.Alive==0,"altar enemy leaves a summonable corpse and decrements wave count");
-            room=Load(RoomTheme.RuinedManor);enemy=Spawn(Allegiance.Enemy,new Vector2(-8,4));At(s.Player,new Vector2(-4,4));Check(!room.Visible(enemy,s.Player),"manor wall blocks enemy sight");
-            At(s.Player,new Vector2(-9,4));var brain=enemy.GetComponent<UnitBrain>();brain.enabled=true;yield return new WaitForSeconds(.35f);At(s.Player,new Vector2(-4,4));yield return new WaitForSeconds(.35f);Check(brain.Searching&&brain.LastKnownPosition.x<-6,"manor enemy searches last seen position instead of tracking through wall");brain.enabled=false;
+            room=Load(RoomTheme.RuinedManor);var manor=s.Rooms.Current.Obstacles.First(o=>o.name.StartsWith("RmManor",StringComparison.Ordinal)).bounds;
+            var outsideLeft=new Vector2(manor.min.x-1,manor.center.y);var outsideRight=new Vector2(manor.max.x+1,manor.center.y);
+            enemy=Spawn(Allegiance.Enemy,outsideLeft);At(s.Player,outsideRight);Check(!room.Visible(enemy,s.Player),"visible manor building blocks enemy sight");
+            At(s.Player,outsideLeft+Vector2.up*.65f);var brain=enemy.GetComponent<UnitBrain>();brain.enabled=true;yield return new WaitForSeconds(.35f);At(s.Player,outsideRight);yield return new WaitForSeconds(.35f);Check(brain.Searching&&brain.LastKnownPosition.x<manor.min.x,"manor enemy searches last seen position instead of tracking through building");brain.enabled=false;
             Freeze();s.Waves.ResetProgress();s.Rooms.LoadRoom();var previous=s.Rooms.Current.Environment.Balance.Theme;
             for(int i=0;i<12;i++){s.Rooms.LoadRoom();Check(s.Rooms.Current.Environment.Balance.FirstRoom<=1,"room selection respects unlock threshold");}
             // Force a late room count to check non-repetition across the full pool.

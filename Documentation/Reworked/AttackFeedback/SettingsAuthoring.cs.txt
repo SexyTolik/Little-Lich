@@ -1,0 +1,27 @@
+using System;
+using System.IO;
+using UnityEditor;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class AttackFeedbackAuthoring
+    {
+        static AttackFeedbackAuthoring(){EditorApplication.update+=Poll;}
+        static void Poll()
+        {
+            const string file="Temp/attack-feedback-command.txt";
+            if(!File.Exists(file)||EditorApplication.isPlaying||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(file);
+            try
+            {
+                var balance=AssetDatabase.LoadAssetAtPath<GameBalance>("Assets/GameAssets/Reworked/Balance/GameBalance.asset");var settings=balance.Feedback;
+                settings.PlayerSlashSize=.8f;settings.PlayerSweepSize=1.05f;settings.PlayerSlashSeconds=.10f;
+                settings.HitStaggerSeconds=.10f;settings.HitWhiteSeconds=.04f;settings.HitRedSeconds=.08f;
+                EditorUtility.SetDirty(balance);AssetDatabase.SaveAssetIfDirty(balance);
+                File.WriteAllText("Temp/attack-feedback-result.txt","settings saved");
+            }
+            catch(Exception e){File.WriteAllText("Temp/attack-feedback-result.txt",e.ToString());UnityEngine.Debug.LogException(e);}
+        }
+    }
+}

@@ -1,0 +1,5 @@
+Edit Mode visual authoring only
+Tiles=1178; missing sprites=0
+Native density 16 PPU, Point, no sprite stretching
+Crystal artwork follows existing Objective.Artwork visibility; gameplay references and collider positions retained. Gameplay, Play Mode and player builds not run.
+Prefab GUID=3c36c5cb1a2e95d4abc43c7cf88a8ece

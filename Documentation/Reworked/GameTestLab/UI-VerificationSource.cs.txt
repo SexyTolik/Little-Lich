@@ -1,0 +1,92 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace LittleLich.Reworked.Editor
+{
+    // Temporary integration probe; retained outside Assets as a reproducible record after validation.
+    [InitializeOnLoad]
+    public static class GameTestLabProbe
+    {
+        static GameTestLabProbe(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            if(!File.Exists("Temp/game-test-lab-probe.txt")||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete("Temp/game-test-lab-probe.txt");
+            SessionState.SetString("LabProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            SessionState.SetBool("LabProbe",true);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("LabProbe",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Lab integration probe").AddComponent<GameTestLabProbeRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("LabProbe",false);
+                bool unchanged=SessionState.GetString("LabProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","");
+                File.AppendAllText("Documentation/Reworked/GameTestLab/UI-Verification.txt","\nProfile unchanged after leaving Play Mode: "+unchanged+"\n");
+            }
+        }
+    }
+    public sealed class GameTestLabProbeRunner : MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool condition,string description){checks++;if(!condition)throw new Exception("FAILED: "+description);report.AppendLine("PASS "+description);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/GameTestLab/UI-Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+        IEnumerator Run()
+        {
+            GameTestLab lab=null;
+            for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"UI lab initialized");
+            var hud=lab.Session.GetComponent<GameTestLabHud>();
+            for(int tab=0;tab<5;tab++)
+            {
+                hud.ShowTab(tab);yield return null;Canvas.ForceUpdateCanvases();
+                var labels=hud.Content.GetComponentsInChildren<TMPro.TextMeshProUGUI>();
+                foreach(var label in labels)
+                {
+                    if(label.GetComponentInParent<Button>())continue;
+                    Check(label.preferredHeight<=label.rectTransform.rect.height+1,"label fits: "+label.text);
+                }
+                yield return new WaitForEndOfFrame();Capture(new[]{"Preview-Rooms.png","Preview-Weapons.png","Preview-Units.png","Preview-Progression.png","Preview-Mode.png"}[tab]);
+                hud.Scroll.verticalScrollbar.value=0;yield return null;
+                Check(hud.Scroll.verticalNormalizedPosition<.01f,"scrollbar reaches catalog bottom "+tab);
+            }
+            Check(errors.Count==0,"UI has no runtime exceptions");
+        }
+        static void Capture(string name)
+        {
+            var camera=Camera.main;var rect=camera.rect;camera.rect=new Rect(0,0,1,1);
+            var canvases=FindObjectsByType<Canvas>(FindObjectsSortMode.None).Where(x=>x.renderMode==RenderMode.ScreenSpaceOverlay).ToArray();
+            foreach(var canvas in canvases){canvas.renderMode=RenderMode.ScreenSpaceCamera;canvas.worldCamera=camera;canvas.planeDistance=1;}
+            Canvas.ForceUpdateCanvases();var texture=new RenderTexture(1600,900,24);camera.targetTexture=texture;camera.Render();RenderTexture.active=texture;
+            var pixels=new Texture2D(1600,900,TextureFormat.RGB24,false);pixels.ReadPixels(new Rect(0,0,1600,900),0,0);pixels.Apply();
+            File.WriteAllBytes("Documentation/Reworked/GameTestLab/"+name,pixels.EncodeToPNG());
+            camera.targetTexture=null;RenderTexture.active=null;Destroy(texture);Destroy(pixels);
+            foreach(var canvas in canvases)canvas.renderMode=RenderMode.ScreenSpaceOverlay;camera.rect=rect;
+        }
+    }
+}
+

@@ -1,3 +1,5 @@
+> Архив предыдущей визуальной итерации. Актуальные комнаты собраны на Tilemap; их устройство и редактирование описаны в [RoomVisuals](../RoomVisuals/README.md). Снимки и проверки ниже относятся к прежней расстановке.
+
 # Эталон художественной переработки: кладбище
 
 Префаб: Assets/GameAssets/Reworked/Rooms/Concepts/DesecratedCemetery.prefab.

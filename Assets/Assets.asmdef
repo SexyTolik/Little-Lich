@@ -6,7 +6,8 @@
         "Logger",
         "Unity.TextMeshPro",
         "Unity.InputSystem",
-        "PrimeTween.Runtime"
+        "PrimeTween.Runtime",
+        "Unity.2D.PixelPerfect"
     ],
     "includePlatforms": [
         "Android",

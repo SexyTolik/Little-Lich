@@ -5,6 +5,7 @@ namespace LittleLich.Reworked
 {
     public sealed class WorldTextLayer : MonoBehaviour
     {
+        void OnDisable(){foreach(var label in GetComponentsInChildren<TMP_Text>(true))PrimeTween.Tween.StopAll(label);}
         public TextMeshProUGUI LabelPrefab;
         public float InteractionFontSize=20,DamageFontSize=22,EmphaticDamageFontSize=28;
         void Awake()

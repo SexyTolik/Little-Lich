@@ -1,0 +1,160 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class MeleeReachVerification
+    {
+        static MeleeReachVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/melee-reach-verify.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(request);SessionState.SetBool("VerifyMeleeReach",true);
+            var balance=AssetDatabase.LoadAssetAtPath<GameBalance>("Assets/GameAssets/Reworked/Balance/GameBalance.asset");
+            balance.Feedback.PlayerSlashSeconds=.12f;balance.Feedback.PlayerRangeOpacity=.45f;
+            EditorUtility.SetDirty(balance);AssetDatabase.SaveAssetIfDirty(balance);
+            SessionState.SetString("MeleeReachProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.LogEntries").GetMethod("Clear",BindingFlags.Public|BindingFlags.Static).Invoke(null,null);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("VerifyMeleeReach",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary melee reach verification").AddComponent<MeleeReachVerificationRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("VerifyMeleeReach",false);
+                File.AppendAllText("Documentation/Reworked/MeleeReach/Verification.txt","\nProfile unchanged after Play Mode: "+(SessionState.GetString("MeleeReachProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","")));
+            }
+        }
+    }
+    public sealed class MeleeReachVerificationRunner:MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool value,string message){checks++;if(!value)throw new Exception("FAILED: "+message);report.AppendLine("PASS "+message);}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/MeleeReach/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+
+
+
+
+
+        GameTestLab lab;ArenaSession session;UnitActor player;GameBalance originalBalance;
+        PlayerMeleeTrail Trail()=>session.Effects.Root.GetComponentsInChildren<PlayerMeleeTrail>().Single();
+        Mesh Mesh(PlayerMeleeTrail trail)=>trail.GetComponent<MeshFilter>().sharedMesh;
+        void Capture(string name)
+        {
+            var shot=ScreenCapture.CaptureScreenshotAsTexture();File.WriteAllBytes("Documentation/Reworked/MeleeReach/"+name+".png",shot.EncodeToPNG());Destroy(shot);
+        }
+        void Validate(PlayerMeleeTrail trail,Vector2 origin,Vector2 facing,float range,float angle=180)
+        {
+            var mesh=Mesh(trail);Check(mesh.vertexCount>0,"visible reach geometry");
+            var positions=mesh.vertices;var colors=mesh.colors32;float maxRadius=0;bool bright=false,faint=false;
+            for(int i=0;i<positions.Length;i+=4)
+            {
+                Vector2 point=trail.transform.TransformPoint((positions[i]+positions[i+2])*.5f);Vector2 delta=point-origin;
+                if(delta.magnitude>range+.0001f)throw new Exception("range overflow");
+                if(angle<360&&Vector2.Dot(facing,delta)<-.0001f)throw new Exception("rear half painted");
+                if(!session.Navigation.ClearShot(origin,point))throw new Exception("painted through wall");
+                maxRadius=Mathf.Max(maxRadius,delta.magnitude);bright|=colors[i].a>30;faint|=colors[i].a<20;
+            }
+            Check(maxRadius>range-.07f,"outer edge reaches actual attack radius");
+            Check(bright&&faint,"thin edge and faint inward feather");
+            Check(trail.GetComponent<MeshRenderer>().sortingLayerName==RoomVisualSorting.Feedback,"trail sorts over ground and below UI");
+        }
+        IEnumerator Run()
+        {
+            for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"lab ready");session=lab.Session;player=session.Player;originalBalance=session.Balance;
+            session.Balance=Instantiate(originalBalance);session.Feedback.ParticleAmount=0;session.Feedback.SoundVolume=0;session.Feedback.DamageNumbers=false;
+            session.Feedback.HeavyHitStopFrames=session.Feedback.FinisherHitStopFrames=0;
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;yield return null;
+            player.GetComponent<ArenaPlayerInput>().enabled=false;lab.SetFreezeAI(true);lab.GodMode=true;lab.InfiniteMana=true;
+            player.Vitals.UnlimitedMana=true;player.Body.simulated=false;
+            player.transform.position=new Vector3(0,-6);player.Body.position=player.transform.position;Physics2D.SyncTransforms();
+            lab.GetComponent<GameTestLabHud>().SetVisible(false);yield return null;
+            var origin=(Vector2)player.transform.position;
+            var melee=lab.Weapons.Where(x=>x.Primary&&(x.Primary.Kind==WeaponAttackKind.Strike||x.Primary.Kind==WeaponAttackKind.Sweep||x.Primary.Kind==WeaponAttackKind.LifeStealThrust)).ToArray();
+            foreach(var staff in melee)
+            {
+                lab.Equip(staff);yield return null;yield return null;player.GetComponent<ArenaPlayerInput>().enabled=false;
+                for(int direction=0;direction<8;direction++)
+                {
+                    float radians=direction*Mathf.PI/4;Vector2 facing=new Vector2(Mathf.Cos(radians),Mathf.Sin(radians));player.Aim(facing);
+                    session.Effects.ClearRoom();lab.ResetCooldowns();
+                    var before=new Dictionary<UnitActor,float>();
+                    foreach(var offset in new[]{facing*(staff.Primary.Range-.06f),facing*(staff.Primary.Range+.06f),-facing*1f})
+                    {
+                        var enemy=session.Spawn(lab.Enemies[0],origin+offset,Allegiance.Enemy);enemy.GetComponent<UnitBrain>().enabled=false;enemy.Body.simulated=false;enemy.Vitals.Initialize(1000);before[enemy]=enemy.Vitals.Health;
+                    }
+                    Physics2D.SyncTransforms();var clock=System.Diagnostics.Stopwatch.StartNew();lab.Equipment.Melee();clock.Stop();
+                    var targets=before.Keys.ToArray();Check(targets[0].Vitals.Health<before[targets[0]],"inside edge hit "+staff.name+" direction "+direction);
+                    Check(targets[1].Vitals.Health==before[targets[1]]&&targets[2].Vitals.Health==before[targets[2]],"outside radius and rear safe "+staff.name+" direction "+direction);
+                    var trail=Trail();Validate(trail,origin,facing,staff.Primary.Range);
+                    report.AppendLine($"GEOMETRY {staff.name}, direction {direction}: {Mesh(trail).vertexCount/4} pixels, attack+trail CPU {clock.Elapsed.TotalMilliseconds:0.00}ms");
+                    foreach(var enemy in targets){session.Unregister(enemy);Destroy(enemy.gameObject);}
+                    if((staff==melee[0]&&(direction==0||direction==1||direction==2))||staff.Primary.Kind==WeaponAttackKind.Sweep&&direction==0)
+                    {yield return new WaitForEndOfFrame();Capture(staff.Primary.Kind==WeaponAttackKind.Sweep?"Sweep":"Attack-"+direction);}
+                    yield return new WaitForSeconds(.15f);Check(!trail.gameObject.activeSelf,"trail returns to pool");
+                }
+            }
+            session.Effects.ClearRoom();player.Aim(Vector2.right);
+            foreach(float range in new[]{.75f,1.25f,2f,3.25f})
+            {
+                WeaponVfx.PlayerSlash(player,range,new Color(.6f,.4f,.9f));var trail=Trail();Validate(trail,origin,Vector2.right,range);
+                Vector3 point=trail.transform.position;var scale=trail.transform.localScale;var vertices=Mesh(trail).vertices;
+                player.transform.position+=Vector3.right*.35f;player.Aim(Vector2.up);yield return null;
+                Check(trail.transform.position==point&&trail.transform.localScale==scale&&Mesh(trail).vertices.SequenceEqual(vertices),"trail remains at hit position, no expansion or following player");
+                player.transform.position=origin;player.Body.position=origin;player.Aim(Vector2.right);yield return new WaitForSeconds(.15f);
+            }
+            WeaponVfx.PlayerSlash(player,2,Color.white);var paused=Trail();var properties=new MaterialPropertyBlock();paused.GetComponent<MeshRenderer>().GetPropertyBlock(properties);float alpha=properties.GetColor("_Color").a;
+            Time.timeScale=0;yield return new WaitForSecondsRealtime(.2f);paused.GetComponent<MeshRenderer>().GetPropertyBlock(properties);
+            Check(paused.gameObject.activeSelf&&properties.GetColor("_Color").a==alpha,"pause freezes trail fade");Time.timeScale=1;yield return new WaitForSeconds(.16f);
+            Check(!paused.gameObject.activeSelf,"trail finishes after unpause");
+            WeaponVfx.PlayerSlash(player,2,Color.white);var reusable=Trail();yield return new WaitForSeconds(.16f);
+            for(int i=0;i<10;i++){WeaponVfx.PlayerSlash(player,2,Color.white);Check(Trail()==reusable,"pooled trail instance reused "+i);yield return new WaitForSeconds(.16f);}
+            WeaponVfx.PlayerSlash(player,2,Color.white);session.Effects.ClearRoom();yield return null;
+            Check(!session.Effects.Root.GetComponentsInChildren<PlayerMeleeTrail>(true).Any(),"room cleanup removes pooled and active trails");
+            var saved=session.Navigation.Obstacles;var wall=new GameObject("Temporary trail obstruction").AddComponent<BoxCollider2D>();wall.transform.position=origin+Vector2.right*.9f;wall.size=new Vector2(.1f,6);Physics2D.SyncTransforms();session.Navigation.Obstacles=saved.Append(wall).ToArray();
+            WeaponVfx.PlayerSlash(player,2,Color.white);var clipped=Trail();var points=Mesh(clipped).vertices;
+            Check(points.Length>0,"visible parts remain beside blocker");bool allVisible=true;
+            for(int i=0;i<points.Length;i+=4){Vector2 p=clipped.transform.TransformPoint((points[i]+points[i+2])*.5f);allVisible&=session.Navigation.ClearShot(origin,p);}
+            Check(allVisible,"no trail pixels beyond solid blocker");yield return new WaitForEndOfFrame();Capture("Wall-clipping");
+            session.Navigation.Obstacles=saved;Destroy(wall.gameObject);session.Effects.ClearRoom();yield return null;
+            WeaponVfx.PlayerSlash(player,2,Color.white,origin:origin+Vector2.right*.3f,angle:360);var legacy=Trail();Validate(legacy,origin+Vector2.right*.3f,Vector2.right,2,360);Check(Mesh(legacy).vertices.Any(x=>x.x<0),"legacy circular attack visual keeps its actual centre and rear reach");
+            session.Effects.ClearRoom();yield return null;
+            for(int room=0;room<lab.Rooms.Length;room++)
+            {
+                lab.SelectRoom(room);yield return null;yield return null;player.GetComponent<ArenaPlayerInput>().enabled=false;
+                WeaponVfx.PlayerSlash(player,2,Color.white);Check(Trail().gameObject.activeSelf,"effect works after room load "+lab.Rooms[room].name);
+                session.Effects.ClearRoom();yield return null;
+            }
+            var clone=session.Balance;session.Balance=originalBalance;Destroy(clone);lab.GetComponent<GameTestLabHud>().SetVisible(true);
+            Check(errors.Count==0,"no new runtime errors");
+        }
+    }
+}

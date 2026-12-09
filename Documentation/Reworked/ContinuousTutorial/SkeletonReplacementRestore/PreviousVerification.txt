@@ -1,0 +1,46 @@
+PASS instruction window visible
+PASS no confirmation or retry buttons
+PASS instruction window does not intercept clicks
+PASS game runs while first instruction is shown
+PASS legacy pause flag cannot freeze training
+PASS movement task completed by real Rigidbody walking
+PASS next instruction appears automatically without acknowledgement
+PASS first lesson completes
+PASS player walks to first threshold
+PASS next lesson selected
+PASS lesson transition neither reloads room nor teleports player
+PASS movement and weapon survive transition
+PASS existing corpse survives transition
+PASS missing corpses automatically replaced by practice targets
+PASS automatic help preserves position and never pauses
+PASS Q summoning completed without confirmation
+PASS summon lesson completes
+PASS walking onwards preserves room and summoned ally
+PASS death recovers in place without restarting the lesson
+PASS secondary attack lesson completes
+PASS walk reaches skeleton lesson
+PASS required summon remains available to keyboard and on-screen button with retained army
+PASS E summons skeleton while earlier army remains: None, nearby=3
+PASS required summon obtains room without deleting the army
+PASS skeleton lesson completes without deleting earlier ally
+PASS walk reaches final lesson
+PASS reward interface does not pause tutorial
+PASS world time continues during wheel animation
+PASS wheel result appears
+PASS inventory instruction remains live
+PASS weapon can be switched in live tutorial
+PASS inventory and reward conditions tracked
+PASS final passage opens
+PASS manual pause still works
+PASS manual resume works
+PASS instruction arrows do not overlap its text window
+PASS walking out returns to menu
+PASS physics walk across every section has no position jumps
+PASS replay preserves saved progression
+PASS ordinary run is separate
+PASS ordinary inventory modal retains its pause policy
+PASS ordinary reward still pauses normally
+PASS no runtime errors
+SUCCESS 43 checks
+Runtime errors: 0
+Original profile unchanged: True

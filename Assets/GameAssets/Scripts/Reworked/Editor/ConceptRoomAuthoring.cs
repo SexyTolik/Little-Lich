@@ -11,7 +11,7 @@ namespace LittleLich.Reworked.Editor
     [InitializeOnLoad]
     public static class ConceptRoomAuthoring
     {
-        const string Root="Assets/GameAssets/Reworked", Folder=Root+"/Rooms/Concepts", Art=Root+"/Environment";
+        const string Root="Assets/GameAssets/Reworked", Folder=Root+"/Rooms/Concepts", Art=Root+"/GFX/Sprites/Environment";
         static Texture2D atlas,relics,foliage,farm;
         static readonly Dictionary<string,Sprite> sprites=new();
         static ArenaRoom room;static RoomEnvironment env;static Transform decor;
@@ -29,7 +29,7 @@ namespace LittleLich.Reworked.Editor
         {
             if(EditorApplication.isPlaying)throw new InvalidOperationException("Exit Play Mode first.");
             Directory.CreateDirectory(Folder);Directory.CreateDirectory(Root+"/Balance/Rooms");Directory.CreateDirectory(Art+"/Sprites");AssetDatabase.Refresh();
-            atlas=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png");
+            atlas=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/Reworked/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png");
             string path=Art+"/RoomRelics.png";var importer=(TextureImporter)AssetImporter.GetAtPath(path);
             importer.textureType=TextureImporterType.Sprite;importer.filterMode=FilterMode.Point;importer.textureCompression=TextureImporterCompression.Uncompressed;importer.alphaIsTransparency=true;importer.maxTextureSize=256;importer.SaveAndReimport();
             relics=AssetDatabase.LoadAssetAtPath<Texture2D>(path);sprites.Clear();
@@ -39,13 +39,14 @@ namespace LittleLich.Reworked.Editor
                 var f=(TextureImporter)AssetImporter.GetAtPath(foliagePath);f.textureType=TextureImporterType.Sprite;f.filterMode=FilterMode.Point;f.textureCompression=TextureImporterCompression.Uncompressed;f.alphaIsTransparency=true;f.maxTextureSize=256;f.SaveAndReimport();
                 foliage=AssetDatabase.LoadAssetAtPath<Texture2D>(foliagePath);
             }
-            farm=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/GFX/Sprites/Tiles/TileAndMore(0.7).png");
+            farm=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/GameAssets/Reworked/GFX/Sprites/Tiles/TileAndMore(0.7).png");
             var balance=AssetDatabase.LoadAssetAtPath<GameBalance>(Root+"/Balance/GameBalance.asset");
             var result=new List<ArenaRoom>();
             foreach(RoomTheme theme in Enum.GetValues(typeof(RoomTheme)))
             {
                 var authored=AssetDatabase.LoadAssetAtPath<ArenaRoom>(Folder+"/"+theme+".prefab");
-                if(authored&&authored.transform.Find("Authored cemetery composition")){result.Add(authored);continue;}
+                // Keep authored Tilemap rooms (including subsequent manual edits) intact.
+                if(authored&&(authored.transform.Find("Visuals/Grid")||authored.transform.Find("Authored cemetery composition"))){result.Add(authored);continue;}
                 room=new GameObject(theme.ToString()).AddComponent<ArenaRoom>();decor=Child("Geometry",room.transform);areas.Clear();props.Clear();
                 env=room.gameObject.AddComponent<RoomEnvironment>();room.Environment=env;
                 string configPath=Root+"/Balance/Rooms/"+theme+".asset";

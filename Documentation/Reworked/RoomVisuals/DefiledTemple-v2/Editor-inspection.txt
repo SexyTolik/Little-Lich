@@ -1,0 +1,5 @@
+Edit Mode visual authoring only
+Tiles=980; missing sprites=0
+Palette GridPalette settings=True; layout=Rectangle; cellSize=(1.00, 1.00, 0.00)
+Native 16 PPU, Point. Existing gameplay objects retained; gameplay, Play Mode and player builds not run.
+Prefab GUID=ae1c8de5aaf91574c803ce48a14f675c

@@ -1,0 +1,508 @@
+PASS lab ready
+PASS inside edge hit ArthurSword direction 0
+PASS outside radius and rear safe ArthurSword direction 0
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ArthurSword, direction 0: 348 pixels, attack+trail CPU 82,40ms
+PASS trail returns to pool
+PASS inside edge hit ArthurSword direction 1
+PASS outside radius and rear safe ArthurSword direction 1
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ArthurSword, direction 1: 355 pixels, attack+trail CPU 1,52ms
+PASS trail returns to pool
+PASS inside edge hit ArthurSword direction 2
+PASS outside radius and rear safe ArthurSword direction 2
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ArthurSword, direction 2: 348 pixels, attack+trail CPU 2,11ms
+PASS trail returns to pool
+PASS inside edge hit ArthurSword direction 3
+PASS outside radius and rear safe ArthurSword direction 3
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ArthurSword, direction 3: 355 pixels, attack+trail CPU 1,90ms
+PASS trail returns to pool
+PASS inside edge hit ArthurSword direction 4
+PASS outside radius and rear safe ArthurSword direction 4
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ArthurSword, direction 4: 348 pixels, attack+trail CPU 2,18ms
+PASS trail returns to pool
+PASS inside edge hit ArthurSword direction 5
+PASS outside radius and rear safe ArthurSword direction 5
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ArthurSword, direction 5: 355 pixels, attack+trail CPU 1,66ms
+PASS trail returns to pool
+PASS inside edge hit ArthurSword direction 6
+PASS outside radius and rear safe ArthurSword direction 6
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ArthurSword, direction 6: 348 pixels, attack+trail CPU 2,21ms
+PASS trail returns to pool
+PASS inside edge hit ArthurSword direction 7
+PASS outside radius and rear safe ArthurSword direction 7
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ArthurSword, direction 7: 355 pixels, attack+trail CPU 2,02ms
+PASS trail returns to pool
+PASS inside edge hit BloodDagger direction 0
+PASS outside radius and rear safe BloodDagger direction 0
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY BloodDagger, direction 0: 360 pixels, attack+trail CPU 2,03ms
+PASS trail returns to pool
+PASS inside edge hit BloodDagger direction 1
+PASS outside radius and rear safe BloodDagger direction 1
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY BloodDagger, direction 1: 359 pixels, attack+trail CPU 2,19ms
+PASS trail returns to pool
+PASS inside edge hit BloodDagger direction 2
+PASS outside radius and rear safe BloodDagger direction 2
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY BloodDagger, direction 2: 360 pixels, attack+trail CPU 1,88ms
+PASS trail returns to pool
+PASS inside edge hit BloodDagger direction 3
+PASS outside radius and rear safe BloodDagger direction 3
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY BloodDagger, direction 3: 359 pixels, attack+trail CPU 1,77ms
+PASS trail returns to pool
+PASS inside edge hit BloodDagger direction 4
+PASS outside radius and rear safe BloodDagger direction 4
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY BloodDagger, direction 4: 360 pixels, attack+trail CPU 2,37ms
+PASS trail returns to pool
+PASS inside edge hit BloodDagger direction 5
+PASS outside radius and rear safe BloodDagger direction 5
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY BloodDagger, direction 5: 359 pixels, attack+trail CPU 1,84ms
+PASS trail returns to pool
+PASS inside edge hit BloodDagger direction 6
+PASS outside radius and rear safe BloodDagger direction 6
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY BloodDagger, direction 6: 360 pixels, attack+trail CPU 2,01ms
+PASS trail returns to pool
+PASS inside edge hit BloodDagger direction 7
+PASS outside radius and rear safe BloodDagger direction 7
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY BloodDagger, direction 7: 359 pixels, attack+trail CPU 1,87ms
+PASS trail returns to pool
+PASS inside edge hit CrystalShard direction 0
+PASS outside radius and rear safe CrystalShard direction 0
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY CrystalShard, direction 0: 348 pixels, attack+trail CPU 1,87ms
+PASS trail returns to pool
+PASS inside edge hit CrystalShard direction 1
+PASS outside radius and rear safe CrystalShard direction 1
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY CrystalShard, direction 1: 355 pixels, attack+trail CPU 2,23ms
+PASS trail returns to pool
+PASS inside edge hit CrystalShard direction 2
+PASS outside radius and rear safe CrystalShard direction 2
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY CrystalShard, direction 2: 348 pixels, attack+trail CPU 2,31ms
+PASS trail returns to pool
+PASS inside edge hit CrystalShard direction 3
+PASS outside radius and rear safe CrystalShard direction 3
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY CrystalShard, direction 3: 355 pixels, attack+trail CPU 3,18ms
+PASS trail returns to pool
+PASS inside edge hit CrystalShard direction 4
+PASS outside radius and rear safe CrystalShard direction 4
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY CrystalShard, direction 4: 348 pixels, attack+trail CPU 2,36ms
+PASS trail returns to pool
+PASS inside edge hit CrystalShard direction 5
+PASS outside radius and rear safe CrystalShard direction 5
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY CrystalShard, direction 5: 355 pixels, attack+trail CPU 2,50ms
+PASS trail returns to pool
+PASS inside edge hit CrystalShard direction 6
+PASS outside radius and rear safe CrystalShard direction 6
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY CrystalShard, direction 6: 348 pixels, attack+trail CPU 2,14ms
+PASS trail returns to pool
+PASS inside edge hit CrystalShard direction 7
+PASS outside radius and rear safe CrystalShard direction 7
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY CrystalShard, direction 7: 355 pixels, attack+trail CPU 2,38ms
+PASS trail returns to pool
+PASS inside edge hit MetalStaff direction 0
+PASS outside radius and rear safe MetalStaff direction 0
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY MetalStaff, direction 0: 348 pixels, attack+trail CPU 1,82ms
+PASS trail returns to pool
+PASS inside edge hit MetalStaff direction 1
+PASS outside radius and rear safe MetalStaff direction 1
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY MetalStaff, direction 1: 355 pixels, attack+trail CPU 1,71ms
+PASS trail returns to pool
+PASS inside edge hit MetalStaff direction 2
+PASS outside radius and rear safe MetalStaff direction 2
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY MetalStaff, direction 2: 348 pixels, attack+trail CPU 2,06ms
+PASS trail returns to pool
+PASS inside edge hit MetalStaff direction 3
+PASS outside radius and rear safe MetalStaff direction 3
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY MetalStaff, direction 3: 355 pixels, attack+trail CPU 2,07ms
+PASS trail returns to pool
+PASS inside edge hit MetalStaff direction 4
+PASS outside radius and rear safe MetalStaff direction 4
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY MetalStaff, direction 4: 348 pixels, attack+trail CPU 1,92ms
+PASS trail returns to pool
+PASS inside edge hit MetalStaff direction 5
+PASS outside radius and rear safe MetalStaff direction 5
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY MetalStaff, direction 5: 355 pixels, attack+trail CPU 2,58ms
+PASS trail returns to pool
+PASS inside edge hit MetalStaff direction 6
+PASS outside radius and rear safe MetalStaff direction 6
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY MetalStaff, direction 6: 348 pixels, attack+trail CPU 2,64ms
+PASS trail returns to pool
+PASS inside edge hit MetalStaff direction 7
+PASS outside radius and rear safe MetalStaff direction 7
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY MetalStaff, direction 7: 355 pixels, attack+trail CPU 2,56ms
+PASS trail returns to pool
+PASS inside edge hit RuneSword direction 0
+PASS outside radius and rear safe RuneSword direction 0
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY RuneSword, direction 0: 348 pixels, attack+trail CPU 2,48ms
+PASS trail returns to pool
+PASS inside edge hit RuneSword direction 1
+PASS outside radius and rear safe RuneSword direction 1
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY RuneSword, direction 1: 355 pixels, attack+trail CPU 2,17ms
+PASS trail returns to pool
+PASS inside edge hit RuneSword direction 2
+PASS outside radius and rear safe RuneSword direction 2
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY RuneSword, direction 2: 348 pixels, attack+trail CPU 2,41ms
+PASS trail returns to pool
+PASS inside edge hit RuneSword direction 3
+PASS outside radius and rear safe RuneSword direction 3
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY RuneSword, direction 3: 355 pixels, attack+trail CPU 1,67ms
+PASS trail returns to pool
+PASS inside edge hit RuneSword direction 4
+PASS outside radius and rear safe RuneSword direction 4
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY RuneSword, direction 4: 348 pixels, attack+trail CPU 2,45ms
+PASS trail returns to pool
+PASS inside edge hit RuneSword direction 5
+PASS outside radius and rear safe RuneSword direction 5
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY RuneSword, direction 5: 355 pixels, attack+trail CPU 2,02ms
+PASS trail returns to pool
+PASS inside edge hit RuneSword direction 6
+PASS outside radius and rear safe RuneSword direction 6
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY RuneSword, direction 6: 348 pixels, attack+trail CPU 2,36ms
+PASS trail returns to pool
+PASS inside edge hit RuneSword direction 7
+PASS outside radius and rear safe RuneSword direction 7
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY RuneSword, direction 7: 355 pixels, attack+trail CPU 2,03ms
+PASS trail returns to pool
+PASS inside edge hit ScaryStaff direction 0
+PASS outside radius and rear safe ScaryStaff direction 0
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ScaryStaff, direction 0: 348 pixels, attack+trail CPU 1,88ms
+PASS trail returns to pool
+PASS inside edge hit ScaryStaff direction 1
+PASS outside radius and rear safe ScaryStaff direction 1
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ScaryStaff, direction 1: 355 pixels, attack+trail CPU 2,09ms
+PASS trail returns to pool
+PASS inside edge hit ScaryStaff direction 2
+PASS outside radius and rear safe ScaryStaff direction 2
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ScaryStaff, direction 2: 348 pixels, attack+trail CPU 1,76ms
+PASS trail returns to pool
+PASS inside edge hit ScaryStaff direction 3
+PASS outside radius and rear safe ScaryStaff direction 3
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ScaryStaff, direction 3: 355 pixels, attack+trail CPU 1,94ms
+PASS trail returns to pool
+PASS inside edge hit ScaryStaff direction 4
+PASS outside radius and rear safe ScaryStaff direction 4
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ScaryStaff, direction 4: 348 pixels, attack+trail CPU 1,64ms
+PASS trail returns to pool
+PASS inside edge hit ScaryStaff direction 5
+PASS outside radius and rear safe ScaryStaff direction 5
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ScaryStaff, direction 5: 355 pixels, attack+trail CPU 1,86ms
+PASS trail returns to pool
+PASS inside edge hit ScaryStaff direction 6
+PASS outside radius and rear safe ScaryStaff direction 6
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ScaryStaff, direction 6: 348 pixels, attack+trail CPU 2,28ms
+PASS trail returns to pool
+PASS inside edge hit ScaryStaff direction 7
+PASS outside radius and rear safe ScaryStaff direction 7
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY ScaryStaff, direction 7: 355 pixels, attack+trail CPU 2,38ms
+PASS trail returns to pool
+PASS inside edge hit StoneSword direction 0
+PASS outside radius and rear safe StoneSword direction 0
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY StoneSword, direction 0: 348 pixels, attack+trail CPU 1,75ms
+PASS trail returns to pool
+PASS inside edge hit StoneSword direction 1
+PASS outside radius and rear safe StoneSword direction 1
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY StoneSword, direction 1: 355 pixels, attack+trail CPU 1,82ms
+PASS trail returns to pool
+PASS inside edge hit StoneSword direction 2
+PASS outside radius and rear safe StoneSword direction 2
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY StoneSword, direction 2: 348 pixels, attack+trail CPU 1,51ms
+PASS trail returns to pool
+PASS inside edge hit StoneSword direction 3
+PASS outside radius and rear safe StoneSword direction 3
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY StoneSword, direction 3: 355 pixels, attack+trail CPU 1,69ms
+PASS trail returns to pool
+PASS inside edge hit StoneSword direction 4
+PASS outside radius and rear safe StoneSword direction 4
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY StoneSword, direction 4: 348 pixels, attack+trail CPU 1,37ms
+PASS trail returns to pool
+PASS inside edge hit StoneSword direction 5
+PASS outside radius and rear safe StoneSword direction 5
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY StoneSword, direction 5: 355 pixels, attack+trail CPU 1,58ms
+PASS trail returns to pool
+PASS inside edge hit StoneSword direction 6
+PASS outside radius and rear safe StoneSword direction 6
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY StoneSword, direction 6: 348 pixels, attack+trail CPU 1,54ms
+PASS trail returns to pool
+PASS inside edge hit StoneSword direction 7
+PASS outside radius and rear safe StoneSword direction 7
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+GEOMETRY StoneSword, direction 7: 355 pixels, attack+trail CPU 1,93ms
+PASS trail returns to pool
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+PASS trail remains at hit position, no expansion or following player
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+PASS trail remains at hit position, no expansion or following player
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+PASS trail remains at hit position, no expansion or following player
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+PASS trail remains at hit position, no expansion or following player
+PASS pause freezes trail fade
+PASS trail finishes after unpause
+PASS pooled trail instance reused 0
+PASS pooled trail instance reused 1
+PASS pooled trail instance reused 2
+PASS pooled trail instance reused 3
+PASS pooled trail instance reused 4
+PASS pooled trail instance reused 5
+PASS pooled trail instance reused 6
+PASS pooled trail instance reused 7
+PASS pooled trail instance reused 8
+PASS pooled trail instance reused 9
+PASS room cleanup removes pooled and active trails
+PASS visible parts remain beside blocker
+PASS no trail pixels beyond solid blocker
+PASS visible reach geometry
+PASS outer edge reaches actual attack radius
+PASS thin edge and faint inward feather
+PASS trail sorts over ground and below UI
+PASS legacy circular attack visual keeps its actual centre and rear reach
+PASS effect works after room load AbandonedCemetery
+PASS effect works after room load AbandonedFortress
+PASS effect works after room load AncientNecropolis
+PASS effect works after room load CorruptedFields
+PASS effect works after room load CursedSwamp
+PASS effect works after room load DefiledTemple
+PASS effect works after room load DesecratedCemetery
+PASS effect works after room load InfectedFields
+PASS effect works after room load OldQuarry
+PASS effect works after room load OvergrownRuins
+PASS effect works after room load RitualCircle
+PASS effect works after room load RuinedManor
+PASS effect works after room load SanctuaryRuins
+PASS no new runtime errors
+SUCCESS: 447 checks
+Runtime errors: 0
+
+Profile unchanged after Play Mode: True
+Protected room/scene/weapon assets SHA-256: 71 checked, 0 changed.

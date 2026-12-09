@@ -171,7 +171,7 @@ namespace LittleLich.Reworked
         public bool Cast()
         {
             if(Current && Current.Secondary){bool used=UseAttack(Current.Secondary,ref nextSpell);if(used)owner.Session.Tutorial?.AttackPerformed(true);return used;}
-            if (!Current || !Current.Spell || Time.time < nextSpell || !owner.Session.CanAct) return false;
+            if (!Current || !Current.Spell || Time.time < nextSpell || !owner.Session.CanAct || owner.IsStaggered) return false;
             var spell = Current.Spell;
             if (!owner.Vitals.SpendMana(spell.ManaCost)) { owner.Session.ShowNotice("notice.mana"); return false; }
             nextSpell = Time.time + spell.Cooldown*owner.Session.Run.WeaponCooldown;
@@ -182,7 +182,7 @@ namespace LittleLich.Reworked
         public void Melee()
         {
             if(Current && Current.Primary){if(UseAttack(Current.Primary,ref nextMelee))owner.Session.Tutorial?.AttackPerformed(false);return;}
-            if (!Current || Time.time < nextMelee || !owner.Session.CanAct) return;
+            if (!Current || Time.time < nextMelee || !owner.Session.CanAct || owner.IsStaggered) return;
             nextMelee = Time.time + Current.MeleeCooldown*owner.Session.Run.WeaponCooldown;
             owner.Session.Tutorial?.AttackPerformed(false);
             owner.Swing();
@@ -190,7 +190,7 @@ namespace LittleLich.Reworked
             UnitActor nearest=null;float distance=Current.MeleeRange;
             Vector2 center=(Vector2)transform.position+owner.Facing*.3f;
             owner.Session.Effects.Attack(center, owner.Facing, Color.cyan, false);
-            WeaponVfx.Burst(owner.Session.Effects.Root,"slash",center+owner.Facing*(Current.MeleeRange*.4f),Current.MeleeRange*1.35f,Color.white,owner.Facing,growth:1.15f);
+            WeaponVfx.PlayerSlash(owner,Current.MeleeRange,Color.white,origin:center,angle:360);
             foreach (var unit in owner.Session.Units)
                 if (unit && unit.Team == Allegiance.Enemy && unit.Vitals.Alive && Vector2.Distance(center, unit.transform.position) < distance)
                     {nearest=unit;distance=Vector2.Distance(center,unit.transform.position);}
@@ -199,7 +199,7 @@ namespace LittleLich.Reworked
         bool UseAttack(WeaponAttackDefinition attack,ref float nextUse)
         {
             Initialize();
-            if(!owner.Session || !owner.Session.CanAct || !owner.Vitals.Alive || Time.time<nextUse || !executor.CanExecute(attack))return false;
+            if(!owner.Session || !owner.Session.CanAct || !owner.Vitals.Alive || owner.IsStaggered || Time.time<nextUse || !executor.CanExecute(attack))return false;
             if(!owner.Vitals.SpendMana(attack.Cost(owner.Vitals))){owner.Session.ShowNotice("notice.mana");return false;}
             nextUse=Time.time+attack.Cooldown*owner.Session.Run.WeaponCooldown;executor.Execute(attack);return true;
         }

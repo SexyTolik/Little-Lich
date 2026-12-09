@@ -1,0 +1,27 @@
+PASS instruction window visible
+PASS no confirmation or retry buttons
+PASS instruction window does not intercept clicks
+PASS game runs while first instruction is shown
+PASS legacy pause flag cannot freeze training
+PASS movement task completed by real Rigidbody walking
+PASS next instruction appears automatically without acknowledgement
+PASS first lesson completes
+PASS player walks to first threshold
+PASS next lesson selected
+PASS lesson transition neither reloads room nor teleports player
+PASS movement and weapon survive transition
+PASS existing corpse survives transition
+PASS missing corpses automatically replaced by practice targets
+PASS automatic help preserves position and never pauses
+PASS Q summoning completed without confirmation
+PASS summon lesson completes
+PASS walking onwards preserves room and summoned ally
+PASS death recovers in place without restarting the lesson
+PASS secondary attack lesson completes
+PASS walk reaches skeleton lesson
+System.Exception: FAIL E summons skeleton while earlier army remains
+  at LittleLich.Reworked.TutorialPresentationProbe.Check (System.Boolean value, System.String label) [0x00038] in C:\UnityProjects\Little-Lich\Assets\GameAssets\Scripts\Reworked\Testing\TutorialPresentationProbe.cs:19 
+  at LittleLich.Reworked.TutorialPresentationProbe+<Tests>d__18.MoveNext () [0x00b6f] in C:\UnityProjects\Little-Lich\Assets\GameAssets\Scripts\Reworked\Testing\TutorialPresentationProbe.cs:80 
+  at LittleLich.Reworked.TutorialPresentationProbe+<Guard>d__14.MoveNext () [0x00049] in C:\UnityProjects\Little-Lich\Assets\GameAssets\Scripts\Reworked\Testing\TutorialPresentationProbe.cs:26 
+Runtime errors: 0
+Original profile unchanged: True

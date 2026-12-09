@@ -5,6 +5,7 @@ namespace LittleLich.Reworked
     {
         public StaffDefinition Definition;
         public float AvailableAt;
+        void Start(){RoomVisualSorting.Assign(GetComponent<SpriteRenderer>(),FindFirstObjectByType<ArenaSession>(),RoomVisualSorting.GroundDetails);}
         public static StaffPickup Drop(StaffDefinition staff, Vector2 position)
         {
             var go = new GameObject(staff.DisplayName + " (на полу)"); go.transform.position = position;

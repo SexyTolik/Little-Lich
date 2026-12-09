@@ -1,0 +1,15 @@
+EDIT MODE VISUAL INVENTORY — no Play Mode, gameplay tests or player builds
+OvergrownRuins: 7 editable Tilemaps, 970 tiles; prefab GUID e1d37dd0f3a03af419a8302f624f0707
+CursedSwamp: 8 editable Tilemaps, 966 tiles; prefab GUID 3dab15adbf764ac49a5ec6296fff839c
+AncientNecropolis: 6 editable Tilemaps, 924 tiles; prefab GUID 637bf2148eac1a54792fd9a770e2c35b
+CorruptedFields: 12 editable Tilemaps, 1080 tiles; prefab GUID 3c36c5cb1a2e95d4abc43c7cf88a8ece
+DesecratedCemetery: 6 editable Tilemaps, 928 tiles; prefab GUID 9e4ac82f98f1b544fa469cecf9d80a0e
+InfectedFields: 16 editable Tilemaps, 981 tiles; prefab GUID c4c04f9238994734c9120652ef59cc47
+RitualCircle: 10 editable Tilemaps, 864 tiles; prefab GUID db2372971bf3e11468f33562e8843edf
+RuinedManor: 14 editable Tilemaps, 970 tiles; prefab GUID 37b7115f595c0e840a67fde6572f827c
+AbandonedFortress: 9 editable Tilemaps, 832 tiles; prefab GUID f9929401f581ca7449bf47aba2378763
+SanctuaryRuins: 7 editable Tilemaps, 907 tiles; prefab GUID a7ba2ab2815ce1042a1ee7108508776e
+AbandonedCemetery: 6 editable Tilemaps, 824 tiles; prefab GUID b1b8fae39a9a3c249ae41686307015f8
+OldQuarry: 9 editable Tilemaps, 913 tiles; prefab GUID d33ff1aa293da884a98987702652db01
+DefiledTemple: 6 editable Tilemaps, 840 tiles; prefab GUID ae1c8de5aaf91574c803ce48a14f675c
+Existing gameplay components, markers and collider positions retained; their fit to new artwork is untested.

@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: f84545d5b87051945a6b9cc4ae3bd712
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6541658626592396184
+    second: EnemyArrow_0
+  - first:
+      213: 6306896359810381572
+    second: EnemyArrow_1
+  - first:
+      213: 1265115824622523447
+    second: EnemyArrow_2
+  - first:
+      213: -6087537326253731828
+    second: EnemyArrow_3
+  - first:
+      213: 5837589830465014830
+    second: EnemyArrow_4
+  - first:
+      213: -6875178700675903811
+    second: EnemyArrow_5
+  - first:
+      213: -6692144148250565484
+    second: EnemyArrow_6
+  - first:
+      213: 6537657231937112046
+    second: EnemyArrow_7
+  - first:
+      213: 7248672870415209552
+    second: EnemyArrow_8
+  - first:
+      213: 1589021628253073633
+    second: EnemyArrow_9
+  - first:
+      213: -4806882387663089605
+    second: EnemyArrow_10
+  - first:
+      213: 3139528835976197910
+    second: EnemyArrow_11
+  - first:
+      213: -2106285405727858038
+    second: EnemyArrow_12
+  - first:
+      213: 5807588832674596244
+    second: EnemyArrow_13
+  - first:
+      213: -2537563712177320273
+    second: EnemyArrow_14
+  - first:
+      213: -1074107227487004178
+    second: EnemyArrow_15
+  - first:
+      213: -7797098936545547423
+    second: EnemyArrow_16
+  - first:
+      213: 5942799590217774652
+    second: EnemyArrow_17
+  - first:
+      213: 6868996960262168501
+    second: EnemyArrow_18
+  - first:
+      213: 3818039828463703830
+    second: EnemyArrow_19
+  - first:
+      213: 1441177613526787804
+    second: EnemyArrow_20
+  - first:
+      213: 4736483809443769780
+    second: EnemyArrow_21
+  - first:
+      213: -6000667993034174104
+    second: EnemyArrow_22
+  - first:
+      213: 7443181406087195586
+    second: EnemyArrow_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 128
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 64
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyArrow_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 1998
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893d8e79cd3a8ca50800000000000000
+      internalID: 6541658626592396184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_1
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 679
+        width: 71
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407b3b9e2d8968750800000000000000
+      internalID: 6306896359810381572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_2
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 678
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734d95eb3289e8110800000000000000
+      internalID: 1265115824622523447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_3
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 676
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0017bf0e09b48ba0800000000000000
+      internalID: -6087537326253731828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_4
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 614
+        width: 33
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ccc4d9509430150800000000000000
+      internalID: 5837589830465014830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_5
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 626
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe81e2e5657690a0800000000000000
+      internalID: -6875178700675903811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_6
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 618
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494e0d98a5ab023a0800000000000000
+      internalID: -6692144148250565484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_7
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 631
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee700ec4d9c6aba50800000000000000
+      internalID: 6537657231937112046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_8
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 594
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0541c1e0295789460800000000000000
+      internalID: 7248672870415209552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_9
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 610
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0ff6c70c65d0610800000000000000
+      internalID: 1589021628253073633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_10
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 609
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b309246bfe58a4db0800000000000000
+      internalID: -4806882387663089605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_11
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 602
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617f476a7d8d19b20800000000000000
+      internalID: 3139528835976197910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_12
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 596
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8260044598f4c2e0800000000000000
+      internalID: -2106285405727858038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_13
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 596
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495481df543b89050800000000000000
+      internalID: 5807588832674596244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_14
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 593
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faecfb49f33c8ccd0800000000000000
+      internalID: -2537563712177320273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_15
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 596
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee915feda210811f0800000000000000
+      internalID: -1074107227487004178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_16
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 586
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b60a8f3d32bc390800000000000000
+      internalID: -7797098936545547423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_17
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 299
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c367442bdb0197250800000000000000
+      internalID: 5942799590217774652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_18
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 120
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf1aa38754935f50800000000000000
+      internalID: 6868996960262168501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 116
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6175fd1cef66cf430800000000000000
+      internalID: 3818039828463703830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_20
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 120
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd662806767100410800000000000000
+      internalID: 1441177613526787804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_21
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 98
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bde8420eee5bb140800000000000000
+      internalID: 4736483809443769780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_22
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 97
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8615424d04859bca0800000000000000
+      internalID: -6000667993034174104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyArrow_23
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 96
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbae9c9d0e7b4760800000000000000
+      internalID: 7443181406087195586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnemyArrow_0: 6541658626592396184
+      EnemyArrow_1: 6306896359810381572
+      EnemyArrow_10: -4806882387663089605
+      EnemyArrow_11: 3139528835976197910
+      EnemyArrow_12: -2106285405727858038
+      EnemyArrow_13: 5807588832674596244
+      EnemyArrow_14: -2537563712177320273
+      EnemyArrow_15: -1074107227487004178
+      EnemyArrow_16: -7797098936545547423
+      EnemyArrow_17: 5942799590217774652
+      EnemyArrow_18: 6868996960262168501
+      EnemyArrow_19: 3818039828463703830
+      EnemyArrow_2: 1265115824622523447
+      EnemyArrow_20: 1441177613526787804
+      EnemyArrow_21: 4736483809443769780
+      EnemyArrow_22: -6000667993034174104
+      EnemyArrow_23: 7443181406087195586
+      EnemyArrow_3: -6087537326253731828
+      EnemyArrow_4: 5837589830465014830
+      EnemyArrow_5: -6875178700675903811
+      EnemyArrow_6: -6692144148250565484
+      EnemyArrow_7: 6537657231937112046
+      EnemyArrow_8: 7248672870415209552
+      EnemyArrow_9: 1589021628253073633
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

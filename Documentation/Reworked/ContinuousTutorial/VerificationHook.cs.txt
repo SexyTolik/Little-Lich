@@ -1,0 +1,31 @@
+using System;
+using System.IO;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.UI;
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad] public static class ContinuousTutorialVerification
+    {
+        static ContinuousTutorialVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/continuous-tutorial.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating||EditorApplication.isPlayingOrWillChangePlaymode)return;
+            string command=File.ReadAllText(request).Trim();File.Delete(request);
+            if(command=="prepare")
+            {
+                const string path="Assets/GameAssets/Reworked/UI/Prefabs/TutorialOverlay.prefab";var root=PrefabUtility.LoadPrefabContents(path);
+                try{var view=root.GetComponentInChildren<TutorialOverlayView>(true);view.PauseForNewInstruction=false;view.AcknowledgeButton.gameObject.SetActive(false);view.Retry.gameObject.SetActive(false);foreach(var graphic in root.GetComponentsInChildren<Graphic>(true))graphic.raycastTarget=false;PrefabUtility.SaveAsPrefabAsset(root,path);}
+                finally{PrefabUtility.UnloadPrefabContents(root);}File.WriteAllText("Temp/continuous-tutorial-result.txt","prepared");
+            }
+            else if(command=="run"){SessionState.SetBool("ContinuousTutorialVerification",true);Application.runInBackground=true;EditorApplication.isPlaying=true;}
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("ContinuousTutorialVerification",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary tutorial presentation probe").AddComponent<TutorialPresentationProbe>().Run();
+            if(state==PlayModeStateChange.EnteredEditMode)SessionState.SetBool("ContinuousTutorialVerification",false);
+        }
+    }
+}

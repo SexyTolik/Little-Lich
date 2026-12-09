@@ -1,7 +1,7 @@
 using UnityEngine;
 namespace LittleLich.Reworked
 {
-    public enum RoomTheme { OvergrownRuins, CursedSwamp, AncientNecropolis, CorruptedFields, DesecratedCemetery, RitualCircle, RuinedManor, InfectedFields, AbandonedFortress, SanctuaryRuins }
+    public enum RoomTheme { OvergrownRuins, CursedSwamp, AncientNecropolis, CorruptedFields, DesecratedCemetery, RitualCircle, RuinedManor, InfectedFields, AbandonedFortress, SanctuaryRuins, AbandonedCemetery, DefiledTemple, OldQuarry }
     [CreateAssetMenu(menuName="Little Lich/Reworked/Room mechanics")]
     public sealed class RoomMechanicBalance : ScriptableObject
     {
@@ -23,8 +23,14 @@ namespace LittleLich.Reworked
         [Min(.5f)] public float SpawnInterval=5;
         [Header("Destructibles / mandatory source")]
         [Min(1)] public float PropHealth=18, SourceHealth=70;
-        [Min(.1f)] public float CorruptionStartRadius=1.5f, CorruptionGrowth=.18f, CorruptionMaxRadius=8;
+        [HideInInspector] public float CorruptionStartRadius=1.5f, CorruptionGrowth=.18f, CorruptionMaxRadius=8;
+        [Header("Corruption cloud")]
+        [Tooltip("Cloud travel speed in world units per second.")]
+        [Min(0)] public float CorruptionCloudSpeed=2;
+        [Tooltip("Cloud diameter in world units; also controls its damage footprint.")]
+        [Min(.1f)] public float CorruptionCloudDiameter=4;
+        [Tooltip("Damage per second to living units inside the cloud.")]
         [Min(0)] public float CorruptionDamagePerSecond=3;
-        [Min(0)] public float CorruptionWarningSeconds=3;
+        [HideInInspector] public float CorruptionWarningSeconds=3;
     }
 }

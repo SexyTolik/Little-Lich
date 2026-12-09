@@ -11,6 +11,7 @@ namespace LittleLich.Reworked
         public Transform Altar;
         public SpriteRenderer Corruption;
         public SpriteRenderer AuraRing;
+        public RoomCorruptionCloud Cloud;
         public int RemainingReinforcements { get; private set; }
         public float CorruptionRadius { get; private set; }
         public bool BlocksExit=>Objective||RemainingReinforcements>0;
@@ -26,6 +27,7 @@ namespace LittleLich.Reworked
             foreach(var prop in Props)if(prop)prop.ResetForRoom(this);
             CorruptionRadius=Balance.CorruptionStartRadius;
             if(Corruption)Corruption.enabled=true;
+            if(Cloud)Cloud.Initialize(owner,Balance);
         }
         public bool InCover(UnitActor unit)
         {

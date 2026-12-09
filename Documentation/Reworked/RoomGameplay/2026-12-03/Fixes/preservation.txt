@@ -1,0 +1,5 @@
+Tilemap authored state preserved in all 13 rooms: resolved sprite references, colors, matrices, flags, renderer and Grid data.
+Unity compacted sprite-cache indices in 2 Fortress Tilemap components; resolved sprite references match.
+Palette files unchanged: 28
+Profile restored; returned to Edit Mode 2026-12-03T06:00:12.4602059Z
+No player builds run.

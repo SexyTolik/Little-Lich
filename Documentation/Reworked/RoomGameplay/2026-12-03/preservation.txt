@@ -1,0 +1,4 @@
+Protected room/palette/room-balance assets: 105
+SHA256 differences: 0
+Profile restored; returned to Edit Mode 2026-12-03T04:43:16.2572915Z
+No player builds requested or run.

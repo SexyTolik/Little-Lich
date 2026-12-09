@@ -9,7 +9,7 @@ namespace LittleLich.Reworked.Editor
     public static class RemakeUnits
     {
         const string Root = ReworkArenaBuilder.Root;
-        const string Atlas = "Assets/GameAssets/GFX/Sprites/Mobs/NPCSheet(0.09)-Sheet.png";
+        const string Atlas = "Assets/GameAssets/Reworked/GFX/Sprites/Characters/NPCSheet(0.09)-Sheet.png";
         const string LegacyDeath = "Assets/GameAssets/GFX/Animations/Mobs/DeathAnim.anim";
         const string RootDeath = Root + "/Units/RootDeath.anim";
 

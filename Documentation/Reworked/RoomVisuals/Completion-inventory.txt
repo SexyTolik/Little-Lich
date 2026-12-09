@@ -1,0 +1,67 @@
+
+Room                         : OvergrownRuins
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/OvergrownRuins.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/01 OvergrownRuins.prefab
+AutomaticRecreationProtected : True
+
+Room                         : CursedSwamp
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/CursedSwamp.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/02 CursedSwamp.prefab
+AutomaticRecreationProtected : True
+
+Room                         : AncientNecropolis
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/AncientNecropolis.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/03 AncientNecropolis.prefab
+AutomaticRecreationProtected : True
+
+Room                         : CorruptedFields
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/CorruptedFields.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/04 CorruptedFields.prefab
+AutomaticRecreationProtected : True
+
+Room                         : DesecratedCemetery
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/DesecratedCemetery.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/05 DesecratedCemetery.prefab
+AutomaticRecreationProtected : True
+
+Room                         : InfectedFields
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/InfectedFields.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/06 InfectedFields.prefab
+AutomaticRecreationProtected : True
+
+Room                         : RitualCircle
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/RitualCircle.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/07 RitualCircle.prefab
+AutomaticRecreationProtected : True
+
+Room                         : RuinedManor
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/RuinedManor.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/08 RuinedManor.prefab
+AutomaticRecreationProtected : True
+
+Room                         : AbandonedFortress
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/AbandonedFortress.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/09 AbandonedFortress.prefab
+AutomaticRecreationProtected : True
+
+Room                         : SanctuaryRuins
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/SanctuaryRuins.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/10 SanctuaryRuins.prefab
+AutomaticRecreationProtected : True
+
+Room                         : AbandonedCemetery
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/AbandonedCemetery.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/11 AbandonedCemetery.prefab
+AutomaticRecreationProtected : True
+
+Room                         : OldQuarry
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/OldQuarry.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/12 OldQuarry.prefab
+AutomaticRecreationProtected : True
+
+Room                         : DefiledTemple
+Prefab                       : Assets/GameAssets/Reworked/Rooms/Concepts/DefiledTemple.prefab
+Palette                      : Assets/GameAssets/Reworked/Tileset/Palettes/13 DefiledTemple.prefab
+AutomaticRecreationProtected : True
+
+

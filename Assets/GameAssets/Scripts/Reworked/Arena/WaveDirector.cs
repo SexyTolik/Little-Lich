@@ -67,6 +67,11 @@ namespace LittleLich.Reworked
             session.SetPhase(ArenaPhase.Combat);CheckComplete();
         }
         public void ResetProgress(){StopAllCoroutines();Wave=Alive=Pending=0;}
+        public void StartTestWave(int number)
+        {
+            if(!session.IsContentLab)return;
+            ResetProgress();Wave=Mathf.Max(0,number-1);session.SetPhase(ArenaPhase.Intermission);StartWave();
+        }
 
         IEnumerator SpawnWave(GameBalance.EnemyEntry[] enemies, GameBalance.EnemyEntry[] debut, int scalingWaves)
         {
@@ -107,6 +112,7 @@ namespace LittleLich.Reworked
         public void RecheckCompletion()=>CheckComplete();
         void CheckComplete()
         {
+            if(session.Ritual)return;
             if (Pending == 0 && Alive == 0 && session.Phase == ArenaPhase.Combat &&
                 (!session.Rooms||!session.Rooms.Current.Environment||!session.Rooms.Current.Environment.BlocksExit))
             {

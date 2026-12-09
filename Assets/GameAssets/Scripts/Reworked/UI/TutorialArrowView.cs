@@ -6,6 +6,7 @@ namespace LittleLich.Reworked
     public sealed class TutorialArrowView : MonoBehaviour
     {
         public float BounceHeight=7, BounceSpeed=4.5f, Gap=7;
+        public RectTransform InstructionPanel { get; set; }
         RectTransform rect,root,targetUi;
         Transform targetWorld;
         Vector3 point,worldOffset;
@@ -36,8 +37,17 @@ namespace LittleLich.Reworked
             RectTransformUtility.ScreenPointToLocalPointInRectangle(root,screen,canvas.renderMode==RenderMode.ScreenSpaceOverlay?null:canvas.worldCamera,out var local);
             local.x=Mathf.Clamp(local.x,root.rect.xMin+22,root.rect.xMax-22);
             local.y=Mathf.Clamp(local.y+Gap,root.rect.yMin+8,root.rect.yMax-64);
-            rect.anchoredPosition=local+Vector2.up*(BounceHeight*(.5f+.5f*Mathf.Sin(Time.unscaledTime*BounceSpeed)));
             float pulse=1+.055f*Mathf.Sin(Time.unscaledTime*BounceSpeed);rect.localScale=new Vector3(pulse,pulse,1);
+            local+=Vector2.up*(BounceHeight*(.5f+.5f*Mathf.Sin(Time.unscaledTime*BounceSpeed)));
+            if(InstructionPanel&&InstructionPanel.gameObject.activeInHierarchy)
+            {
+                InstructionPanel.GetWorldCorners(corners);
+                Vector2 min=root.InverseTransformPoint(corners[0]),max=root.InverseTransformPoint(corners[2]);
+                float halfWidth=rect.rect.width*pulse*.5f,height=rect.rect.height*pulse;
+                if(local.x+halfWidth>min.x&&local.x-halfWidth<max.x&&local.y+height>min.y-8&&local.y<max.y+8)
+                    local.y=min.y-height-8;
+            }
+            rect.anchoredPosition=local;
         }
     }
 }

@@ -1,0 +1,133 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class TrimVisualVerification
+    {
+        static TrimVisualVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/trim-visual-verify.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(request);SessionState.SetBool("VerifyTrimVisual",true);
+            SessionState.SetString("TrimProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.LogEntries").GetMethod("Clear",BindingFlags.Public|BindingFlags.Static).Invoke(null,null);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("VerifyTrimVisual",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary tile seam verification").AddComponent<TrimVisualVerificationRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("VerifyTrimVisual",false);
+                File.AppendAllText("Documentation/Reworked/WallTrimForeground/Verification.txt","\nProfile unchanged after Play Mode: "+(SessionState.GetString("TrimProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","")));
+            }
+        }
+    }
+    public sealed class TrimVisualVerificationRunner:MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool value,string message){checks++;if(!value)throw new Exception("FAILED: "+message);report.AppendLine("PASS "+message);}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/WallTrimForeground/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+
+
+
+        Texture2D Capture(Camera camera)
+        {
+            UnityEngine.Rendering.SortingGroup.UpdateAllSortingGroups();camera.Render();var previous=RenderTexture.active;RenderTexture.active=camera.targetTexture;
+            var image=new Texture2D(512,512,TextureFormat.RGB24,false);image.ReadPixels(new Rect(0,0,512,512),0,0);image.Apply();RenderTexture.active=previous;return image;
+        }
+        IEnumerator Run()
+        {
+            GameTestLab lab=null;for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"lab ready");var session=lab.Session;var player=session.Player;
+            int trims=0;
+            foreach(var prefab in lab.Rooms)
+            {
+                lab.SelectRoom(Array.IndexOf(lab.Rooms,prefab));yield return null;
+                foreach(var map in session.Rooms.Current.GetComponentsInChildren<Tilemap>())foreach(var cell in map.cellBounds.allPositionsWithin)
+                {
+                    if(!map.HasTile(cell))continue;
+                    if(RoomTileRules.WalkableWallTrim(map.GetTile(cell).name)||RoomTileRules.WalkableWallTrim(map.GetSprite(cell)?.name))
+                    {
+                        trims++;var renderer=map.GetComponent<TilemapRenderer>();
+                        Check(renderer.sortingLayerName==RoomVisualSorting.Foreground,"trim covers characters "+prefab.name+" "+cell);
+                        Check(renderer.sharedMaterial.GetFloat("_StencilValue")==0,"trim also covers occlusion highlight "+prefab.name+" "+cell);
+                    }
+                    if(RoomTileRules.SmallStone(map.GetTile(cell).name))Check(map.GetComponent<TilemapRenderer>().sortingLayerName==RoomVisualSorting.GroundDetails,"pebbles stay below units "+prefab.name);
+                }
+                Check(session.Rooms.Current.Obstacles.All(x=>x),"valid obstacles "+prefab.name);
+            }
+            report.AppendLine("Foreground trim cells checked: "+trims);
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;yield return null;
+            player.GetComponent<ArenaPlayerInput>().enabled=false;player.Body.simulated=false;player.ManualMovement=true;player.enabled=false;player.Animator.enabled=false;
+            Check(session.Navigation.ClearShot(new Vector2(-8.6f,-3.5f),new Vector2(-6.2f,-3.5f)),"horizontal trim still walkable for navigation");
+            Check(session.Navigation.ClearShot(new Vector2(-10.4f,-2.5f),new Vector2(-8.7f,-2.5f)),"end cap still walkable for navigation");
+            var source=session.Rooms.Current.GetComponentsInChildren<Tilemap>().First(x=>RoomTileRules.WallTrimMap(x.name)&&x.HasTile(new Vector3Int(-8,-4,0)));
+            var cellToTest=new Vector3Int(-8,-4,0);var isolated=Instantiate(source,source.transform.parent);foreach(var cell in isolated.cellBounds.allPositionsWithin)if(cell!=cellToTest)isolated.SetTile(cell,null);
+            var target=isolated.GetComponent<TilemapRenderer>();
+            var graphics=player.Graphics;var originalSprite=graphics.sprite;var originalMaterial=graphics.sharedMaterial;var originalColor=graphics.color;
+            var texture=new Texture2D(8,20,TextureFormat.RGBA32,false);texture.filterMode=FilterMode.Point;texture.SetPixels(Enumerable.Repeat(Color.magenta,160).ToArray());texture.Apply();
+            var diagnostic=Sprite.Create(texture,new Rect(0,0,8,20),new Vector2(.5f,.5f),16);graphics.sprite=diagnostic;graphics.sharedMaterial=new Material(Shader.Find("Sprites/Default"));graphics.color=Color.white;
+            var renderers=FindObjectsByType<Renderer>(FindObjectsSortMode.None).Where(x=>x!=target).ToArray();var states=renderers.Select(x=>x.enabled).ToArray();
+            var overlay=player.GetComponentsInChildren<SpriteRenderer>().First(x=>x.name=="Occluded Silhouette");
+            Vector3 point=source.GetCellCenterWorld(cellToTest)+source.transform.TransformVector(source.GetTransformMatrix(cellToTest).GetColumn(3));
+            var go=new GameObject("Temporary trim verification camera");var camera=go.AddComponent<Camera>();camera.enabled=false;camera.orthographic=true;camera.orthographicSize=2;camera.aspect=1;camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=Color.black;camera.transparencySortMode=TransparencySortMode.CustomAxis;camera.transparencySortAxis=Vector3.up;camera.transform.position=point+new Vector3(0,0,-10);camera.targetTexture=new RenderTexture(512,512,24);camera.allowHDR=false;camera.allowMSAA=false;
+            foreach(float offset in new[]{-.2f,.2f})
+            {
+                foreach(var renderer in renderers)renderer.enabled=false;player.transform.position=point+Vector3.up*offset;
+                target.enabled=true;graphics.enabled=false;player.VisualSorting.Sync();var image=Capture(camera);var trimPixels=image.GetPixels32();Destroy(image);
+                target.enabled=false;graphics.enabled=true;player.VisualSorting.Sync();image=Capture(camera);var bodyPixels=image.GetPixels32();Destroy(image);
+                target.enabled=true;overlay.enabled=true;overlay.sprite=diagnostic;overlay.color=new Color(.7f,.25f,1,.8f);image=Capture(camera);var mixed=image.GetPixels32();int overlap=0,wrong=0;
+                for(int i=0;i<mixed.Length;i++)
+                {
+                    var b=bodyPixels[i];var t=trimPixels[i];if(b.r<240||b.b<240||b.g>10||t.r+t.g+t.b<30)continue;overlap++;
+                    var m=mixed[i];if(Mathf.Abs(t.r-m.r)+Mathf.Abs(t.g-m.g)+Mathf.Abs(t.b-m.b)>15)wrong++;
+                }
+                report.AppendLine($"TRIM COVER offset {offset}: {wrong}/{overlap} incorrect pixels including silhouette");
+                File.WriteAllBytes($"Documentation/Reworked/WallTrimForeground/Overlap-{offset}.png",image.EncodeToPNG());Destroy(image);
+                Check(overlap>20&&wrong==0,"opaque trim covers character and highlight at Y offset "+offset);
+            }
+            DestroyImmediate(isolated.gameObject);for(int i=0;i<renderers.Length;i++)if(renderers[i])renderers[i].enabled=states[i];
+            Destroy(graphics.sharedMaterial);graphics.sprite=originalSprite;graphics.sharedMaterial=originalMaterial;graphics.color=originalColor;player.enabled=true;player.Animator.enabled=true;
+            Destroy(camera.targetTexture);Destroy(go);Destroy(diagnostic);Destroy(texture);
+            player.transform.position=new Vector3(-7.5f,-3.75f);player.Aim(Vector2.right);lab.GetComponent<GameTestLabHud>().SetVisible(false);yield return null;yield return new WaitForEndOfFrame();
+            var native=ScreenCapture.CaptureScreenshotAsTexture();File.WriteAllBytes("Documentation/Reworked/WallTrimForeground/Native.png",native.EncodeToPNG());Destroy(native);
+            lab.GetComponent<GameTestLabHud>().SetVisible(true);
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedFortress"));yield return null;
+            var environment=session.Rooms.Current.Environment;var prop=environment.Props.First(p=>p.TileArtwork.Any(g=>RoomTileRules.WallTrimMap(g.Map.name)));
+            var entries=prop.TileArtwork.Where(g=>RoomTileRules.WallTrimMap(g.Map.name)).SelectMany(g=>g.Cells.Select(c=>(map:g.Map,cell:c,tile:g.Map.GetTile(c),color:g.Map.GetColor(c),matrix:g.Map.GetTransformMatrix(c)))).ToArray();
+            Check(prop.Damage(player,100000,true)&&prop.Broken,"wall can still be broken");
+            Check(entries.All(x=>!x.map.HasTile(x.cell)),"foreground trim disappears with its broken wall");
+            prop.ResetForRoom(environment);session.Navigation.Initialize();
+            Check(entries.All(x=>x.map.GetTile(x.cell)==x.tile&&x.map.GetColor(x.cell)==x.color&&x.map.GetTransformMatrix(x.cell)==x.matrix),"foreground trim restored with its wall");
+            Check(errors.Count==0,"no new runtime errors");
+        }
+    }
+}

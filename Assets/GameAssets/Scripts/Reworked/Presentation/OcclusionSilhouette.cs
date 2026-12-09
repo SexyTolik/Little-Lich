@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace LittleLich.Reworked
 {
@@ -9,6 +10,7 @@ namespace LittleLich.Reworked
         UnitActor actor;
         [SerializeField] SpriteRenderer source;
         SpriteRenderer overlay;
+        SortingGroup overlayGroup;
         [SerializeField] bool mask;
 
         public static void AddMask(SpriteRenderer sprite)
@@ -34,6 +36,7 @@ namespace LittleLich.Reworked
             go.transform.SetParent(source.transform, false);
             overlay = go.AddComponent<SpriteRenderer>();
             overlay.sharedMaterial = mask ? maskMaterial : unitMaterial;
+            overlayGroup=go.AddComponent<SortingGroup>();overlayGroup.sortAtRoot=true;overlayGroup.enabled=false;
             overlay.sortingOrder = mask ? 550 : 560;
             if (mask) masks.Add(this);
         }
@@ -43,7 +46,14 @@ namespace LittleLich.Reworked
             if (!overlay || !source) return;
             overlay.enabled = source.enabled && source.gameObject.activeInHierarchy &&
                 (mask || (actor.Vitals != null && actor.Vitals.Alive && !actor.HiddenByRoom && source.color.a > .01f));
-            if (!mask && overlay.enabled)
+            bool depthSorted=actor&&actor.VisualSorting&&actor.VisualSorting.Active;
+            overlayGroup.enabled=depthSorted;
+            if(depthSorted)
+            {
+                overlayGroup.sortingLayerName=RoomVisualSorting.Feedback;overlayGroup.sortingOrder=1;
+                overlay.enabled&=actor.Session.Rooms.VisualSorting.ShowOccludedUnits;
+            }
+            if (!mask && overlay.enabled && !depthSorted)
             {
                 overlay.enabled = false;
                 foreach (var obstacle in masks)
@@ -60,6 +70,10 @@ namespace LittleLich.Reworked
             overlay.flipY = source.flipY;
             overlay.color = mask ? Color.white : actor.Team == Allegiance.Enemy ?
                 new Color(1, .12f, .16f, .8f) : new Color(.7f, .25f, 1, .8f);
+            if(!mask&&actor.DamageFlashColor.a>0)
+            {
+                var flash=actor.DamageFlashColor;overlay.color=new Color(flash.r,flash.g,flash.b,.8f);
+            }
         }
 
         void OnDestroy()

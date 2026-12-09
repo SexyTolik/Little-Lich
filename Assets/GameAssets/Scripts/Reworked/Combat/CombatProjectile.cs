@@ -16,6 +16,7 @@ namespace LittleLich.Reworked
                 styled = WeaponVfx.Apply(r, sprite == owner.Session.ArrowSprite ? "enemy-arrow" : "enemy-fireball");
             if (animator && !styled) go.AddComponent<Animator>().runtimeAnimatorController = animator;
             go.transform.SetParent(owner.Session.Effects.Root, true);
+            RoomVisualSorting.Assign(r,owner.Session,RoomVisualSorting.World);
             var p = go.AddComponent<CombatProjectile>(); p.source = owner; p.direction = direction.normalized; p.speed = speed; p.damage = damage; p.radius = radius; p.heals = heals; p.impact = effect; p.expires = Time.time + 4;
             p.tint = heals ? new Color(.58f, 1, .65f) : sprite == owner.Session.ArrowSprite ?
                 new Color(.85f, .78f, .58f) : owner.Team == Allegiance.Enemy ? new Color(1, .44f, .21f) : new Color(.45f, .81f, 1);

@@ -1,6 +1,13 @@
 Shader "Little Lich/Occluder Mask"
 {
-    Properties { [PerRendererData] _MainTex ("Sprite", 2D) = "white" {} }
+    Properties
+    {
+        [PerRendererData] _MainTex ("Sprite", 2D) = "white" {}
+        _Color ("Tint", Color) = (1,1,1,1)
+        [HideInInspector] _RendererColor ("Renderer Color", Color) = (1,1,1,1)
+        [HideInInspector] _Flip ("Flip", Vector) = (1,1,1,1)
+        _StencilValue ("Stencil value", Float) = 1
+    }
     SubShader
     {
         Tags { "Queue"="Transparent" "CanUseSpriteAtlas"="True" }
@@ -8,18 +15,15 @@ Shader "Little Lich/Occluder Mask"
         ZWrite Off
         ZTest Always
         ColorMask 0
-        Stencil { Ref 1 Comp Always Pass Replace }
+        Stencil { Ref [_StencilValue] ReadMask 1 WriteMask 1 Comp Always Pass Replace }
         Pass
         {
             CGPROGRAM
-            #pragma vertex vert
+            #pragma vertex SpriteVert
             #pragma fragment frag
-            #include "UnityCG.cginc"
-            sampler2D _MainTex;
-            struct V { float4 vertex : POSITION; float2 uv : TEXCOORD0; };
-            struct F { float4 vertex : SV_POSITION; float2 uv : TEXCOORD0; };
-            F vert(V v) { F o; o.vertex=UnityObjectToClipPos(v.vertex); o.uv=v.uv; return o; }
-            fixed4 frag(F i) : SV_Target { clip(tex2D(_MainTex,i.uv).a-.1); return 0; }
+            #pragma multi_compile_instancing
+            #include "UnitySprites.cginc"
+            fixed4 frag(v2f i) : SV_Target { clip(SampleSpriteTexture(i.texcoord).a*i.color.a-.1); return 0; }
             ENDCG
         }
     }

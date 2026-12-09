@@ -1,0 +1,75 @@
+PASS Tile assets saved: 1041
+PASS Every sprite is native 16x16 at 16 PPU, no scaling
+PASS Point filtering, no mipmaps, no compression
+PASS 64 named prop sprites imported
+PASS 16 large variants sliced into 64 native 16px parts
+PASS 14 palettes: one main plus 13 rooms
+PASS Grid and settings: 00 Main Walls and Floors
+PASS Saved palette tiles readable: 00 Main Walls and Floors (227)
+PASS Grid and settings: 01 Overgrown Ruins
+PASS Complete 2x2 stamp: 01 Overgrown Ruins / DeadTree
+PASS Complete 2x2 stamp: 01 Overgrown Ruins / MossArch
+PASS Saved palette tiles readable: 01 Overgrown Ruins (344)
+PASS Grid and settings: 02 Cursed Swamp
+PASS Complete 2x2 stamp: 02 Cursed Swamp / SwampIdol
+PASS Complete 2x2 stamp: 02 Cursed Swamp / DeadTree
+PASS Saved palette tiles readable: 02 Cursed Swamp (383)
+PASS Grid and settings: 03 Ancient Necropolis
+PASS Complete 2x2 stamp: 03 Ancient Necropolis / HoodedStatue
+PASS Complete 2x2 stamp: 03 Ancient Necropolis / SoulAltar
+PASS Complete 2x2 stamp: 03 Ancient Necropolis / PurpleSigil
+PASS Saved palette tiles readable: 03 Ancient Necropolis (348)
+PASS Grid and settings: 04 Defiled Fields
+PASS Complete 2x2 stamp: 04 Defiled Fields / Scarecrow
+PASS Complete 2x2 stamp: 04 Defiled Fields / ManaCrystal
+PASS Saved palette tiles readable: 04 Defiled Fields (55)
+PASS Grid and settings: 05 Abandoned Cemetery
+PASS Complete 2x2 stamp: 05 Abandoned Cemetery / DeadTree
+PASS Complete 2x2 stamp: 05 Abandoned Cemetery / HoodedStatue
+PASS Saved palette tiles readable: 05 Abandoned Cemetery (633)
+PASS Grid and settings: 06 Infected Fields
+PASS Complete 2x2 stamp: 06 Infected Fields / Scarecrow
+PASS Complete 2x2 stamp: 06 Infected Fields / SwampIdol
+PASS Saved palette tiles readable: 06 Infected Fields (344)
+PASS Grid and settings: 07 Old Quarry
+PASS Complete 2x2 stamp: 07 Old Quarry / MineSupport
+PASS Saved palette tiles readable: 07 Old Quarry (51)
+PASS Grid and settings: 08 Defiled Temple
+PASS Complete 2x2 stamp: 08 Defiled Temple / FlameTotem
+PASS Complete 2x2 stamp: 08 Defiled Temple / RedSigil
+PASS Complete 2x2 stamp: 08 Defiled Temple / Banner
+PASS Saved palette tiles readable: 08 Defiled Temple (348)
+PASS Grid and settings: 09 Desecrated Cemetery
+PASS Complete 2x2 stamp: 09 Desecrated Cemetery / DeadTree
+PASS Complete 2x2 stamp: 09 Desecrated Cemetery / HoodedStatue
+PASS Complete 2x2 stamp: 09 Desecrated Cemetery / PurpleSigil
+PASS Saved palette tiles readable: 09 Desecrated Cemetery (637)
+PASS Grid and settings: 10 Ritual Circle
+PASS Complete 2x2 stamp: 10 Ritual Circle / SoulAltar
+PASS Complete 2x2 stamp: 10 Ritual Circle / FlameTotem
+PASS Complete 2x2 stamp: 10 Ritual Circle / RedSigil
+PASS Complete 2x2 stamp: 10 Ritual Circle / PurpleSigil
+PASS Complete 2x2 stamp: 10 Ritual Circle / Banner
+PASS Saved palette tiles readable: 10 Ritual Circle (44)
+PASS Grid and settings: 11 Ruined Manor
+PASS Complete 2x2 stamp: 11 Ruined Manor / Fountain
+PASS Complete 2x2 stamp: 11 Ruined Manor / AngelStatue
+PASS Complete 2x2 stamp: 11 Ruined Manor / ManorRoof
+PASS Saved palette tiles readable: 11 Ruined Manor (387)
+PASS Grid and settings: 12 Abandoned Fortress
+PASS Complete 2x2 stamp: 12 Abandoned Fortress / MineSupport
+PASS Complete 2x2 stamp: 12 Abandoned Fortress / FlameTotem
+PASS Complete 2x2 stamp: 12 Abandoned Fortress / Banner
+PASS Saved palette tiles readable: 12 Abandoned Fortress (59)
+PASS Grid and settings: 13 Sanctuary Ruins
+PASS Complete 2x2 stamp: 13 Sanctuary Ruins / ManaCrystal
+PASS Complete 2x2 stamp: 13 Sanctuary Ruins / BlueCrystal
+PASS Complete 2x2 stamp: 13 Sanctuary Ruins / SwampIdol
+PASS Saved palette tiles readable: 13 Sanctuary Ruins (387)
+PASS Console after final authoring compilation: errors=0 warnings=0 logs=0
+PASS Pixel export:128x128RGBA sheets, binary alpha; all native16pxcells nonempty
+PASS Unchanged baseline: Assets/GameAssets/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png
+PASS Unchanged baseline: Assets/GameAssets/GFX/Sprites/Tiles/01_tILESET_NEcro_and_deco.png.meta
+PASS Unchanged baseline: Assets/Scenes/TestBattleLevel.unity
+PASS Unchanged baseline: Assets/GameAssets/Reworked/Fonts/ArenaFont.asset
+PASS Unchanged baseline: Assets/GameAssets/Reworked/Fonts/MenuDisplay.asset

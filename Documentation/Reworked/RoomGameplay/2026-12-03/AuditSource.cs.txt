@@ -1,0 +1,272 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.Tilemaps;
+using Object = UnityEngine.Object;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class RoomGameplayAuditTask
+    {
+        public const string Folder="Documentation/Reworked/RoomGameplay/2026-12-03";
+        public const string Key="LittleLich.Reworked.Profile";
+        static RoomGameplayAuditTask(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string path="Temp/room-gameplay-command.txt";
+            if(!File.Exists(path)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            var command=File.ReadAllText(path).Trim();File.Delete(path);
+            try
+            {
+                if(command=="inspect")Inspect();
+                else if(command=="start"||command=="combat")
+                {
+                    if(EditorApplication.isPlaying)throw new Exception("Already playing");
+                    Inspect();SessionState.SetBool("RoomAuditCombat",command=="combat");SessionState.SetBool("RoomAuditProfileExists",PlayerPrefs.HasKey(Key));SessionState.SetString("RoomAuditProfile",PlayerPrefs.GetString(Key));
+                    File.WriteAllText("Temp/RoomGameplayAudit/profile-backup.json",JsonUtility.ToJson(new Backup{Exists=PlayerPrefs.HasKey(Key),Profile=PlayerPrefs.GetString(Key)}));
+                    new PlayerProfile{Version=PlayerProfile.CurrentVersion,TutorialCompleted=true}.Save();
+                    SessionState.SetBool("RoomAuditActive",true);EditorApplication.isPlaying=true;
+                }
+                else if(command=="stop")EditorApplication.isPlaying=false;
+                else throw new Exception(command);
+                File.WriteAllText("Temp/room-gameplay-result.txt",command+" OK "+DateTime.UtcNow.ToString("O"));
+            }catch(Exception e){File.WriteAllText("Temp/room-gameplay-result.txt",e.ToString());}
+        }
+        [Serializable]class Backup{public bool Exists;public string Profile;}
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("RoomAuditActive",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)
+            {
+                var go=new GameObject("Temporary room gameplay audit");Object.DontDestroyOnLoad(go);go.AddComponent<RoomGameplayAuditProbe>().Run();
+            }
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                if(SessionState.GetBool("RoomAuditProfileExists",false))PlayerPrefs.SetString(Key,SessionState.GetString("RoomAuditProfile",""));else PlayerPrefs.DeleteKey(Key);
+                PlayerPrefs.Save();SessionState.SetBool("RoomAuditActive",false);
+                File.WriteAllText("Temp/room-gameplay-restored.txt","Profile restored; returned to Edit Mode "+DateTime.UtcNow.ToString("O"));
+            }
+        }
+        public static ArenaRoom[] Rooms()=>Directory.GetFiles("Assets/GameAssets/Reworked/Rooms/Concepts","*.prefab").OrderBy(x=>x).Select(x=>AssetDatabase.LoadAssetAtPath<GameObject>(x).GetComponent<ArenaRoom>()).ToArray();
+        static void Inspect()
+        {
+            Directory.CreateDirectory(Folder);var lines=new List<string>();
+            var balance=AssetDatabase.LoadAssetAtPath<GameBalance>("Assets/GameAssets/Reworked/Balance/GameBalance.asset");
+            lines.Add("ACTIVE CATALOG: "+string.Join(", ",balance.Rooms.Select(x=>x?x.name:"NULL")));
+            lines.Add("EDITOR SCENES: "+string.Join(", ",Enumerable.Range(0,EditorSceneManager.sceneCount).Select(i=>EditorSceneManager.GetSceneAt(i).path+" dirty="+EditorSceneManager.GetSceneAt(i).isDirty)));
+            foreach(var path in Directory.GetFiles("Assets/GameAssets/Reworked/Rooms/Concepts","*.prefab").OrderBy(x=>x))
+            {
+                var root=AssetDatabase.LoadAssetAtPath<GameObject>(path);var room=root.GetComponent<ArenaRoom>();
+                lines.Add("\nROOM "+root.name+" ArenaRoom="+(bool)room+" selected-in-game="+balance.Rooms.Contains(room));if(!room)continue;
+                lines.Add("Arrival="+(room.Arrival?room.Arrival.position.ToString():"NULL")+" Portal="+(room.PortalPoint?room.PortalPoint.position.ToString():"NULL")+" Entries="+(room.EnemyEntries?.Length??0)+" Obstacles="+(room.Obstacles?.Length??0)+" Environment="+(bool)room.Environment);
+                if(room.Environment)
+                {
+                    var e=room.Environment;lines.Add("Theme="+(e.Balance?e.Balance.Theme.ToString():"NULL")+" Areas="+(e.Areas?.Length??0)+" Props="+(e.Props?.Length??0));
+                    foreach(var a in e.Areas??Array.Empty<RoomArea>())if(a)lines.Add(" AREA "+a.name+" "+a.Kind+" at "+a.transform.position+" size "+a.Size);
+                    foreach(var p in e.Props??Array.Empty<RoomDestructible>())if(p)lines.Add(" PROP "+p.name+" at "+p.transform.position+" objective="+p.Objective+" artwork="+(p.Artwork?p.Artwork.name:"NULL"));
+                }
+                foreach(var o in room.Obstacles??Array.Empty<BoxCollider2D>())if(o)lines.Add(" BLOCKER "+o.name+" at "+o.transform.position+" offset "+o.offset+" size "+o.size+" enabled="+o.enabled+" active="+o.gameObject.activeSelf);
+            }
+            File.WriteAllLines(Folder+"/inventory.txt",lines);
+        }
+    }
+
+    public sealed class RoomGameplayAuditProbe:MonoBehaviour
+    {
+        readonly List<string> report=new();readonly List<string> errors=new();ArenaSession s;int passed,failed;string name;
+        float started;bool finished;
+        public void Run(){Application.runInBackground=true;Application.logMessageReceived+=Log;started=Time.realtimeSinceStartup;StartCoroutine(Guard());}
+        void Log(string text,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert){errors.Add(name+": "+text+"\n"+trace);}}
+        void Check(bool ok,string label){report.Add((ok?"PASS ":"FAIL ")+name+" | "+label);if(ok)passed++;else failed++;Save();}
+        string Prefix=>SessionState.GetBool("RoomAuditCombat",false)?"combat-":"";
+        void Save(){File.WriteAllLines(RoomGameplayAuditTask.Folder+"/"+Prefix+"checks.txt",new[]{"PASS "+passed+" FAIL "+failed+" runtime errors "+errors.Count}.Concat(report));File.WriteAllText("Temp/RoomGameplayAudit/progress.txt",name+" | pass="+passed+" fail="+failed+" elapsed="+(Time.realtimeSinceStartup-started));}
+        IEnumerator Guard()
+        {
+            var tests=Tests();while(true){object next=null;bool more;try{more=tests.MoveNext();if(more)next=tests.Current;}catch(Exception e){report.Add("FATAL "+name+" "+e);failed++;break;}if(!more)break;yield return next;}
+            Application.logMessageReceived-=Log;File.WriteAllLines(RoomGameplayAuditTask.Folder+"/"+Prefix+"runtime-errors.txt",errors);Save();finished=true;
+            File.WriteAllText(RoomGameplayAuditTask.Folder+"/"+Prefix+"complete.txt","PASS "+passed+" FAIL "+failed+" ERRORS "+errors.Count+" elapsed "+(Time.realtimeSinceStartup-started));
+            EditorApplication.isPlaying=false;
+        }
+        void OnDestroy(){Application.logMessageReceived-=Log;if(!finished)File.WriteAllLines(RoomGameplayAuditTask.Folder+"/runtime-errors.txt",errors);}
+        void Freeze()
+        {
+            s.Waves.ResetProgress();s.Shadow.LeaveRoom();s.Rooms.HideExit();s.SetPhase(ArenaPhase.Intermission);Time.timeScale=1;
+            s.Player.GetComponent<ArenaPlayerInput>().enabled=false;
+            foreach(var u in s.Units.Where(x=>x&&x!=s.Player).ToArray()){s.Unregister(u);u.gameObject.SetActive(false);Destroy(u.gameObject);}
+            s.Player.Vitals.Initialize(10000,1000);s.Player.Move(Vector2.zero);s.Run.Clear();
+        }
+        void At(UnitActor u,Vector2 p){u.Move(Vector2.zero);u.Body.linearVelocity=Vector2.zero;u.Body.position=p;u.transform.position=p;Physics2D.SyncTransforms();}
+        UnitActor Actor(Allegiance team,Vector2 p)
+        {
+            var definition=team==Allegiance.Minion?s.Balance.StarterMinion:s.Balance.Enemies.First(e=>e.Unit.Id=="VillagerData").Unit;
+            var u=s.Spawn(definition,p,team);u.GetComponent<UnitBrain>().enabled=false;u.Move(Vector2.zero);return u;
+        }
+        void Remove(UnitActor u){s.Unregister(u);u.gameObject.SetActive(false);Destroy(u.gameObject);}
+        bool Walkable(Vector2 point,float radius=.22f)=>!s.Rooms.Current.Obstacles.Any(o=>o&&o.enabled&&o.gameObject.activeInHierarchy&&o.OverlapPoint(point)||o&&o.enabled&&o.gameObject.activeInHierarchy&&Vector2.Distance(o.ClosestPoint(point),point)<radius);
+        bool Route(Vector2 from,Vector2 to)
+        {
+            var p=from;for(int i=0;i<500;i++){if(Vector2.Distance(p,to)<.5f)return true;var d=s.Navigation.Direction(p,to);if(d.sqrMagnitude<.0001f)return false;p+=d*.15f;}return false;
+        }
+        void Capture(ArenaRoom room)
+        {
+            var camera=Camera.main;if(!camera)return;var position=camera.transform.position;var size=camera.orthographicSize;var target=camera.targetTexture;var active=RenderTexture.active;
+            var rt=new RenderTexture(896,896,24);var image=new Texture2D(896,896,TextureFormat.RGB24,false);var overlays=new List<GameObject>();var material=new Material(Shader.Find("Sprites/Default"));
+            try
+            {
+                camera.transform.position=new Vector3(0,2,-10);camera.orthographicSize=14;camera.targetTexture=rt;
+                for(int pass=0;pass<2;pass++)
+                {
+                    if(pass==1)foreach(var obstacle in room.Obstacles.Where(o=>o&&o.enabled&&o.gameObject.activeInHierarchy))
+                    {
+                        var b=obstacle.bounds;var go=new GameObject("Temporary collider outline");overlays.Add(go);var line=go.AddComponent<LineRenderer>();line.sharedMaterial=material;line.sortingOrder=2000;line.startColor=line.endColor=new Color(1,.15f,.15f,.9f);line.startWidth=line.endWidth=.05f;line.positionCount=4;line.loop=true;
+                        line.SetPositions(new[]{new Vector3(b.min.x,b.min.y),new Vector3(b.max.x,b.min.y),new Vector3(b.max.x,b.max.y),new Vector3(b.min.x,b.max.y)});
+                    }
+                    camera.Render();RenderTexture.active=rt;image.ReadPixels(new Rect(0,0,896,896),0,0);image.Apply();File.WriteAllBytes(RoomGameplayAuditTask.Folder+"/"+name+(pass==0?"-game.png":"-collisions.png"),image.EncodeToPNG());
+                }
+            }
+            finally{foreach(var go in overlays)DestroyImmediate(go);DestroyImmediate(material);camera.transform.position=position;camera.orthographicSize=size;camera.targetTexture=target;RenderTexture.active=active;rt.Release();DestroyImmediate(rt);DestroyImmediate(image);}
+        }
+        IEnumerator Tests()
+        {
+            name="Startup";SceneManager.LoadScene("ReworkedArena");float until=Time.realtimeSinceStartup+35;
+            while(!FindFirstObjectByType<ArenaSession>()?.Rooms?.Current&&Time.realtimeSinceStartup<until)yield return null;
+            s=FindFirstObjectByType<ArenaSession>();Check(s&&s.Rooms&&s.Rooms.Current,"arena initialized");if(!s?.Rooms?.Current)yield break;
+            Freeze();var paths=Directory.GetFiles("Assets/GameAssets/Reworked/Rooms/Concepts","*.prefab").OrderBy(p=>p).ToArray();Check(paths.Length==13,"all 13 authored prefabs found");
+            foreach(var path in paths)
+            {
+                name=Path.GetFileNameWithoutExtension(path);var prefab=AssetDatabase.LoadAssetAtPath<GameObject>(path).GetComponent<ArenaRoom>();
+                if(!prefab){Check(false,"BLOCKED: visual prefab has no ArenaRoom; cannot enter normal gameplay");continue;}
+                name=prefab.name;Freeze();Check(s.Balance.Rooms.Contains(prefab),"room is available in normal run catalog");
+                s.Rooms.LoadRoom(prefab);yield return new WaitForSecondsRealtime(.2f);var r=s.Rooms.Current;var env=r.Environment;
+                if(SessionState.GetBool("RoomAuditCombat",false))
+                {
+                    s.SetPhase(ArenaPhase.Combat);At(s.Player,r.Arrival.position);var victim=Actor(Allegiance.Enemy,(Vector2)r.Arrival.position+Vector2.up*1.5f);victim.Reveal();
+                    yield return new WaitForSecondsRealtime(.25f);
+                    var spell=s.Balance.Weapons.SelectMany(w=>new[]{w.Primary,w.Secondary}).First(a=>a&&a.Kind==WeaponAttackKind.Lightning);
+                    var executor=s.Player.GetComponent<WeaponAttackExecutor>();executor.Initialize(s.Player);var target=executor.Nearest(s.Player.transform.position,spell.Range);float hp=victim.Vitals.Health;
+                    Check(target==victim&&executor.CanExecute(spell),"isolated spell target resolved correctly");executor.Execute(spell);yield return new WaitForSecondsRealtime(.15f);
+                    Check(victim.Vitals.Health<hp,"isolated weapon spell deals damage; HP "+hp+" -> "+victim.Vitals.Health);
+                    if(victim)Remove(victim);
+                    if(name=="AbandonedFortress")
+                    {
+                        s.Shadow.LeaveRoom();s.SetPhase(ArenaPhase.Intermission);Time.timeScale=1;
+                        At(s.Player,new Vector2(-6,-4));s.Player.Move(Vector2.up);yield return new WaitForSecondsRealtime(1.1f);s.Player.Move(Vector2.zero);
+                        Check(s.Player.transform.position.y>-2.5f,"visually empty corridor allows walking; actual endpoint "+s.Player.transform.position);
+                        At(s.Player,new Vector2(-7,-7));s.Player.Move(Vector2.up);yield return new WaitForSecondsRealtime(1.1f);s.Player.Move(Vector2.zero);
+                        Check(s.Player.transform.position.y<-5,"visible lower-left wall blocks walking; actual endpoint "+s.Player.transform.position);
+                    }
+                    continue;
+                }
+                Capture(r);
+                Check(r&&r.gameObject.activeInHierarchy,"room loaded via RoomDirector");
+                Check(r.Arrival&&r.PortalPoint&&r.EnemyEntries?.Length>0,"arrival, portal and enemy markers assigned");
+                Check(Walkable(r.Arrival.position),"player arrival is clear");Check(Walkable(r.PortalPoint.position),"portal point is clear");
+                Check(Route(r.Arrival.position,r.PortalPoint.position),"navigation route arrival to portal");
+                foreach(var entry in r.EnemyEntries){Check(Walkable(entry.position,.35f),"spawn clear including random jitter: "+entry.name);Check(Route(entry.position,r.Arrival.position),"enemy route from "+entry.name);}
+                // Exercise Rigidbody2D movement through the actual navigation route.
+                At(s.Player,r.Arrival.position);float deadline=Time.realtimeSinceStartup+14;float moved=0;var old=(Vector2)s.Player.transform.position;
+                while(Vector2.Distance(s.Player.transform.position,r.PortalPoint.position)>.6f&&Time.realtimeSinceStartup<deadline)
+                {
+                    s.Player.Move(s.Navigation.Direction(s.Player.transform.position,r.PortalPoint.position));yield return new WaitForFixedUpdate();var now=(Vector2)s.Player.transform.position;moved+=Vector2.Distance(old,now);old=now;
+                }
+                s.Player.Move(Vector2.zero);Check(Vector2.Distance(s.Player.transform.position,r.PortalPoint.position)<.7f,"player physically reached portal without teleport; distance moved="+moved.ToString("F1"));
+                // Run genuine wave spawning, AI movement/attacks and room clear callbacks.
+                At(s.Player,r.Arrival.position);s.Waves.StartWave();deadline=Time.realtimeSinceStartup+12;
+                while(s.Waves.Pending>0&&Time.realtimeSinceStartup<deadline)yield return null;
+                Check(s.Waves.Wave>0&&s.Waves.Alive>0,"wave spawned enemies");Check(s.Waves.Pending==0,"wave finished spawning");
+                var enemies=s.Units.Where(x=>x&&x.Vitals.Alive&&x.Team==Allegiance.Enemy).ToArray();
+                Check(enemies.All(x=>Walkable(x.transform.position,.12f)),"spawned enemies are outside static blockers");
+                if(enemies.Length>0)
+                {
+                    var enemy=enemies[0];var near=(Vector2)s.Player.transform.position+Vector2.up*3;
+                    if(Walkable(near)){At(enemy,near);enemy.GetComponent<UnitBrain>().ResetForRoom();enemy.Reveal();}
+                    var initial=(Vector2)enemy.transform.position;yield return new WaitForSecondsRealtime(1.2f);
+                    Check(Vector2.Distance(initial,enemy.transform.position)>.05f||Vector2.Distance(enemy.transform.position,s.Player.transform.position)<=enemy.Definition.Range+1,"enemy AI advances or reaches attack range");
+                    var health=s.Player.Vitals.Health;At(enemy,(Vector2)s.Player.transform.position+Vector2.up*.65f);enemy.GetComponent<UnitBrain>().ResetForRoom();yield return new WaitForSecondsRealtime(2);
+                    Check(s.Player.Vitals.Health<health,"enemy attack damages player");
+                    // Fight at an open point; invokes actual player spell executor and damage rules.
+                    var attack=s.Balance.Weapons.SelectMany(w=>new[]{w.Primary,w.Secondary}).FirstOrDefault(a=>a&&a.Kind==WeaponAttackKind.Lightning);
+                    if(attack)
+                    {
+                        var at=(Vector2)s.Player.transform.position+Vector2.up*1.2f;if(Walkable(at)){At(enemy,at);enemy.GetComponent<UnitBrain>().enabled=false;enemy.Reveal();yield return new WaitForSecondsRealtime(.2f);
+                            var hp=enemy.Vitals.Health;var executor=s.Player.GetComponent<WeaponAttackExecutor>();executor.Initialize(s.Player);
+                            bool can=executor.CanExecute(attack);if(can)executor.Execute(attack);yield return new WaitForSecondsRealtime(.25f);Check(can&&enemy.Vitals.Health<hp,"weapon spell can target and damage an enemy");}
+                    }
+                }
+                foreach(var enemy in s.Units.Where(x=>x&&x.Vitals.Alive&&x.Team==Allegiance.Enemy).ToArray())enemy.Vitals.Kill();
+                s.Shadow.LeaveRoom();s.SetPhase(ArenaPhase.Intermission);Time.timeScale=1;
+                if(env)
+                {
+                    Check(env.Balance&&env.Areas!=null&&env.Props!=null,"environment mechanics initialized");
+                    foreach(var prop in env.Props.Where(p=>p&&!p.Objective).Take(1))
+                    {
+                        if(prop.MeleeOnly){var hp=prop.Health;Check(!prop.Damage(s.Player,999,false)&&prop.Health==hp,"melee-only breakable rejects ranged damage");}
+                        Check(prop.Artwork&&prop.Artwork.GetComponentsInChildren<Renderer>(true).Any(renderer=>renderer.enabled&&renderer.gameObject.activeInHierarchy),"breakable linked to visible artwork that can disappear");
+                        Check(prop.Damage(s.Player,999,true)&&prop.Broken&&(!prop.Blocker||!prop.Blocker.enabled),"melee destroys breakable and frees collider");
+                    }
+                    foreach(var area in env.Areas.Where(a=>a&&a.Kind==RoomAreaKind.Water).Take(1))
+                    {
+                        At(s.Player,area.transform.position);var ally=Actor(Allegiance.Minion,(Vector2)area.transform.position+Vector2.right*.6f);var enemy=Actor(Allegiance.Enemy,(Vector2)area.transform.position-Vector2.right*.6f);
+                        yield return new WaitForSecondsRealtime(.3f);Check(new[]{s.Player,ally,enemy}.All(u=>Mathf.Approximately(u.EnvironmentSpeed,env.Balance.WaterSpeed)),"water applies slow to player, minion and enemy");Remove(ally);Remove(enemy);At(s.Player,r.Arrival.position);yield return new WaitForSecondsRealtime(.25f);Check(!env.Areas.Any(a=>a.Kind==RoomAreaKind.Water&&a.Contains(s.Player.transform.position))?Mathf.Approximately(s.Player.EnvironmentSpeed,1):true,"water slow resets outside water");
+                    }
+                    var waterPoints=new List<Vector2>();
+                    foreach(var map in r.GetComponentsInChildren<Tilemap>())foreach(var cell in map.cellBounds.allPositionsWithin)
+                    {
+                        var tile=map.GetTile(cell);if(!tile||!tile.name.Contains("Bank544_224"))continue;var sprite=map.GetSprite(cell);if(!sprite)continue;
+                        var matrix=map.transform.localToWorldMatrix*Matrix4x4.Translate(map.CellToLocalInterpolated((Vector3)cell+map.tileAnchor))*map.GetTransformMatrix(cell);
+                        Vector2 point=matrix.MultiplyPoint3x4(sprite.bounds.center);if(Walkable(point))waterPoints.Add(point);
+                    }
+                    if(waterPoints.Count>0)
+                    {
+                        var outside=waterPoints.Where(point=>!env.Areas.Any(a=>a.Kind==RoomAreaKind.Water&&a.Contains(point))).ToArray();
+                        Check(outside.Length==0,"visible water interior matches slow zones ("+outside.Length+" of "+waterPoints.Count+" interior points outside triggers)");
+                        if(outside.Length>0)
+                        {
+                            File.AppendAllText(RoomGameplayAuditTask.Folder+"/geometry-findings.txt",name+" water interior not covered: "+string.Join(", ",outside.Select(p=>p.ToString()))+"\n");
+                            At(s.Player,outside[0]);yield return new WaitForSecondsRealtime(.3f);Check(Mathf.Approximately(s.Player.EnvironmentSpeed,env.Balance.WaterSpeed),"player actually slows inside visible water at "+outside[0]);
+                        }
+                    }
+                    foreach(var area in env.Areas.Where(a=>a&&a.Kind==RoomAreaKind.Cover).Take(1))
+                    {
+                        At(s.Player,r.Arrival.position);var enemy=Actor(Allegiance.Enemy,area.transform.position);yield return new WaitForSecondsRealtime(.3f);
+                        if(Vector2.Distance(s.Player.transform.position,enemy.transform.position)>env.Balance.DetectionRadius)Check(!env.Visible(s.Player,enemy)&&enemy.HiddenByRoom,"cover hides distant enemy");
+                        enemy.Reveal();yield return new WaitForSecondsRealtime(.25f);Check(env.Visible(s.Player,enemy)&&!enemy.HiddenByRoom,"attack reveal removes concealment");Remove(enemy);
+                    }
+                    foreach(var area in env.Areas.Where(a=>a&&a.Kind==RoomAreaKind.Aura).Take(1))
+                    {
+                        At(s.Player,area.transform.position);s.Player.Vitals.SpendMana(50);var mana=s.Player.Vitals.Mana;var ally=Actor(Allegiance.Minion,(Vector2)area.transform.position+Vector2.up*2);var enemy=Actor(Allegiance.Enemy,(Vector2)area.transform.position+Vector2.down*2);
+                        yield return new WaitForSecondsRealtime(.3f);Check(Mathf.Approximately(s.Player.EnvironmentDamage,env.Balance.LichDamageMultiplier)&&s.Player.Vitals.Mana>mana&&Mathf.Approximately(ally.EnvironmentDamage,env.Balance.ArmyDamageMultiplier)&&Mathf.Approximately(enemy.EnvironmentDamage,1),"aura grants mana and correct player/minion damage without buffing enemies");
+                        At(s.Player,r.Arrival.position);yield return new WaitForSecondsRealtime(.25f);Check(Mathf.Approximately(ally.EnvironmentDamage,1),"aura damage resets when player leaves");Remove(ally);Remove(enemy);
+                    }
+                    if(env.Objective)
+                    {
+                        Check(env.Objective.Artwork&&env.Objective.Artwork.GetComponentsInChildren<Renderer>(true).Any(renderer=>renderer.enabled&&renderer.gameObject.activeInHierarchy),"mandatory source linked to visible destructible artwork");
+                        s.SetPhase(ArenaPhase.Combat);s.Waves.RecheckCompletion();Check(!s.Rooms.Portal.gameObject.activeSelf,"mandatory source blocks portal");env.Objective.Damage(s.Player,9999,false);Check(!env.Objective,"source can be destroyed");
+                    }
+                    if(env.RemainingReinforcements>0)
+                    {
+                        s.SetPhase(ArenaPhase.Combat);deadline=Time.realtimeSinceStartup+env.Balance.SpawnInterval*(env.RemainingReinforcements+1)+4;
+                        while(env.RemainingReinforcements>0&&Time.realtimeSinceStartup<deadline){foreach(var e in s.Units.Where(x=>x&&x.Vitals.Alive&&x.Team==Allegiance.Enemy).ToArray())e.Vitals.Kill();yield return null;}
+                        Check(env.RemainingReinforcements==0,"altar spends finite reinforcement budget");
+                    }
+                }
+                foreach(var e in s.Units.Where(x=>x&&x.Vitals.Alive&&x.Team==Allegiance.Enemy).ToArray())e.Vitals.Kill();
+                s.SetPhase(ArenaPhase.Combat);s.Waves.RecheckCompletion();yield return new WaitForSecondsRealtime(.2f);
+                Check(s.Phase==ArenaPhase.Intermission&&s.Rooms.Portal.gameObject.activeSelf,"cleared battle opens portal and intermission");
+                s.Shadow.LeaveRoom();At(s.Player,r.PortalPoint.position);var wave=s.Waves.Wave;s.Rooms.EnterPortal();yield return new WaitForSecondsRealtime(.2f);
+                Check(s.Waves.Wave==wave+1,"portal starts next room and next wave");
+                Freeze();s.Rooms.LoadRoom(prefab);yield return new WaitForSecondsRealtime(.15f);
+                Check(s.Rooms.Current==r,"room reuses pooled instance");
+                if(r.Environment)Check(r.Environment.Props.All(p=>!p||!p.Broken),"pooled destructibles and objectives restored");
+            }
+            name="Summary";Check(errors.Count==0,"no runtime errors or exceptions");
+        }
+    }
+}

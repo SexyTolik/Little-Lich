@@ -10,7 +10,7 @@ namespace LittleLich.Reworked.Editor
     [InitializeOnLoad]
     public static class CemeteryArtAuthoring
     {
-        const string Root="Assets/GameAssets/Reworked", Art=Root+"/Environment/CemeteryAtlasSprites", Path=Root+"/Rooms/Concepts/DesecratedCemetery.prefab";
+        const string Root="Assets/GameAssets/Reworked", Art=Root+"/GFX/Sprites/Environment/CemeteryAtlasSprites", Path=Root+"/Rooms/Concepts/DesecratedCemetery.prefab";
         static Texture2D atlas;static Transform geometry;static readonly Dictionary<string,Sprite> sprites=new();
         static CemeteryArtAuthoring(){EditorApplication.update+=Poll;}
         static void Poll()
@@ -19,11 +19,10 @@ namespace LittleLich.Reworked.Editor
             var command=File.ReadAllText(p).Trim();File.Delete(p);
             try{if(command=="apply")Apply();else if(command=="preview"&&EditorApplication.isPlaying)new GameObject("Cemetery art review").AddComponent<CemeteryArtProbe>().Run();File.WriteAllText("Temp/cemetery-art-result.txt",command+" OK");}catch(Exception e){File.WriteAllText("Temp/cemetery-art-result.txt",e.ToString());Debug.LogException(e);}
         }
-        [MenuItem("Little Lich/Rooms/Author cemetery art reference")]
         public static void Apply()
         {
             if(EditorApplication.isPlaying)throw new InvalidOperationException("Exit Play Mode first");
-            Directory.CreateDirectory(Art);AssetDatabase.Refresh();string source=Root+"/Environment/RoomConceptAtlas.png";
+            Directory.CreateDirectory(Art);AssetDatabase.Refresh();string source=Root+"/GFX/Sprites/Environment/RoomConceptAtlas.png";
             var importer=(TextureImporter)AssetImporter.GetAtPath(source);importer.textureType=TextureImporterType.Sprite;importer.filterMode=FilterMode.Point;importer.mipmapEnabled=false;importer.alphaIsTransparency=true;importer.textureCompression=TextureImporterCompression.Uncompressed;importer.maxTextureSize=2048;importer.SaveAndReimport();
             atlas=AssetDatabase.LoadAssetAtPath<Texture2D>(source);sprites.Clear();
             var root=PrefabUtility.LoadPrefabContents(Path);

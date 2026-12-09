@@ -1,0 +1,3 @@
+Preserve the completed OldQuarry room while authoring subsequent rooms.
+The current prefab and palette may contain manual edits. Automatic recreation is disabled.
+AbandonedCemetery remains the primary accepted visual reference.

@@ -1,0 +1,234 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Tilemaps;
+
+namespace LittleLich.Reworked.Editor
+{
+    [InitializeOnLoad]
+    public static class DepthSortingVerification
+    {
+        static DepthSortingVerification(){EditorApplication.update+=Poll;EditorApplication.playModeStateChanged+=State;}
+        static void Poll()
+        {
+            const string request="Temp/depth-sorting-verify.txt";
+            if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+            File.Delete(request);SessionState.SetBool("VerifyDepthSorting",true);
+            SessionState.SetString("DepthProfileBefore",PlayerPrefs.GetString("LittleLich.Reworked.Profile",""));
+            typeof(UnityEditor.Editor).Assembly.GetType("UnityEditor.LogEntries").GetMethod("Clear",BindingFlags.Public|BindingFlags.Static).Invoke(null,null);
+            EditorSceneManager.OpenScene(GameTestLabBuilder.ScenePath);Application.runInBackground=true;EditorApplication.isPlaying=true;
+        }
+        static void State(PlayModeStateChange state)
+        {
+            if(!SessionState.GetBool("VerifyDepthSorting",false))return;
+            if(state==PlayModeStateChange.EnteredPlayMode)new GameObject("Temporary tile seam verification").AddComponent<DepthSortingVerificationRunner>();
+            if(state==PlayModeStateChange.EnteredEditMode)
+            {
+                SessionState.SetBool("VerifyDepthSorting",false);
+                File.AppendAllText("Documentation/Reworked/DepthSorting/Verification.txt","\nProfile unchanged after Play Mode: "+(SessionState.GetString("DepthProfileBefore","")==PlayerPrefs.GetString("LittleLich.Reworked.Profile","")));
+            }
+        }
+    }
+    public sealed class DepthSortingVerificationRunner:MonoBehaviour
+    {
+        readonly StringBuilder report=new();readonly List<string> errors=new();int checks;
+        void Check(bool value,string message){checks++;if(!value)throw new Exception("FAILED: "+message);report.AppendLine("PASS "+message);}
+        void Log(string message,string trace,LogType type){if(type==LogType.Error||type==LogType.Exception||type==LogType.Assert)errors.Add(message+"\n"+trace);}
+        void OnEnable(){Application.logMessageReceived+=Log;}
+        void OnDisable(){Application.logMessageReceived-=Log;}
+        IEnumerator Start()
+        {
+            var work=Run();while(true)
+            {
+                object next=null;bool more=false;Exception failure=null;
+                try{more=work.MoveNext();if(more)next=work.Current;}catch(Exception e){failure=e;}
+                if(failure!=null){report.AppendLine(failure.ToString());break;}
+                if(!more){report.AppendLine("SUCCESS: "+checks+" checks");break;}yield return next;
+            }
+            report.AppendLine("Runtime errors: "+errors.Count);foreach(var error in errors)report.AppendLine(error);
+            File.WriteAllText("Documentation/Reworked/DepthSorting/Verification.txt",report.ToString());EditorApplication.isPlaying=false;
+        }
+
+        Texture2D Capture(Camera camera)
+        {
+            UnityEngine.Rendering.SortingGroup.UpdateAllSortingGroups();
+            var previous=RenderTexture.active;RenderTexture.active=camera.targetTexture;camera.Render();
+            var image=new Texture2D(camera.targetTexture.width,camera.targetTexture.height,TextureFormat.RGB24,false);
+            image.ReadPixels(new Rect(0,0,image.width,image.height),0,0);image.Apply();RenderTexture.active=previous;return image;
+        }
+        IEnumerator Run()
+        {
+            GameTestLab lab=null;for(int i=0;i<180;i++){lab=FindFirstObjectByType<GameTestLab>();if(lab&&lab.Ready)break;yield return null;}
+            Check(lab&&lab.Ready,"lab ready");
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;yield return null;
+            var session=lab.Session;var legacy=Instantiate(lab.Rooms[0]);legacy.gameObject.SetActive(false);DestroyImmediate(legacy.GetComponent<RoomVisualSorting>());var player=session.Player;var root=session.Rooms.Current;var sorting=root.GetComponent<RoomVisualSorting>();
+            Check(sorting&&session.Rooms.VisualSorting==sorting,"cemetery uses opt-in sorting");
+            Check(player.VisualSorting.Active,"player sorting group active");
+            Check(Camera.main.transparencySortMode==TransparencySortMode.CustomAxis&&Camera.main.transparencySortAxis==Vector3.up,"native Y sorting");
+            foreach(var map in root.GetComponentsInChildren<Tilemap>())if(map.GetComponent<TilemapRenderer>().sortingLayerName==RoomVisualSorting.World)
+                Check(map.GetComponent<TilemapRenderer>().mode==TilemapRenderer.Mode.Individual,"individual tiles "+map.name);
+            player.GetComponent<ArenaPlayerInput>().enabled=false;player.Body.simulated=false;player.ManualMovement=true;player.Animator.enabled=false;player.enabled=false;
+            var cameraObject=new GameObject("Temporary sorting verification camera");var camera=cameraObject.AddComponent<Camera>();camera.CopyFrom(Camera.main);camera.enabled=false;camera.rect=new Rect(0,0,1,1);camera.ResetProjectionMatrix();camera.ResetWorldToCameraMatrix();
+            camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=Color.black;camera.transparencySortMode=TransparencySortMode.CustomAxis;camera.transparencySortAxis=Vector3.up;camera.orthographicSize=3;camera.aspect=1;camera.targetTexture=new RenderTexture(512,512,24);
+            var renderers=FindObjectsByType<Renderer>(FindObjectsSortMode.None);var states=renderers.Select(x=>x.enabled).ToArray();
+            var originalSprite=player.Graphics.sprite;var originalMaterial=player.Graphics.sharedMaterial;var originalColor=player.Graphics.color;
+            var texture=new Texture2D(8,20,TextureFormat.RGBA32,false);texture.filterMode=FilterMode.Point;texture.SetPixels(Enumerable.Repeat(Color.magenta,160).ToArray());texture.Apply();
+            var sprite=Sprite.Create(texture,new Rect(0,0,8,20),new Vector2(.5f,0),16);player.Graphics.sprite=sprite;player.Graphics.sharedMaterial=new Material(Shader.Find("Sprites/Default"));player.Graphics.color=Color.white;
+            report.AppendLine("Camera axis "+camera.transparencySortAxis+" mode "+camera.transparencySortMode);
+            int failures=0;
+            foreach(string name in new[]{"CemGrave_1x1","CemArch_1x1","CemAltar_1x1","CemBush_1x1"})
+            {
+                Tilemap map=null;Vector3Int cell=default;
+                foreach(var candidate in root.GetComponentsInChildren<Tilemap>())foreach(var position in candidate.cellBounds.allPositionsWithin)
+                    if(candidate.GetTile(position)&&candidate.GetTile(position).name==name){map=candidate;cell=position;break;}
+                Check(map,"target tile "+name);
+                var originalMap=map;map=Instantiate(map,map.transform.parent);map.name="Isolated "+name;foreach(var other in map.cellBounds.allPositionsWithin)if(other!=cell)map.SetTile(other,null);
+                Vector3 point=map.GetCellCenterWorld(cell)+map.transform.TransformVector(map.GetTransformMatrix(cell).GetColumn(3));
+                report.AppendLine("TARGET "+name+" pivot "+point+" tile centre "+map.GetCellCenterWorld(cell));
+                camera.transform.position=point+new Vector3(0,.75f,-10);
+                foreach(bool front in new[]{false,true})
+                {
+                    foreach(var renderer in renderers)renderer.enabled=false;
+                    var target=map.GetComponent<TilemapRenderer>();
+                    player.transform.position=point+new Vector3(name.Contains("Arch")?-.65f:0,front?-.2f:.2f);
+                    target.enabled=true;player.Graphics.enabled=false;player.VisualSorting.Sync();var props=Capture(camera);var propPixels=props.GetPixels32();Destroy(props);
+                    target.enabled=false;player.Graphics.enabled=true;player.VisualSorting.Sync();var body=Capture(camera);var bodyPixels=body.GetPixels32();Destroy(body);
+                    target.enabled=true;report.AppendLine("Group "+player.GetComponent<UnityEngine.Rendering.SortingGroup>().sortingLayerName+"/"+player.GetComponent<UnityEngine.Rendering.SortingGroup>().sortingOrder+" at "+player.transform.position+" map "+target.sortingLayerName+"/"+target.sortingOrder);var combined=Capture(camera);var combinedPixels=combined.GetPixels32();int overlaps=0,bad=0;
+                    for(int i=0;i<combinedPixels.Length;i++)
+                    {
+                        var b=bodyPixels[i];var p=propPixels[i];if(b.r<240||b.b<240||b.g>10||p.r+p.g+p.b<30)continue;
+                        overlaps++;var expected=front?b:p;var actual=combinedPixels[i];if(Mathf.Abs(expected.r-actual.r)+Mathf.Abs(expected.g-actual.g)+Mathf.Abs(expected.b-actual.b)>15)bad++;
+                    }
+                    report.AppendLine($"OVERLAP {name} front={front}: wrong {bad}/{overlaps}");
+                    File.WriteAllBytes($"Documentation/Reworked/DepthSorting/{name}-{(front?"front":"behind")}.png",combined.EncodeToPNG());Destroy(combined);
+                                        if(overlaps<10||bad>overlaps*.01f)failures++;
+                    var silhouette=player.GetComponentsInChildren<SpriteRenderer>().First(x=>x.name=="Occluded Silhouette");silhouette.enabled=true;silhouette.sprite=sprite;silhouette.color=new Color(.7f,.25f,1,.8f);
+                    var highlighted=Capture(camera);var highlightPixels=highlighted.GetPixels32();int changed=0;
+                    for(int i=0;i<highlightPixels.Length;i++){var a=combinedPixels[i];var b=highlightPixels[i];if(Mathf.Abs(a.r-b.r)+Mathf.Abs(a.g-b.g)+Mathf.Abs(a.b-b.b)>20)changed++;}
+                    report.AppendLine($"SILHOUETTE {name} front={front}: highlighted pixels {changed}");
+                    Check(front?changed==0:changed>100,"silhouette only where hidden "+name+" front="+front);
+                    File.WriteAllBytes($"Documentation/Reworked/DepthSorting/{name}-{(front?"front":"behind")}-silhouette.png",highlighted.EncodeToPNG());Destroy(highlighted);silhouette.enabled=false;
+                }
+            }
+            for(int i=0;i<renderers.Length;i++)if(renderers[i])renderers[i].enabled=states[i];
+            Destroy(player.Graphics.sharedMaterial);player.Graphics.sprite=originalSprite;player.Graphics.sharedMaterial=originalMaterial;player.Graphics.color=originalColor;
+            player.enabled=true;player.Animator.enabled=true;player.transform.position=root.Arrival.position;player.VisualSorting.Sync();
+            camera.orthographicSize=13.5f;camera.transform.position=new Vector3(0,2,-10);var full=Capture(camera);File.WriteAllBytes("Documentation/Reworked/DepthSorting/Room.png",full.EncodeToPNG());Destroy(full);
+            Destroy(camera.targetTexture);Destroy(cameraObject);Destroy(sprite);Destroy(texture);
+            report.AppendLine("Native overlap failures: "+failures);
+            File.WriteAllText("Documentation/Reworked/DepthSorting/Progress.txt",report.ToString());
+            Check(failures==0,"all native front/behind overlap cases");
+            foreach(var definition in lab.Enemies.Concat(lab.Minions))
+            {
+                var actor=session.Spawn(definition,new Vector2(0,-2),lab.Enemies.Contains(definition)?Allegiance.Enemy:Allegiance.Minion);yield return null;
+                Check(actor.VisualSorting.Active,"new unit sorted "+definition.name);session.Unregister(actor);Destroy(actor.gameObject);
+            }
+            player.Aim(Vector2.up);yield return null;Check(player.HeldWeapon.sortingOrder<player.Graphics.sortingOrder,"weapon behind body when facing up");
+            player.Aim(Vector2.down);yield return null;Check(player.HeldWeapon.sortingOrder>player.Graphics.sortingOrder,"weapon in front when facing down");
+            session.Rooms.LoadRoom(legacy);yield return null;
+            Check(!player.VisualSorting.Active&&!session.Rooms.VisualSorting,"legacy room restored");
+            Check(Camera.main.transparencySortMode!=TransparencySortMode.CustomAxis,"legacy camera sorting restored");
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;
+                        Check(player.VisualSorting.Active,"pooled cemetery sorting restored");
+            var hud=lab.GetComponent<GameTestLabHud>();hud.SetVisible(false);
+            foreach(float offset in new[]{.4f,-.4f})
+            {
+                player.transform.position=new Vector3(-4.5f,5+offset);yield return null;yield return new WaitForEndOfFrame();
+                var image=ScreenCapture.CaptureScreenshotAsTexture();File.WriteAllBytes($"Documentation/Reworked/DepthSorting/Native-{(offset>0?"behind":"front")}.png",image.EncodeToPNG());Destroy(image);
+            }
+            hud.SetVisible(true);yield return null;
+            var equipment=player.GetComponent<StaffEquipment>();
+            foreach(var staff in lab.Weapons)
+            {
+                lab.Equip(staff);player.Aim(Vector2.up);yield return null;
+                Check(player.HeldWeapon.sortingLayerName==RoomVisualSorting.World&&player.HeldWeapon.sortingOrder==-1,"grouped weapon up "+staff.name);
+                player.Aim(Vector2.down);yield return null;
+                Check(player.HeldWeapon.sortingOrder==1,"grouped weapon down "+staff.name);
+            }
+            var pickup=StaffPickup.Drop(lab.Weapons[0],player.transform.position);yield return null;
+            Check(pickup.GetComponent<SpriteRenderer>().sortingLayerName==RoomVisualSorting.GroundDetails,"dropped weapon stays on ground");Destroy(pickup.gameObject);
+            var effects=session.Effects.Root;
+            WeaponVfx.Burst(effects,"shockwave",player.transform.position);
+            var shock=effects.GetComponentsInChildren<SpriteRenderer>().First(x=>x.name=="VFX shockwave");
+            Check(shock.sortingLayerName==RoomVisualSorting.GroundDetails,"shockwave stays below units");
+            var pool=effects.GetComponent<WeaponVfxPool>();pool.Release(shock.GetComponent<WeaponSpriteEffect>());
+            session.Rooms.LoadRoom(legacy);yield return null;
+            WeaponVfx.Burst(effects,"shockwave",player.transform.position);
+            shock=effects.GetComponentsInChildren<SpriteRenderer>().First(x=>x.name=="VFX shockwave");
+            Check(shock.sortingLayerID==0,"pooled VFX restores legacy layer outside cemetery");
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;
+            var scan=AllRooms(lab);while(scan.MoveNext())yield return scan.Current;
+            Destroy(legacy.gameObject);
+            Check(errors.Count==0,"no new runtime errors");
+        }
+        IEnumerator AllRooms(GameTestLab lab)
+        {
+            var player=lab.Session.Player;var graphics=player.Graphics;
+            var originalSprite=graphics.sprite;var originalMaterial=graphics.sharedMaterial;var originalColor=graphics.color;
+            var texture=new Texture2D(8,20,TextureFormat.RGBA32,false);texture.filterMode=FilterMode.Point;texture.SetPixels(Enumerable.Repeat(Color.magenta,160).ToArray());texture.Apply();
+            var diagnostic=Sprite.Create(texture,new Rect(0,0,8,20),new Vector2(.5f,0),16);
+            var material=new Material(Shader.Find("Sprites/Default"));
+            var go=new GameObject("Temporary all-room sorting camera");var camera=go.AddComponent<Camera>();camera.enabled=false;camera.orthographic=true;camera.orthographicSize=3;camera.aspect=1;camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=Color.black;camera.transparencySortMode=TransparencySortMode.CustomAxis;camera.transparencySortAxis=Vector3.up;
+            camera.targetTexture=new RenderTexture(512,512,24);camera.allowHDR=false;camera.allowMSAA=false;
+            foreach(var prefab in lab.Rooms)
+            {
+                lab.SelectRoom(Array.IndexOf(lab.Rooms,prefab));yield return null;yield return null;
+                var room=lab.Session.Rooms.Current;Check(room.GetComponent<RoomVisualSorting>()&&player.VisualSorting.Active,"room uses depth sorting "+prefab.name);
+                var maps=room.GetComponentsInChildren<Tilemap>();
+                var choices=new List<(Tilemap map,Vector3Int cell,float height)>();
+                foreach(var map in maps)if(map.GetComponent<TilemapRenderer>().sortingLayerName==RoomVisualSorting.World)
+                {
+                    Check(map.GetComponent<TilemapRenderer>().mode==TilemapRenderer.Mode.Individual&&map.GetComponent<TilemapRenderer>().sortingOrder==0,"world tilemap settings "+prefab.name+"/"+map.name);
+                    foreach(var cell in map.cellBounds.allPositionsWithin)if(map.HasTile(cell))
+                    {
+                        var sprite=map.GetSprite(cell);if(!sprite||sprite.pivot.y>3)continue;
+                        float height=map.GetTransformMatrix(cell).MultiplyVector(new Vector3(0,sprite.bounds.size.y)).magnitude;
+                        if(height>1)choices.Add((map,cell,height));
+                    }
+                }
+                Check(choices.Count>0,"tall object available "+prefab.name);
+                var choice=choices.OrderByDescending(x=>x.height).First();
+                var isolated=Instantiate(choice.map,choice.map.transform.parent);isolated.name="Isolated verification object";foreach(var cell in isolated.cellBounds.allPositionsWithin)if(cell!=choice.cell)isolated.SetTile(cell,null);
+                Vector3 pivot=isolated.GetCellCenterWorld(choice.cell)+isolated.transform.TransformVector(isolated.GetTransformMatrix(choice.cell).GetColumn(3));
+                var states=FindObjectsByType<Renderer>(FindObjectsSortMode.None).Where(x=>x!=isolated.GetComponent<TilemapRenderer>()).Select(x=>(renderer:x,enabled:x.enabled)).ToArray();
+                player.enabled=false;player.Animator.enabled=false;graphics.sprite=diagnostic;graphics.sharedMaterial=material;graphics.color=Color.white;
+                camera.orthographicSize=3;camera.transform.position=pivot+new Vector3(0,.75f,-10);
+                foreach(bool front in new[]{false,true})
+                {
+                    foreach(var state in states)state.renderer.enabled=false;
+                    player.transform.position=pivot+new Vector3(0,front?-.2f:.2f);var target=isolated.GetComponent<TilemapRenderer>();
+                    graphics.enabled=false;player.VisualSorting.Sync();target.enabled=true;var a=Capture(camera);var props=a.GetPixels32();Destroy(a);
+                    target.enabled=false;graphics.enabled=true;player.VisualSorting.Sync();a=Capture(camera);var body=a.GetPixels32();Destroy(a);
+                    target.enabled=true;a=Capture(camera);var mixed=a.GetPixels32();Destroy(a);int overlaps=0,wrong=0;
+                    for(int i=0;i<mixed.Length;i++)
+                    {
+                        var b=body[i];var p=props[i];if(b.r<240||b.b<240||b.g>10||p.r+p.g+p.b<30)continue;overlaps++;
+                        var expected=front?b:p;var actual=mixed[i];if(Mathf.Abs(expected.r-actual.r)+Mathf.Abs(expected.g-actual.g)+Mathf.Abs(expected.b-actual.b)>15)wrong++;
+                    }
+                    report.AppendLine($"ROOM OVERLAP {prefab.name} {choice.map.GetTile(choice.cell).name} front={front}: {wrong}/{overlaps} wrong pixels");
+                    Check(overlaps>20&&wrong<=overlaps*.01f,"front/behind tall object "+prefab.name+" front="+front);
+                }
+                DestroyImmediate(isolated.gameObject);foreach(var state in states)if(state.renderer)state.renderer.enabled=state.enabled;
+                graphics.sprite=originalSprite;graphics.sharedMaterial=originalMaterial;graphics.color=originalColor;player.enabled=true;player.Animator.enabled=true;player.VisualSorting.Sync();
+                player.transform.position=room.Arrival.position;camera.orthographicSize=13.5f;camera.transform.position=new Vector3(0,2,-10);
+                var image=Capture(camera);File.WriteAllBytes("Documentation/Reworked/DepthSorting/Room-"+prefab.name+".png",image.EncodeToPNG());Destroy(image);
+                if(room.Environment.AuraRing)Check(room.Environment.AuraRing.sortingLayerName==RoomVisualSorting.GroundDetails,"aura below characters "+prefab.name);
+                if(room.Environment.Cloud)Check(room.Environment.Cloud.Graphics.sortingLayerName==RoomVisualSorting.Foreground,"hovering cloud above arena props");
+                File.WriteAllText("Documentation/Reworked/DepthSorting/AllRoomsProgress.txt",report.ToString());
+            }
+            Destroy(camera.targetTexture);Destroy(go);Destroy(diagnostic);Destroy(material);Destroy(texture);
+            lab.SelectRoom(Array.FindIndex(lab.Rooms,x=>x.name=="AbandonedCemetery"));yield return null;
+        }    }
+}
+
+
+
+
+

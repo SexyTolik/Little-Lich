@@ -1,0 +1,56 @@
+PASS instruction window visible
+PASS no confirmation or retry buttons
+PASS instruction window does not intercept clicks
+PASS game runs while first instruction is shown
+PASS legacy pause flag cannot freeze training
+PASS movement task completed by real Rigidbody walking
+PASS next instruction appears automatically without acknowledgement
+PASS first lesson completes
+PASS player walks to first threshold
+PASS next lesson selected
+PASS lesson transition neither reloads room nor teleports player
+PASS movement and weapon survive transition
+PASS existing corpse survives transition
+PASS missing corpses automatically replaced by practice targets
+PASS automatic help preserves position and never pauses
+PASS Q summoning completed without confirmation
+PASS summon lesson completes
+PASS walking onwards preserves room and summoned ally
+PASS death recovers in place without restarting the lesson
+PASS secondary attack lesson completes
+PASS walk reaches skeleton lesson
+PASS free army slot requires no zombie replacement
+PASS full army is unchanged while the skeleton instruction is displayed
+PASS required skeleton remains available to keyboard and on-screen button at army limit
+PASS Q cannot replace a zombie or increase capacity
+PASS failed skeleton summon without mana kills no zombie
+PASS failed skeleton summon without corpses kills no zombie
+PASS E summons skeleton at army limit
+PASS exactly one zombie dies and existing skeleton is spared
+PASS successful replacement keeps army count and capacity unchanged
+PASS immediate repeat cannot sacrifice another zombie
+PASS replacement stops after completing the skeleton summon objective
+PASS skeleton lesson completes after replacing a zombie
+PASS walk reaches final lesson
+PASS later tutorial lesson does not replace zombies or raise capacity
+PASS reward interface does not pause tutorial
+PASS world time continues during wheel animation
+PASS wheel result appears
+PASS inventory instruction remains live
+PASS weapon can be switched in live tutorial
+PASS inventory and reward conditions tracked
+PASS final passage opens
+PASS manual pause still works
+PASS manual resume works
+PASS instruction arrows do not overlap its text window
+PASS walking out returns to menu
+PASS physics walk across every section has no position jumps
+PASS replay preserves saved progression
+PASS ordinary run is separate
+PASS ordinary run never replaces zombies at army limit
+PASS ordinary inventory modal retains its pause policy
+PASS ordinary reward still pauses normally
+PASS no runtime errors
+SUCCESS 53 checks
+Runtime errors: 0
+Original profile unchanged: True

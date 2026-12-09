@@ -1,0 +1,6 @@
+Edit Mode visual authoring only
+Tiles=1018; missing sprites=0
+Palette GridPalette settings=True; layout=Rectangle; cellSize=(1.00, 1.00, 0.00)
+Existing sprite assets reused at native 16 PPU. Gameplay objects, Altar reference and colliders retained.
+Gameplay, Play Mode and player builds not run.
+Prefab GUID=9e4ac82f98f1b544fa469cecf9d80a0e

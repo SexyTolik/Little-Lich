@@ -54,7 +54,7 @@ namespace LittleLich.Reworked
                 if (equipment.HasPendingWeapon) { equipment.ReplaceSlot(-1); return; }
                 session.TogglePause();
             }
-            if (!session.CanAct)
+            if (!session.CanAct || actor.IsStaggered)
             {
                 actor.Move(Vector2.zero);
                 TouchPrimaryHeld = false;

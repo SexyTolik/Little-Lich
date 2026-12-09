@@ -1,0 +1,289 @@
+PASS test scene ready
+PASS room in game catalog
+PASS cloud component and sprite references
+PASS hidden before wave
+PASS crystal no longer blocks room completion
+PASS old expanding circle removed
+PASS cloud renderer translucent
+PASS 64 pixel point-filtered sprite
+PASS cloud appears during actual wave spawning
+PASS starts at arena center immediately
+PASS random initial direction normalized
+PASS movement follows speed setting
+PASS initial straight trajectory
+PASS cloud inside wall bounds frame 0
+PASS cloud inside wall bounds frame 1
+PASS cloud inside wall bounds frame 2
+PASS cloud inside wall bounds frame 3
+PASS cloud inside wall bounds frame 4
+PASS cloud inside wall bounds frame 5
+PASS cloud inside wall bounds frame 6
+PASS cloud inside wall bounds frame 7
+PASS cloud inside wall bounds frame 8
+PASS cloud inside wall bounds frame 9
+PASS cloud inside wall bounds frame 10
+PASS cloud inside wall bounds frame 11
+PASS cloud inside wall bounds frame 12
+PASS cloud inside wall bounds frame 13
+PASS cloud inside wall bounds frame 14
+PASS cloud inside wall bounds frame 15
+PASS cloud inside wall bounds frame 16
+PASS random new direction at bounce 1
+PASS cloud inside wall bounds frame 17
+PASS cloud inside wall bounds frame 18
+PASS cloud inside wall bounds frame 19
+PASS cloud inside wall bounds frame 20
+PASS cloud inside wall bounds frame 21
+PASS cloud inside wall bounds frame 22
+PASS cloud inside wall bounds frame 23
+PASS cloud inside wall bounds frame 24
+PASS cloud inside wall bounds frame 25
+PASS cloud inside wall bounds frame 26
+PASS cloud inside wall bounds frame 27
+PASS cloud inside wall bounds frame 28
+PASS cloud inside wall bounds frame 29
+PASS cloud inside wall bounds frame 30
+PASS cloud inside wall bounds frame 31
+PASS cloud inside wall bounds frame 32
+PASS cloud inside wall bounds frame 33
+PASS cloud inside wall bounds frame 34
+PASS cloud inside wall bounds frame 35
+PASS cloud inside wall bounds frame 36
+PASS cloud inside wall bounds frame 37
+PASS cloud inside wall bounds frame 38
+PASS cloud inside wall bounds frame 39
+PASS cloud inside wall bounds frame 40
+PASS cloud inside wall bounds frame 41
+PASS cloud inside wall bounds frame 42
+PASS cloud inside wall bounds frame 43
+PASS random new direction at bounce 2
+PASS cloud inside wall bounds frame 44
+PASS cloud inside wall bounds frame 45
+PASS cloud inside wall bounds frame 46
+PASS cloud inside wall bounds frame 47
+PASS cloud inside wall bounds frame 48
+PASS cloud inside wall bounds frame 49
+PASS cloud inside wall bounds frame 50
+PASS cloud inside wall bounds frame 51
+PASS cloud inside wall bounds frame 52
+PASS cloud inside wall bounds frame 53
+PASS cloud inside wall bounds frame 54
+PASS cloud inside wall bounds frame 55
+PASS cloud inside wall bounds frame 56
+PASS cloud inside wall bounds frame 57
+PASS cloud inside wall bounds frame 58
+PASS cloud inside wall bounds frame 59
+PASS cloud inside wall bounds frame 60
+PASS cloud inside wall bounds frame 61
+PASS cloud inside wall bounds frame 62
+PASS cloud inside wall bounds frame 63
+PASS cloud inside wall bounds frame 64
+PASS cloud inside wall bounds frame 65
+PASS cloud inside wall bounds frame 66
+PASS cloud inside wall bounds frame 67
+PASS cloud inside wall bounds frame 68
+PASS cloud inside wall bounds frame 69
+PASS cloud inside wall bounds frame 70
+PASS cloud inside wall bounds frame 71
+PASS random new direction at bounce 3
+PASS cloud inside wall bounds frame 72
+PASS cloud inside wall bounds frame 73
+PASS cloud inside wall bounds frame 74
+PASS cloud inside wall bounds frame 75
+PASS cloud inside wall bounds frame 76
+PASS cloud inside wall bounds frame 77
+PASS cloud inside wall bounds frame 78
+PASS cloud inside wall bounds frame 79
+PASS cloud inside wall bounds frame 80
+PASS cloud inside wall bounds frame 81
+PASS cloud inside wall bounds frame 82
+PASS cloud inside wall bounds frame 83
+PASS cloud inside wall bounds frame 84
+PASS cloud inside wall bounds frame 85
+PASS cloud inside wall bounds frame 86
+PASS cloud inside wall bounds frame 87
+PASS cloud inside wall bounds frame 88
+PASS cloud inside wall bounds frame 89
+PASS cloud inside wall bounds frame 90
+PASS cloud inside wall bounds frame 91
+PASS cloud inside wall bounds frame 92
+PASS cloud inside wall bounds frame 93
+PASS cloud inside wall bounds frame 94
+PASS cloud inside wall bounds frame 95
+PASS cloud inside wall bounds frame 96
+PASS random new direction at bounce 4
+PASS cloud inside wall bounds frame 97
+PASS cloud inside wall bounds frame 98
+PASS cloud inside wall bounds frame 99
+PASS cloud inside wall bounds frame 100
+PASS cloud inside wall bounds frame 101
+PASS cloud inside wall bounds frame 102
+PASS cloud inside wall bounds frame 103
+PASS cloud inside wall bounds frame 104
+PASS cloud inside wall bounds frame 105
+PASS cloud inside wall bounds frame 106
+PASS cloud inside wall bounds frame 107
+PASS cloud inside wall bounds frame 108
+PASS cloud inside wall bounds frame 109
+PASS cloud inside wall bounds frame 110
+PASS cloud inside wall bounds frame 111
+PASS cloud inside wall bounds frame 112
+PASS cloud inside wall bounds frame 113
+PASS cloud inside wall bounds frame 114
+PASS cloud inside wall bounds frame 115
+PASS cloud inside wall bounds frame 116
+PASS cloud inside wall bounds frame 117
+PASS cloud inside wall bounds frame 118
+PASS cloud inside wall bounds frame 119
+PASS cloud inside wall bounds frame 120
+PASS cloud inside wall bounds frame 121
+PASS cloud inside wall bounds frame 122
+PASS cloud inside wall bounds frame 123
+PASS cloud inside wall bounds frame 124
+PASS random new direction at bounce 6
+PASS cloud inside wall bounds frame 125
+PASS cloud inside wall bounds frame 126
+PASS cloud inside wall bounds frame 127
+PASS cloud inside wall bounds frame 128
+PASS cloud inside wall bounds frame 129
+PASS cloud inside wall bounds frame 130
+PASS cloud inside wall bounds frame 131
+PASS cloud inside wall bounds frame 132
+PASS cloud inside wall bounds frame 133
+PASS cloud inside wall bounds frame 134
+PASS cloud inside wall bounds frame 135
+PASS cloud inside wall bounds frame 136
+PASS cloud inside wall bounds frame 137
+PASS cloud inside wall bounds frame 138
+PASS cloud inside wall bounds frame 139
+PASS cloud inside wall bounds frame 140
+PASS cloud inside wall bounds frame 141
+PASS cloud inside wall bounds frame 142
+PASS cloud inside wall bounds frame 143
+PASS cloud inside wall bounds frame 144
+PASS cloud inside wall bounds frame 145
+PASS cloud inside wall bounds frame 146
+PASS cloud inside wall bounds frame 147
+PASS cloud inside wall bounds frame 148
+PASS cloud inside wall bounds frame 149
+PASS cloud inside wall bounds frame 150
+PASS cloud inside wall bounds frame 151
+PASS cloud inside wall bounds frame 152
+PASS random new direction at bounce 7
+PASS cloud inside wall bounds frame 153
+PASS cloud inside wall bounds frame 154
+PASS cloud inside wall bounds frame 155
+PASS cloud inside wall bounds frame 156
+PASS cloud inside wall bounds frame 157
+PASS cloud inside wall bounds frame 158
+PASS cloud inside wall bounds frame 159
+PASS cloud inside wall bounds frame 160
+PASS cloud inside wall bounds frame 161
+PASS cloud inside wall bounds frame 162
+PASS cloud inside wall bounds frame 163
+PASS cloud inside wall bounds frame 164
+PASS cloud inside wall bounds frame 165
+PASS cloud inside wall bounds frame 166
+PASS cloud inside wall bounds frame 167
+PASS cloud inside wall bounds frame 168
+PASS cloud inside wall bounds frame 169
+PASS cloud inside wall bounds frame 170
+PASS cloud inside wall bounds frame 171
+PASS cloud inside wall bounds frame 172
+PASS cloud inside wall bounds frame 173
+PASS cloud inside wall bounds frame 174
+PASS cloud inside wall bounds frame 175
+PASS cloud inside wall bounds frame 176
+PASS cloud inside wall bounds frame 177
+PASS random new direction at bounce 8
+PASS cloud inside wall bounds frame 178
+PASS cloud inside wall bounds frame 179
+PASS cloud inside wall bounds frame 180
+PASS random new direction at bounce 9
+PASS cloud inside wall bounds frame 181
+PASS cloud inside wall bounds frame 182
+PASS cloud inside wall bounds frame 183
+PASS cloud inside wall bounds frame 184
+PASS cloud inside wall bounds frame 185
+PASS cloud inside wall bounds frame 186
+PASS cloud inside wall bounds frame 187
+PASS cloud inside wall bounds frame 188
+PASS cloud inside wall bounds frame 189
+PASS cloud inside wall bounds frame 190
+PASS cloud inside wall bounds frame 191
+PASS cloud inside wall bounds frame 192
+PASS cloud inside wall bounds frame 193
+PASS cloud inside wall bounds frame 194
+PASS cloud inside wall bounds frame 195
+PASS cloud inside wall bounds frame 196
+PASS cloud inside wall bounds frame 197
+PASS cloud inside wall bounds frame 198
+PASS cloud inside wall bounds frame 199
+PASS cloud inside wall bounds frame 200
+PASS cloud inside wall bounds frame 201
+PASS cloud inside wall bounds frame 202
+PASS cloud inside wall bounds frame 203
+PASS cloud inside wall bounds frame 204
+PASS random new direction at bounce 10
+PASS cloud inside wall bounds frame 205
+PASS cloud inside wall bounds frame 206
+PASS cloud inside wall bounds frame 207
+PASS cloud inside wall bounds frame 208
+PASS cloud inside wall bounds frame 209
+PASS cloud inside wall bounds frame 210
+PASS cloud inside wall bounds frame 211
+PASS cloud inside wall bounds frame 212
+PASS cloud inside wall bounds frame 213
+PASS cloud inside wall bounds frame 214
+PASS cloud inside wall bounds frame 215
+PASS cloud inside wall bounds frame 216
+PASS cloud inside wall bounds frame 217
+PASS cloud inside wall bounds frame 218
+PASS cloud inside wall bounds frame 219
+PASS cloud inside wall bounds frame 220
+PASS cloud inside wall bounds frame 221
+PASS cloud inside wall bounds frame 222
+PASS cloud inside wall bounds frame 223
+PASS cloud inside wall bounds frame 224
+PASS cloud inside wall bounds frame 225
+PASS cloud inside wall bounds frame 226
+PASS cloud inside wall bounds frame 227
+PASS cloud inside wall bounds frame 228
+PASS cloud inside wall bounds frame 229
+PASS cloud inside wall bounds frame 230
+PASS cloud inside wall bounds frame 231
+PASS random new direction at bounce 11
+PASS cloud inside wall bounds frame 232
+PASS cloud inside wall bounds frame 233
+PASS cloud inside wall bounds frame 234
+PASS cloud inside wall bounds frame 235
+PASS cloud inside wall bounds frame 236
+PASS cloud inside wall bounds frame 237
+PASS cloud inside wall bounds frame 238
+PASS cloud inside wall bounds frame 239
+PASS multiple wall rebounds without escaping
+PASS diameter changes visual and footprint
+PASS oversized clouds clamped inside arena
+PASS wave stop hides cloud
+PASS next wave restarts at center
+PASS next wave chooses a new direction
+PASS configured damage/s to Player
+PASS configured damage/s to Enemy
+PASS configured damage/s to Minion
+PASS no damage outside cloud
+PASS zero speed produces stationary cloud
+PASS pause freezes cloud and damage
+PASS zero damage setting respected
+PASS lab invulnerability respected
+PASS enemy clear completes room and removes cloud
+PASS exit available without destroying crystal
+PASS defeat removes cloud
+PASS leaving room disables cloud
+PASS pooled room reuses cloud
+PASS pooled cloud restarts without stale state
+PASS one cloud per room
+PASS no runtime errors
+SUCCESS: 285 checks
+Runtime errors: 0
+
+Profile unchanged after exit: True

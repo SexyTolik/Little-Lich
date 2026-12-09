@@ -1,0 +1,50 @@
+PASS UI lab initialized
+PASS label fits: Все комнаты · 13
+PASS label fits: Выбор переносит игрока в комнату, восстанавливает декорации и убирает противников.
+PASS scrollbar reaches catalog bottom 0
+PASS label fits: Арсенал · 13
+PASS label fits: Смена в текущем слоте. ЛКМ / ПКМ — атаки; 1 / 2 / 3 — слоты. Перезарядка сохраняется.
+PASS label fits: 
+PASS scrollbar reaches catalog bottom 1
+PASS label fits: Количество: 1 · AI активен
+PASS label fits: Ручной спавн миньонов обходит лимит армии. Q / E проверяют обычный призыв с его ценой и трупами.
+PASS label fits: Villager · HP 10 · урон 5
+PASS label fits: Miner · HP 15 · урон 8
+PASS label fits: Archer · HP 5 · урон 5
+PASS label fits: Knight · HP 23 · урон 11
+PASS label fits: Brigadier · HP 23 · урон 11
+PASS label fits: Blue Mage · HP 25 · урон 8
+PASS label fits: Elite Archer · HP 32 · урон 7
+PASS label fits: Red Mage · HP 38 · урон 13
+PASS scrollbar reaches catalog bottom 2
+PASS label fits: Метаулучшения · временный профиль
+PASS label fits: Уровни применяются сразу. Обычное сохранение не меняется.
+PASS label fits: Урон   0/10   (+0)
+PASS label fits: Здоровье   0/10   (+0)
+PASS label fits: Мана   0/10   (+0)
+PASS label fits: Реген. маны   0/10   (+0)
+PASS label fits: Реген. здоровья   0/10   (+0)
+PASS label fits: Радиус призыва   0/10   (+0)
+PASS label fits: Скорость   0/10   (+0)
+PASS label fits: Усиления забега
+PASS label fits: Характеристики типов миньонов
+PASS label fits: Зомби
+PASS label fits: Скелет
+PASS label fits: Гуль
+PASS label fits: Boomer
+PASS label fits: Skeleton Archer
+PASS label fits: T700
+PASS scrollbar reaches catalog bottom 3
+PASS label fits: Условия теста
+PASS label fits: Скорость симуляции
+PASS label fits: Настоящие волны · номер 1
+PASS label fits: WASD — движение · ЛКМ / ПКМ — атаки
+Q / E — призыв · F — взаимодействие
+1 / 2 / 3 — оружие · Esc — пауза
+F1 — скрыть / показать панель
+PASS scrollbar reaches catalog bottom 4
+PASS UI has no runtime exceptions
+SUCCESS: 43 checks
+Runtime errors: 0
+
+Profile unchanged after leaving Play Mode: True
